@@ -8,7 +8,7 @@ Avec [uv](https://docs.astral.sh/uv/) :
 
 ```bash
 # démarrage du serveur sur http://localhost:8000 :
-uv run mkdocs serve
+uv run zensical serve
 
 # mise à jour des dépendances
 uv sync --upgrade
@@ -38,8 +38,8 @@ uv run mkdocs build --strict
 
 ## Ressources
 
-* [squidfunk.github.io - Getting started](https://squidfunk.github.io/mkdocs-material/getting-started/)
-* [squidfunk.github.io - Minimal configuration](https://squidfunk.github.io/mkdocs-material/creating-your-site/#minimal-configuration) pour [.vscode/settings.json](.vscode/settings.json)
+* [zensical.org - Get started](https://zensical.org/docs/get-started/)
+* [zensical.org - Basics](https://zensical.org/docs/setup/basics/)
 
 ## Licence
 
