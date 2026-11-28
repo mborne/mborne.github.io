@@ -204,9 +204,8 @@ nav:
 plugins:
   - tags
   - privacy:
-      # toutes les ressources externes sont copiées dans le site (voir AGENT.md),
-      # sauf Matomo (ressource de confiance, overrides/partials/integrations/analytics/custom.html)
-      # ne pas utiliser assets_include : il restreint la copie aux seules ressources listées
+      # toutes les ressources externes sont copiées dans le site
+      # à l'exception de matomo
       assets_exclude:
         - stats.quadtreeworld.net/*
   - search
