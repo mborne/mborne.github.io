@@ -204,7 +204,9 @@ nav:
 plugins:
   - tags
   - privacy:
-      # Matomo (overrides/partials/integrations/analytics/custom.html) reste chargé depuis stats.quadtreeworld.net
+      # toutes les ressources externes sont copiées dans le site (voir AGENT.md),
+      # sauf Matomo (ressource de confiance, overrides/partials/integrations/analytics/custom.html)
+      # ne pas utiliser assets_include : il restreint la copie aux seules ressources listées
       assets_exclude:
         - stats.quadtreeworld.net/*
   - search
