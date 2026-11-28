@@ -1,5 +1,13 @@
 # Historique
 
+## Migration vers Zensical
+
+> Novembre 2026
+
+* Génération du site avec [Zensical](https://zensical.org/) à la place de Material for MkDocs et publication via GitHub Pages (GitHub Actions) ([issue #23](https://github.com/mborne/mborne.github.io/issues/23))
+* Confidentialité : toutes les ressources externes (polices, scripts,...) sont désormais copiées dans le site, à l'exception des statistiques ([Cookies et statistiques](../cookies/index.md))
+* Limite connue : la pondération des pages dans la recherche (`search.boost`) n'est pas encore supportée par Zensical
+
 ## Virtualisation du poste de travail et sandboxing d'agent IA
 
 > Novembre 2026
