@@ -35,7 +35,7 @@ D'après [Write the Docs - Docs as Code](https://www.writethedocs.org/guide/docs
 
 La mise en oeuvre peut être progressive :
 
-1. [Débuter avec l'usine logicielle](usine-logicielle/index.md) : `README.md` et fichiers `.md` affichés directement par GitHub ou GitLab, édition dans le navigateur, rien à installer.
+1. [Documenter directement dans GitHub ou GitLab](usine-logicielle/index.md) : `README.md` et fichiers `.md` affichés tels quels par l'usine logicielle, édition dans le navigateur, rien à installer.
 2. [Publier un site statique](site-statique/index.md) : `mkdocs.yml` et dossier `docs/`, publication sur GitHub Pages ou GitLab Pages par la CI (exemple : ce site).
 3. [Contrôler la documentation en CI](controles/index.md) : vérification de la syntaxe, des liens et build strict à chaque *merge request*.
 
@@ -49,7 +49,7 @@ La mise en oeuvre peut être progressive :
 ## Les limites et comment les atténuer
 
 - **Pas d'édition simultanée en temps réel** : chacun modifie de son côté puis on fusionne, ce qui ne convient pas aux brouillons à plusieurs mains ni au brainstorming. Il est possible de commencer sur un outil collaboratif (pad, document partagé) puis de verser le résultat stabilisé dans le dépôt.
-- **Prise en main difficile pour les non-développeurs** : l'éditeur web de l'usine logicielle et la prévisualisation aident (voir [Débuter avec l'usine logicielle](usine-logicielle/index.md)).
+- **Prise en main difficile pour les non-développeurs** : l'éditeur web de l'usine logicielle et la prévisualisation aident (voir [Documenter directement dans GitHub ou GitLab](usine-logicielle/index.md)).
 - **Mise en page fine et export PDF limités** : des plugins PDF et des feuilles de style pour l'impression permettent de compenser en partie.
 
 ## Quand l'utiliser ?
