@@ -22,16 +22,11 @@ theme:
     # mise à jour de l'URL en fonction de la section consultée
     - navigation.tracking
     - toc.follow
-# https://www.mkdocs.org/user-guide/configuration/#validation
 validation:
-  nav:
-    # toute page du site doit etre referencee dans "nav" ou "not_in_nav" (erreur avec "mkdocs build --strict")
-    omitted_files: warn
-    not_found: warn
-    absolute_links: warn
-  links:
-    # les ancres des liens internes doivent exister
-    anchors: warn
+  invalid_links: true
+  invalid_link_anchors: true
+  unresolved_footnotes: true
+  unused_footnotes: true
 nav:
   - Accueil: index.md
   - Programmation:
