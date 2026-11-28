@@ -1,6 +1,6 @@
 # virtualenv
 
-[virtualenv](https://virtualenv.pypa.io/en/latest/index.html) est un outil permettant de créer des environements Python isolé.
+[virtualenv](https://virtualenv.pypa.io/en/latest/index.html) est un outil permettant de créer des environnements Python isolés.
 
 ## Installation
 
