@@ -1,8 +1,10 @@
 {#-
-  Surcharge de partials/path.html (mkdocs-material) : pour une page absente
+  Surcharge de partials/path.html (zensical) : pour une page absente
   de "nav" (ex : outils/docker/index.md), le fil d'Ariane est calculé à partir
   de la page de "nav" dont l'URL est le plus long préfixe de l'URL de la page
   (ex : outils/index.md).
+
+  Syntaxe compatible minijinja (zensical) : pas de str.startswith().
 -#}
 {% import "partials/path-item.html" as item with context %}
 {% if page.meta and page.meta.hide %}
@@ -12,7 +14,7 @@
 {% set ns = namespace(parent=none) %}
 {% if page and not ancestors and not page.parent and not page.is_homepage %}
   {% for nav_page in nav.pages %}
-    {% if nav_page.url and nav_page.url != page.url and page.url.startswith(nav_page.url) %}
+    {% if nav_page.url and nav_page.url != page.url and page.url[:nav_page.url | length] == nav_page.url %}
       {% if not ns.parent or nav_page.url | length > ns.parent.url | length %}
         {% set ns.parent = nav_page %}
       {% endif %}
@@ -22,7 +24,7 @@
     {% set ancestors = ns.parent.ancestors %}
     {# page de section (navigation.indexes) : déjà représentée par sa section #}
     {% if not (ns.parent.parent and ns.parent.parent.children | first == ns.parent) %}
-      {% set ancestors = [ns.parent] + ancestors %}
+      {% set ancestors = [ns.parent] + (ancestors or []) %}
     {% endif %}
   {% endif %}
 {% endif %}

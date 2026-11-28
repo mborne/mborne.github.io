@@ -1,6 +1,6 @@
 # AGENT.md
 
-Ce depot contient la source du site https://mborne.github.io, genere avec MkDocs Material.
+Ce depot contient la source du site https://mborne.github.io, genere avec [Zensical](https://zensical.org/) (configuration compatible MkDocs dans `mkdocs.yml`).
 
 ## Objectif pour un agent
 
@@ -12,13 +12,14 @@ Ce depot contient la source du site https://mborne.github.io, genere avec MkDocs
 
 - `docs/` : sources Markdown du site.
 - `mkdocs.yml` : navigation (`nav`), theme, plugins, extensions Markdown.
-- `overrides/` : surcharges MkDocs Material.
+- `overrides/` : surcharges des templates du theme zensical (moteur minijinja : pas de methodes Python comme `str.startswith()`, attributs de page parfois absents).
 - `.github/workflows/ci.yml` : pipeline CI/deploiement GitHub Pages.
 - `pyproject.toml` et `uv.lock` : dependances Python (via `uv`).
 
 ## Commandes essentielles
 
-- Lancer le serveur local : `uv run mkdocs serve`
+- Lancer le serveur local : `uv run zensical serve`
+- Construire le site en mode strict : `uv run zensical build --clean --strict` (arreter `zensical serve` avant : les deux ecrivent dans `site/`)
 - Mettre a jour les dependances : `uv sync --upgrade`
 - Synchroniser les dependances lockees : `uv sync --locked`
 - Linter/fixer le Markdown : `npx markdownlint-cli2 "docs/**/*.md" --fix`
@@ -27,7 +28,7 @@ Ce depot contient la source du site https://mborne.github.io, genere avec MkDocs
 ## Verification avant livraison
 
 1. Si vous avez modifie des pages Markdown, executer au minimum le lint Markdown et la verification des liens.
-2. Si vous avez modifie la structure/navigation/plugins, verifier le build local MkDocs.
+2. Si vous avez modifie la structure/navigation/plugins, verifier le build local en mode strict (`uv run zensical build --clean --strict`).
 3. Confirmer qu'aucun fichier genere de `site/` n'a ete modifie.
 
 ## Conventions et points d'attention
@@ -44,7 +45,7 @@ Ce depot contient la source du site https://mborne.github.io, genere avec MkDocs
 - Les metadonnees YAML doivent etre renseignees (tags).
 - Les tags existants peuvent etre recuperes depuis `docs/outils/index.md`.
 - La mention "> 🤖 Rédaction assistée par IA." doit etre presente dans les fiches generees par IA.
-- La fiche doit etre ajoutee dans `nav` (`mkdocs.yml`), dans la rubrique correspondant a ses tags.
+- La fiche n'est **pas** ajoutee dans `nav` : elle apparait dans `docs/outils/index.md` via ses tags (listes `<!-- material/tags { include: [...] } -->`) et son fil d'Ariane "Accueil > Outils" est calcule par `overrides/partials/path.html`.
 
 ## Regle exemples d'implementation multi-langages
 
@@ -54,10 +55,18 @@ Ce depot contient la source du site https://mborne.github.io, genere avec MkDocs
 
 ## Regle navigation (`nav` dans `mkdocs.yml`)
 
-- **Toutes les pages du site sont referencees dans `nav`** : `uv run mkdocs build --strict` ne doit remonter aucune page absente de la navigation.
-- Chaque page commence par un titre de niveau 1 (`# ...`).
+- Toutes les pages sont referencees dans `nav`, sauf les fiches outils (`docs/outils/`, voir ci-dessus) et les pages du pied de page (`mentions-legales`, `cookies`). Zensical ne signale pas les pages absentes de `nav` : verifier a la main.
+- Ne pas utiliser `not_in_nav` : zensical exclut ces pages du build.
+- Chaque page commence par un titre de niveau 1 (`# ...`) : zensical en deduit le titre de la page (necessite `toc_depth: 1-4`, sinon le titre devient le nom du fichier, ex. "Index").
 - Une rubrique commence par sa page d'accueil (`index.md` ou `README.md`) pour que `navigation.indexes` la rende cliquable.
 - Les libelles de `nav` sont volontairement plus courts que les titres des pages (le contexte est donne par le fil d'Ariane).
+
+## Regle confidentialite (plugin `privacy` dans `mkdocs.yml`)
+
+- Le plugin `privacy` doit copier **toutes** les ressources externes (polices, scripts, CSS, images) dans le site pour qu'aucune ne soit chargee depuis un domaine tiers.
+- Seule exception : `stats.quadtreeworld.net` (Matomo, ressource de confiance), exclue via `assets_exclude`.
+- Ne pas utiliser `assets_include` : il restreint la copie aux seules ressources listees (toutes les autres restent chargees depuis l'exterieur).
+- Ne pas ajouter d'autre exclusion sans accord explicite.
 
 ## References
 

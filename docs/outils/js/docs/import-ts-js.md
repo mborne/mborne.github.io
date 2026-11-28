@@ -5,13 +5,13 @@
 Pour utiliser dans `src/main.ts` une fonction `hello()` exportée dans `src/utils.ts` :
 
 ```ts
-// KO : Les extensions ne doivent pas être spécifiée en TypeScript :
+// KO : Les extensions ne doivent pas être spécifiées en TypeScript :
 // import {hello} from './utils.ts';
 
 /*
  * KO avec NodeJS car :
  * - tsc n'ajoute pas l'extension .js
- * - nodejs ne résoud pas si l'extension n'est pas spécifiée. 
+ * - nodejs ne résout pas si l'extension n'est pas spécifiée.
  */
 // import {hello} from 'utils'
 
