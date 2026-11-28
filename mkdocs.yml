@@ -204,7 +204,8 @@ nav:
 plugins:
   - tags
   - privacy:
-      assets_include:
+      # Matomo (overrides/partials/integrations/analytics/custom.html) reste chargé depuis stats.quadtreeworld.net
+      assets_exclude:
         - stats.quadtreeworld.net/*
   - search
   - git-revision-date-localized:

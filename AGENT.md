@@ -59,6 +59,13 @@ Ce depot contient la source du site https://mborne.github.io, genere avec MkDocs
 - Une rubrique commence par sa page d'accueil (`index.md` ou `README.md`) pour que `navigation.indexes` la rende cliquable.
 - Les libelles de `nav` sont volontairement plus courts que les titres des pages (le contexte est donne par le fil d'Ariane).
 
+## Regle confidentialite (plugin `privacy` dans `mkdocs.yml`)
+
+- Le plugin `privacy` doit copier **toutes** les ressources externes (polices, scripts, CSS, images) dans le site pour qu'aucune ne soit chargee depuis un domaine tiers.
+- Seule exception : `stats.quadtreeworld.net` (Matomo, ressource de confiance), exclue via `assets_exclude`.
+- Ne pas utiliser `assets_include` : il restreint la copie aux seules ressources listees (toutes les autres restent chargees depuis l'exterieur).
+- Ne pas ajouter d'autre exclusion sans accord explicite.
+
 ## References
 
 - Guide projet : [README.md](README.md)
