@@ -27,7 +27,7 @@ search:
 
 * [NumPy](https://numpy.org/)
     * [www.dataquest.io - NumPy Cheat Sheet](https://www.dataquest.io/cheat-sheet/numpy-cheat-sheet/)
-    * [github.com - mborne/numpy-experiments](https://github.com/mborne/numpy-experiments#readme)
+    * [github.com - mborne/py-experiments](https://github.com/mborne/py-experiments#readme)
 * [Matplotlib](https://matplotlib.org/) pour l'affichage de graphiques mathématiques
     * [Matplotlib - User Guide](https://matplotlib.org/stable/users/index.html)
     * [Matplotlib - Examples](https://matplotlib.org/stable/gallery/index.html)
@@ -76,7 +76,7 @@ search:
 
 ## Expérimentations
 
-* [mborne/numpy-experiments](https://github.com/mborne/numpy-experiments) - quelques notebook jupyter avec des tests numpy, pytorch, matplotlib (optimisation, géométrie algorithmique,...)
+* [mborne/py-experiments](https://github.com/mborne/py-experiments#readme) - quelques notebooks jupyter avec des tests numpy, pytorch, matplotlib (optimisation, réseaux de neurones, géométrie algorithmique, services de la Géoplateforme,...)
 
 ## Ressources
 
