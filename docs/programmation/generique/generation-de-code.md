@@ -1,3 +1,8 @@
+---
+type: Concept
+description: Programmation générique où le compilateur génère une version du code par type, avec fonctions, structures, contraintes et cas du C++ et de Rust.
+---
+
 # La programmation générique par génération de code
 
 > 🤖 Rédaction assistée par IA.

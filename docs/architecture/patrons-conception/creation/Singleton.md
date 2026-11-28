@@ -1,3 +1,8 @@
+---
+type: Patron de conception
+description: Patron de création garantissant une instance unique accessible globalement, avec exemple d'implémentation, mises en garde et variantes.
+---
+
 # Singleton
 
 > 🤖 Rédaction assistée par IA.

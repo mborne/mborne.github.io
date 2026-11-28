@@ -1,3 +1,8 @@
+---
+type: Guide pratique
+description: Procédure pour installer une VM Debian Desktop avec QEMU/KVM à partir de l'ISO netinst et d'un disque qcow2.
+---
+
 # QEMU - Création d'une VM Debian Desktop
 
 ## Téléchargement de l'ISO

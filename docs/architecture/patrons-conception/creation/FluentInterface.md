@@ -1,3 +1,8 @@
+---
+type: Patron de conception
+description: Patron hors GoF permettant d'enchaîner des appels lisibles sur un même objet, avec variante immuable, exemples d'API et mises en garde.
+---
+
 # Fluent Interface (Interface fluide)
 
 > 🤖 Rédaction assistée par IA.

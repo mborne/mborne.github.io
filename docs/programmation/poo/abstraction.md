@@ -1,3 +1,8 @@
+---
+type: Concept
+description: Principe consistant à nommer les concepts d'un programme et à les représenter par des classes, illustré en TypeScript, Java, Python, C++ et PHP.
+---
+
 # L'abstraction
 
 > 🤖 Rédaction assistée par IA.

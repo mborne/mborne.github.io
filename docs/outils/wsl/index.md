@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: "Sous-système Linux de Windows : installation, gestion des instances, sauvegarde, configuration (wsl.conf, .wslconfig, KVM) et limites d'isolation."
 tags:
     - Virtualisation
     - Windows

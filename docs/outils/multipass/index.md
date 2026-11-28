@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: "Outil de Canonical pour créer des VM Ubuntu en une commande : drivers par OS, principales commandes, cloud-init et limites GPU et KVM."
 tags:
     - Outil
     - Virtualisation

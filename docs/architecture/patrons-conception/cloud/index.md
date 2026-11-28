@@ -1,3 +1,8 @@
+---
+type: Panorama
+description: Sélection de patrons cloud tels que le point de terminaison de surveillance, CQRS, le figuier étrangleur, la nouvelle tentative et le disjoncteur.
+---
+
 # Les patrons cloud
 
 ## Quelques exemples

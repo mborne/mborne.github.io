@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: "Bibliothèque Python de génération de schémas d'architecture as code s'appuyant sur Graphviz : installation, exemple et conversion d'un dossier avec make."
 tags:
     - Outil
     - Documentation

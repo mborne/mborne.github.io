@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: Outil en ligne de commande pour gérer des fichiers sur différents services de stockage cloud, avec script d'installation et liens utiles.
 tags:
     - Outil
     - Fichiers

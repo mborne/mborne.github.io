@@ -1,3 +1,8 @@
+---
+type: Rubrique
+description: "Point d'entrée des concepts de base communs aux langages : instructions, blocs, variables, types, opérateurs, expressions, boucles et fonctions."
+---
+
 # Les concepts de base
 
 Les concepts suivants se retrouvent, sous des formes variables, dans la plupart des langages de programmation :

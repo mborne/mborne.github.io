@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: "Serveur open source de diffusion de données géographiques via WMS, WMTS et WFS : installation Docker, datastore PostGIS, sécurité, performances et projections."
 tags:
     - Outil
     - Données géographiques

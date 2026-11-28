@@ -1,3 +1,8 @@
+---
+type: Patron de conception
+description: Patron de comportement externalisant la logique dépendant de l'état d'un objet, illustré par une simulation de particules passant par plusieurs états.
+---
+
 # State (État)
 
 ## Problème

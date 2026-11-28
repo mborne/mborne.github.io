@@ -1,3 +1,8 @@
+---
+type: Rubrique
+description: "Point d'entrée de la rubrique conteneurs : image comme livrable universel, apport de Kubernetes et outils associés (Docker, Helm, Trivy...)."
+---
+
 # Les conteneurs
 
 ## Contexte

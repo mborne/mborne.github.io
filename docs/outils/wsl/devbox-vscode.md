@@ -1,4 +1,6 @@
 ---
+type: Guide pratique
+description: Procédure pour créer une instance WSL de développement dédiée, l'utiliser avec VSCode et renforcer son isolation vis-à-vis de Windows.
 tags:
     - Sandboxing agent IA
 ---

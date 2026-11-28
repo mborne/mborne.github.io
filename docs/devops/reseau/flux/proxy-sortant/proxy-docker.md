@@ -1,4 +1,6 @@
 ---
+type: Guide pratique
+description: "Procédure pour utiliser Docker derrière un proxy sortant : configuration du démon, construction des images et exécution des conteneurs."
 tags:
   - Docker
   - Configuration

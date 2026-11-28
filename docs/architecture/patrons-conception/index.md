@@ -1,3 +1,8 @@
+---
+type: Rubrique
+description: "Point d'entrée des annexes du cours sur les patrons de conception : création, structure, comportement, TP, patrons architecturaux, cloud et spécificités des langages."
+---
+
 # Les patrons de conception
 
 Ces fiches sont les annexes venant compléter la présentation [mborne.github.io/cours-patron-conception - Les patrons de conception](https://mborne.github.io/cours-patron-conception).

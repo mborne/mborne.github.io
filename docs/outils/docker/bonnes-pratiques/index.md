@@ -1,4 +1,6 @@
 ---
+type: Bonnes pratiques
+description: "Bonnes pratiques pour produire des images Docker prêtes pour la production : secrets, taille, journaux, sécurité, utilisateur non root, signaux d'arrêt et miroirs."
 tags:
     - Docker
     - Bonnes pratiques

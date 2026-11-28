@@ -1,3 +1,8 @@
+---
+type: Panorama
+description: Liste des dépôts GitHub du cours sur les patrons de conception et des TP associés, en TypeScript et dans leurs anciennes versions Java.
+---
+
 # Les dépôts
 
 ## Principaux dépôts

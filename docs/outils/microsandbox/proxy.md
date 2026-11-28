@@ -1,4 +1,6 @@
 ---
+type: Guide pratique
+description: Procédure pour restreindre une sandbox microsandbox à une liste de domaines et faire sortir son trafic par un proxy d'entreprise, avec les pièges côté squid.
 tags:
     - Réseau
     - Sandboxing agent IA

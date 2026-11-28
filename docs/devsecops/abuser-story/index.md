@@ -1,3 +1,8 @@
+---
+type: Concept
+description: Principe des abuser stories, qui décrivent une user story du point de vue d'un attaquant, et intérêt pour intégrer la sécurité au backlog.
+---
+
 # DevSecOps - les abuser stories
 
 > 🤖 Rédaction assistée par IA.

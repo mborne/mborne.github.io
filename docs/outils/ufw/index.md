@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: "Pare-feu simplifié pour Ubuntu : installation et exemple de configuration bloquant le trafic entrant sauf SSH, avec journalisation."
 tags:
     - Outil
     - Réseau

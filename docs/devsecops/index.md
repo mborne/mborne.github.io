@@ -1,3 +1,8 @@
+---
+type: Rubrique
+description: "Point d'entrée de la rubrique DevSecOps : intégrer la sécurité au processus de livraison par la sensibilisation, les abuser stories et l'automatisation."
+---
+
 # DevSecOps
 
 ## Points clés

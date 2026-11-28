@@ -1,3 +1,8 @@
+---
+type: Concept
+description: Encodage par le compilateur de la signature d'une fonction dans le nom du symbole, comparé entre le C et le C++.
+---
+
 # La décoration des noms (name mangling)
 
 !!! warning "En construction"

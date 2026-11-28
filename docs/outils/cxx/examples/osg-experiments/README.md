@@ -1,3 +1,8 @@
+---
+type: Exemple de code
+description: Exemples C++ de prise en main d'OpenSceneGraph (simulation n-corps, affichage de MNT), avec les instructions de construction CMake.
+---
+
 # osg-experiments
 
 Quelques exemples écrits en 2013/2014 pour la prise en main de [OpenSceneGraph](https://en.wikipedia.org/wiki/OpenSceneGraph) :

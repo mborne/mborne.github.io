@@ -1,4 +1,6 @@
 ---
+type: Guide pratique
+description: Première étape de docs as code sans rien installer, avec des fichiers Markdown rendus et édités directement dans GitHub ou GitLab.
 tags:
     - Documentation
     - Docs as code

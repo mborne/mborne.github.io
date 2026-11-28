@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: "Scanner de vulnérabilités open source pour images, dossiers et SBOM Syft : installation, filtrage, échec de CI, rapports JSON/SARIF et base de vulnérabilités."
 tags:
     - Outil
     - Sécurité

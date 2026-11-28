@@ -1,3 +1,8 @@
+---
+type: Guide pratique
+description: Procédure pas à pas pour démarrer une VM Ubuntu Server avec QEMU à partir d'une image cloud configurée par cloud-init, en NAT ou sur un bridge.
+---
+
 # QEMU - création d'une VM ubuntu server avec cloudinit
 
 > Adapté à partir de [documentation.ubuntu.com - Launch QCOW images using QEMU](https://documentation.ubuntu.com/public-images/public-images-how-to/launch-qcow-with-qemu/)

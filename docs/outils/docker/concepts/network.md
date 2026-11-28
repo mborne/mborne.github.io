@@ -1,4 +1,6 @@
 ---
+type: Concept
+description: "Réseaux Docker : réseaux par défaut (bridge, host, none), isolation entre conteneurs, DNS intégré et commandes de gestion."
 tags:
     - Docker
     - Concept

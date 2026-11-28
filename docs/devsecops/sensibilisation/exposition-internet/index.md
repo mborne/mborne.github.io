@@ -1,3 +1,8 @@
+---
+type: Document
+description: Risque d'exposer un service sur internet, vite référencé par des moteurs comme Shodan, et intérêt des LoadBalancer et réseaux privés.
+---
+
 # Les services exposés sur internet
 
 !!!info "Objectif"

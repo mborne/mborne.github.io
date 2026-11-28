@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: Génération de SBOM pour des images de conteneur ou des dossiers, aux formats CycloneDX et SPDX, à exploiter avec Grype ou Cosign.
 tags:
     - Outil
     - Sécurité

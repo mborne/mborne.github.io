@@ -1,3 +1,8 @@
+---
+type: Patron de conception
+description: Patron de comportement permettant de faire varier dynamiquement une partie d'un traitement, illustré par une application de traitement d'image.
+---
+
 # Strategy
 
 ## Problème

@@ -1,3 +1,8 @@
+---
+type: Exemple de code
+description: Exemples C++ de prise en main de Boost (graph, multi_index, ublas avec GMP, variant), avec les instructions de construction CMake.
+---
+
 # boost-examples
 
 Quelques exemples rédigés entre 2012 et 2015 pour prise en main de bibliothèques Boost :

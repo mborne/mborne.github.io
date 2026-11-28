@@ -1,4 +1,6 @@
 ---
+type: Rubrique
+description: Points clés sur les LLM (texte en entrée et en sortie, absence d'état et d'accès aux données) et accès aux pages détaillées de la rubrique.
 tags:
     - LLM
 search:

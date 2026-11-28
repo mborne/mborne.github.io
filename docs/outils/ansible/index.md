@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: "Gestionnaire de configuration sans agent (SSH) : points clés, installation sur Ubuntu ou en venv, principaux exécutables, exemples de rôles et ressources."
 tags:
     - Outil
     - Infrastructure as code

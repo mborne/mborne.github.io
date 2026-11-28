@@ -1,3 +1,8 @@
+---
+type: Concept
+description: Notion d'instruction comme étape élémentaire d'un programme, distinguée de l'expression, du langage machine aux langages de haut niveau.
+---
+
 # Les instructions
 
 > 🤖 Rédaction assistée par IA.

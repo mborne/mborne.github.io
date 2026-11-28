@@ -1,3 +1,8 @@
+---
+type: Concept
+description: "Principes du refactoring de code : changements cassants, versions, tests, techniques, introduction de patrons, moments opportuns et outils."
+---
+
 # Le refactoring
 
 > 🤖 Rédaction assistée par IA.

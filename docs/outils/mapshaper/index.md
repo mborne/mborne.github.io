@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: "Outil d'édition et de conversion de données géographiques : simplification des géométries (Visvalingam, Douglas-Peucker), nettoyage et allègement d'un GeoJSON pour le web."
 tags:
     - Outil
     - Données géographiques

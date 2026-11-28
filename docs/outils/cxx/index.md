@@ -1,4 +1,6 @@
 ---
+type: Langage de programmation
+description: "Notes sur le langage C++ : construction avec CMake et Conan, bibliothèques Boost, algèbre linéaire, données spatiales (GDAL, GEOS, CGAL) et ressources."
 tags:
     - Langage de programmation
     - C++

@@ -1,3 +1,8 @@
+---
+type: Patron de conception
+description: "Patron de création centralisant l'instanciation de classes dérivées, avec ses variantes : fabrique statique, par copie, utilitaire, Factory Method et Abstract Factory."
+---
+
 # Factory (Fabrique)
 
 > 🤖 Rédaction assistée par IA.

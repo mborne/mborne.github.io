@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: "Outil de création de clusters Kubernetes de développement dont les nœuds sont des conteneurs Docker : installation, utilisation et ressources."
 tags:
     - Outil
     - Kubernetes

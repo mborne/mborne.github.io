@@ -1,4 +1,6 @@
 ---
+type: Guide pratique
+description: Procédure pour installer Docker Engine dans une instance WSL en alternative à Docker Desktop.
 tags:
     - Windows
     - Docker

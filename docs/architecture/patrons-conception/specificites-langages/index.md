@@ -1,3 +1,8 @@
+---
+type: Concept
+description: "Différences entre langages qui influencent la mise en oeuvre des patrons de conception : typage, signatures, mémoire, concepts complémentaires et patrons intégrés."
+---
+
 # Les spécificités des langages
 
 > 🤖 Rédaction assistée par IA.

@@ -1,3 +1,8 @@
+---
+type: Concept
+description: "Panorama des structures de données : collections classiques, structures arborescentes, indexation spatiale, graphes et recherche multi-critères."
+---
+
 # Les structures de données
 
 !!! warning "En construction"

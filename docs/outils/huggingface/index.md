@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: "Plateforme d'hébergement de modèles, jeux de données et applications de machine learning : génération de texte avec des LLM et synthèse vocale."
 tags:
     - Outil
     - IA

@@ -1,3 +1,8 @@
+---
+type: Concept
+description: Combinaison d'une interface, d'une classe abstraite et de classes concrètes pour mutualiser le code, avec lien vers le patron Template Method.
+---
+
 # L'héritage à trois niveaux
 
 > 🤖 Rédaction assistée par IA.

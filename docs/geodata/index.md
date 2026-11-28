@@ -1,3 +1,8 @@
+---
+type: Panorama
+description: "Ressources sur les données géographiques : standards OGC, utilitaires (ogr2ogr, mapshaper), GeoServer, Géoplateforme, OpenStreetMap et forums."
+---
+
 # Données géographiques
 
 !!!info "En construction"

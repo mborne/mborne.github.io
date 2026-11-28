@@ -1,3 +1,8 @@
+---
+type: Concept
+description: "Méthodes appartenant à la classe et appelées sans instance : fabriques statiques, fonctions utilitaires et méthodes de classe en Python."
+---
+
 # Les méthodes statiques
 
 > 🤖 Rédaction assistée par IA.

@@ -1,3 +1,8 @@
+---
+type: Concept
+description: Protocole standardisant la mise à disposition d'outils, de ressources et de prompts pour les agents LLM, avec exemples de serveurs, catalogues, clients et frameworks.
+---
+
 # MCP (Model Context Protocol)
 
 MCP (Model Context Protocol) permet de standardiser la mise à disposition d'outils, de ressources et de prompts afin de faciliter l'intégration de fonctionnalité dans les agents s'appuyant sur des LLM.

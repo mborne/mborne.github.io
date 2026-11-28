@@ -1,3 +1,8 @@
+---
+type: Concept
+description: Présentation des boucles classiques et ensemblistes selon les langages et des possibilités de parallélisation de leur exécution.
+---
+
 # Les boucles
 
 !!! warning "En construction"

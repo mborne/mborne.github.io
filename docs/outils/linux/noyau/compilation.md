@@ -1,3 +1,8 @@
+---
+type: Tutoriel
+description: TP pour compiler un noyau Linux minimal, construire un rootfs avec debootstrap et le démarrer dans une VM QEMU en observant le boot.
+---
+
 # Linux - Compilation du noyau et démarrage avec QEMU
 
 > 🤖 Rédaction assistée par IA.

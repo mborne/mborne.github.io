@@ -1,4 +1,6 @@
 ---
+type: Langage de programmation
+description: "Notes sur l'écosystème Java : gestion des dépendances avec Maven, bibliothèques généralistes et spatiales (GeoTools, JTS) et applications SIG."
 tags:
     - Langage de programmation
     - Java

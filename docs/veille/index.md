@@ -1,3 +1,8 @@
+---
+type: Panorama
+description: "Sélection de ressources pour la veille technologique : blogs, roadmap.sh, Docker Hub, GitHub Trending et logiciels libres de l'État."
+---
+
 # La veille techno
 
 Quelles ressources intéressantes pour suivre les évolutions ou progresser sur différentes thématiques.

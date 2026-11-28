@@ -1,4 +1,6 @@
 ---
+type: Concept
+description: "Concepts avancés autour des LLM : prompt système, RAG et tool calling, avec leurs différences et leur traitement côté application."
 tags:
     - LLM
     - Techniques avancées

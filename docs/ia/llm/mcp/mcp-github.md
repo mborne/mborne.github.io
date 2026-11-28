@@ -1,4 +1,6 @@
 ---
+type: Retour d'expérience
+description: Workflow de bout en bout avec le serveur MCP GitHub, de la création d'une issue à la revue de code, illustré par les prompts utilisés.
 tags:
     - MCP
     - GitHub

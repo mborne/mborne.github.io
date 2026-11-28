@@ -1,4 +1,6 @@
 ---
+type: Concept
+description: "Notion d'image Docker construite à partir d'un Dockerfile : points clés (dockerignore, ARG) et commandes pour télécharger, construire, taguer et publier."
 tags:
     - Docker
     - Concept

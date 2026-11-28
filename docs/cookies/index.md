@@ -1,3 +1,8 @@
+---
+type: Information légale
+description: Mesure d'audience du site avec Matomo configuré selon les recommandations de la CNIL, liste des cookies déposés et moyen de s'exclure des statistiques.
+---
+
 # Cookies et statistiques
 
 ## Mesure de l'audience

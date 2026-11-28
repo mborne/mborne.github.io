@@ -1,3 +1,8 @@
+---
+type: Guide pratique
+description: Procédure pour configurer une VM en routeur et passerelle internet (IP statique, routage, iptables, NAT et DHCP optionnel).
+---
+
 # Réseau - configuration d'une machine en router et passerelle pour internet
 
 ## Objectifs

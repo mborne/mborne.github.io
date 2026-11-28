@@ -1,3 +1,8 @@
+---
+type: Exemple de code
+description: Exemple Python utilisant OpenCV pour calibrer une webcam à l'aide d'un échiquier imprimé et redresser l'image.
+---
+
 # opencv-calibration
 
 Test de l'utilisation de OpenCV en Python pour calibrer une camera et redresser l'image (2019)

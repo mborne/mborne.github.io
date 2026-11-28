@@ -1,4 +1,6 @@
 ---
+type: Guide pratique
+description: Procédure pour créer avec Multipass et cloud-init une VM de développement accessible en SSH et l'utiliser avec VSCode en remote SSH.
 tags:
     - Sandboxing agent IA
 ---

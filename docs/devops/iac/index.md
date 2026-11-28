@@ -1,3 +1,8 @@
+---
+type: Rubrique
+description: "Point d'entrée de la rubrique Infrastructure as Code : principes, bonnes pratiques (idempotence, cohabitation...) et outils d'automatisation."
+---
+
 # Infrastructure as Code
 
 !!!info "Attention"

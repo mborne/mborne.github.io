@@ -1,3 +1,8 @@
+---
+type: Rubrique
+description: "Point d'entrée sur les intermédiaires des flux réseau : pare-feu, partage de charge et reverse proxy, proxy sortant."
+---
+
 # Les flux entrants et sortants
 
 Une fois les [protocoles](../protocoles/index.md) en place, des intermédiaires se placent sur le chemin des flux :

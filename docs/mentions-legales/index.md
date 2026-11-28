@@ -1,3 +1,8 @@
+---
+type: Information légale
+description: "Mentions légales du site personnel mborne.github.io : éditeur, contact, limite de responsabilité et hébergement sur GitHub Pages."
+---
+
 # Mentions légales
 
 ## Éditeur du site

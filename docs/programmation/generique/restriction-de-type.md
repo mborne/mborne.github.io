@@ -1,3 +1,8 @@
+---
+type: Concept
+description: Programmation générique par paramètres de type pour détecter les erreurs avant l'exécution, appliquée aux structures de données et algorithmes en Java, TypeScript, PHP et Python.
+---
+
 # La programmation générique par restriction de type
 
 > 🤖 Rédaction assistée par IA.

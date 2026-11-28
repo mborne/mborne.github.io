@@ -1,3 +1,8 @@
+---
+type: Concept
+description: "Fonctionnement du ramasse-miettes qui libère automatiquement la mémoire : comptage de références, traçage, alternatives et mises en garde."
+---
+
 # Le ramasse-miettes (garbage collector)
 
 > 🤖 Rédaction assistée par IA.

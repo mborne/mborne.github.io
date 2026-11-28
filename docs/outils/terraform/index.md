@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: "Outil d'infrastructure as code de HashiCorp : installation, principales commandes, fournisseurs cloud, alternatives et exemples d'expérimentation."
 tags:
     - Outil
     - Infrastructure as code

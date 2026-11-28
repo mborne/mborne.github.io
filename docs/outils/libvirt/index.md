@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: "Bibliothèque et démon de gestion d'hyperviseurs (QEMU/KVM, Xen, LXC) : installation, commandes virsh et création scriptée d'une VM Ubuntu avec cloud-init."
 tags:
     - Outil
     - Virtualisation

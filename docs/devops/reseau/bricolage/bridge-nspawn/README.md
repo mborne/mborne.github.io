@@ -1,3 +1,8 @@
+---
+type: Guide pratique
+description: Procédure pour créer un bridge Linux servant de passerelle avec un conteneur systemd-nspawn dnsmasq fournissant DHCP et DNS.
+---
+
 # Réseau - création d'un bridge avec un serveur DHCP / DNS conteneurisé
 
 ## Objectifs

@@ -1,3 +1,8 @@
+---
+type: Rubrique
+description: "Point d'entrée de la rubrique Programmation : concepts de base, mémoire, programmation orientée objet et autres prérequis du cours sur les patrons de conception."
+---
+
 # La programmation
 
 Cette rubrique, **en construction**, regroupe des concepts de programmation, notamment pour traiter des prérequis du cours [Les patrons de conception](https://mborne.github.io/cours-patron-conception/) :

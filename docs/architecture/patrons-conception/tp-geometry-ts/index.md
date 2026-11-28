@@ -1,3 +1,8 @@
+---
+type: Tutoriel
+description: TP guidé de mise en oeuvre de patrons de conception en TypeScript via une petite bibliothèque de géométries OGC, étape par étape.
+---
+
 # TP - Patrons de conception avec des classes géométriques
 
 ## Introduction

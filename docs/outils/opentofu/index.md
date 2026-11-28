@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: "Fork open source de Terraform pour l'infrastructure as code : installation, principales commandes, fournisseurs et backends de stockage de l'état."
 tags:
     - Outil
     - Infrastructure as code

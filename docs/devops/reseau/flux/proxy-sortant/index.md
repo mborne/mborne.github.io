@@ -1,4 +1,6 @@
 ---
+type: Concept
+description: Rôle d'un proxy sortant (filtrage, traçabilité, cache), limites du fichier proxy.pac et variables d'environnement à supporter.
 tags:
     - DevOps
     - Service technique

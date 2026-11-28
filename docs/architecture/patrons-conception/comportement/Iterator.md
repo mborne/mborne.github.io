@@ -1,3 +1,8 @@
+---
+type: Patron de conception
+description: Patron de comportement permettant de parcourir une collection sans dépendre de sa structure interne, avec variantes et mises en garde.
+---
+
 # Iterator (Itérateur)
 
 > 🤖 Rédaction assistée par IA.

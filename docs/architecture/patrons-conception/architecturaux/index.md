@@ -1,3 +1,8 @@
+---
+type: Rubrique
+description: "Point d'entrée des patrons architecturaux : injection de dépendances, couches, microservices, MVC, architecture pilotée par les événements et MapReduce."
+---
+
 # Les patrons architecturaux
 
 * [Injection de dépendances](InjectionDependances.md)

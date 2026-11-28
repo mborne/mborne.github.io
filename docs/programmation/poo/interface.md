@@ -1,3 +1,8 @@
+---
+type: Concept
+description: Contrat listant les méthodes qu'une classe s'engage à fournir, avec implémentations multiples, interfaces implicites et alternatives selon les langages.
+---
+
 # Les interfaces
 
 > 🤖 Rédaction assistée par IA.

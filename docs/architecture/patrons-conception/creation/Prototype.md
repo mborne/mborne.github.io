@@ -1,3 +1,8 @@
+---
+type: Patron de conception
+description: Patron de création permettant de copier un objet sans connaître sa classe concrète, illustré par la duplication de formes dans un éditeur.
+---
+
 # Prototype
 
 > 🤖 Rédaction assistée par IA.

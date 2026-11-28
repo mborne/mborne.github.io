@@ -1,3 +1,8 @@
+---
+type: Rubrique
+description: "Point d'entrée de la rubrique IA : optimisation, LLM, modèles locaux, développement, OKF, MCP et retours d'expérimentations."
+---
+
 # Intelligence artificielle
 
 ## Optimisation

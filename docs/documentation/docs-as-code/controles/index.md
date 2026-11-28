@@ -1,4 +1,6 @@
 ---
+type: Guide pratique
+description: "Mise en place de contrôles de la documentation en CI : lint Markdown, vérification des liens et build strict."
 tags:
     - Documentation
     - Docs as code

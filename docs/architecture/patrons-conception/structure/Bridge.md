@@ -1,3 +1,8 @@
+---
+type: Patron de conception
+description: Patron de structure découplant une abstraction de son implémentation, illustré par la journalisation d'algorithmes de graphe en console ou en table géométrique.
+---
+
 # Bridge
 
 ## Problème

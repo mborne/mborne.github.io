@@ -1,3 +1,8 @@
+---
+type: Concept
+description: "Mécanisme du noyau Linux isolant processus, réseau, montages ou utilisateurs, à la base des conteneurs : types, commandes et exemple avec Docker."
+---
+
 # Les namespaces Linux
 
 Les namespaces permettent d'isoler des aspects du système (réseau, système de fichier,...) pour créer des environnements indépendants. Ils sont à la base des conteneurs (Docker, LXC, etc.).

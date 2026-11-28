@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: "Outil open source de détection de secrets (tokens, clés API, mots de passe) dans les dépôts Git : installation et scan du dépôt et de l'historique."
 tags:
     - Outil
     - Sécurité

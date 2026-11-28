@@ -1,3 +1,8 @@
+---
+type: Panorama
+description: "Ressources sur les principes de DevOps : le framework CALMS, la culture, le Lean, les métriques et les tests."
+---
+
 # Les principes de DevOps
 
 Cette fiche est une annexe du [cours-devops - Les principes de DevOps](https://mborne.github.io/cours-devops/principes.html).

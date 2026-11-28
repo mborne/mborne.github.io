@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: "Outil Sigstore de signature et de vérification d'images de conteneur : paire de clés, attestation SBOM avec Syft et Grype, mode keyless OIDC."
 tags:
     - Outil
     - Sécurité

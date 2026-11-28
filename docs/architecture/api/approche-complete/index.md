@@ -1,3 +1,8 @@
+---
+type: Point de vue
+description: Plaidoyer pour exposer une fonctionnalité à la fois en bibliothèque, en ligne de commande et en API WEB, illustré par mapshaper, avec les difficultés liées aux référentiels volumineux.
+---
+
 
 # Une bibliothèque, une application en ligne de commande et une API WEB
 

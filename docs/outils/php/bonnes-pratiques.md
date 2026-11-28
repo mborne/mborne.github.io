@@ -1,3 +1,8 @@
+---
+type: Bonnes pratiques
+description: Synthèse de bonnes pratiques PHP pour la gestion des dépendances, la qualité, la scalabilité et la sécurité (XSS, injections SQL, organisation des dossiers).
+---
+
 # PHP - Les bonnes pratiques
 
 Cette fiche est une tentative de synthèse de bonnes pratiques pour l'utilisation du langage PHP. [PHP - La bonne manière](https://eilgin.github.io/php-the-right-way/) ira beaucoup plus loin en détaillant les différents points.

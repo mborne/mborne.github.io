@@ -1,3 +1,8 @@
+---
+type: Concept
+description: Notion d'expression combinant opérateurs, valeurs et appels de fonctions, avec priorité et associativité des opérateurs.
+---
+
 # Les expressions
 
 !!! warning "En construction"

@@ -1,3 +1,8 @@
+---
+type: Patron de conception
+description: Patron de comportement structurant un traitement en une succession d'étapes modifiable dynamiquement, illustré par la validation de mots de passe selon le rôle.
+---
+
 # Chain of responsibility (Chaîne de responsabilité)
 
 ## Problème

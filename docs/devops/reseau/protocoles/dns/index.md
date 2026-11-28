@@ -1,3 +1,8 @@
+---
+type: Concept
+description: Principaux types d'enregistrements DNS, serveurs publics, outils de test, configuration de la résolution, cas des conteneurs et sécurité.
+---
+
 # DNS - La résolution de nom de domaine
 
 La fonctionnalité principale d'un serveur DNS est la conversion d'un nom (ex : `www.quadtreeworld.net`) en adresse IP (ex : `51.15.190.141`). Il offre toutefois d'autres fonctionnalités.

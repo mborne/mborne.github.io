@@ -1,3 +1,8 @@
+---
+type: Point de vue
+description: Panorama des types d'API (bibliothèques, services, API WEB en HTTP), de leurs complémentarités avec les outils CLI et des ressources pour concevoir et sécuriser des API REST.
+---
+
 # Les API WEB et les autres
 
 ## Contexte

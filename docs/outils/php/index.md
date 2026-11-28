@@ -1,4 +1,6 @@
 ---
+type: Langage de programmation
+description: "Langage de programmation web : scripts d'installation (PHP, Composer, Symfony CLI), gestion des dépendances, maintenance des versions et bonnes pratiques."
 tags:
     - Langage de programmation
     - PHP

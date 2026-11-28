@@ -1,3 +1,8 @@
+---
+type: Rubrique
+description: "Point d'entrée de la rubrique Architecture : cours sur les patrons de conception, API, refactoring, gestion des dépendances et roadmaps."
+---
+
 # Architecture
 
 !!!info "En construction"

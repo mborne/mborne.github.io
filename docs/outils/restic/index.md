@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: "Utilitaire de sauvegarde incrémentale : script d'installation du binaire et liens vers la documentation."
 tags:
     - Outil
     - Fichiers

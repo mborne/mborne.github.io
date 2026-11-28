@@ -1,3 +1,8 @@
+---
+type: Bonnes pratiques
+description: Illustration par un exemple et un contre-exemple de l'idempotence attendue des scripts de déploiement (ajout de clés SSH).
+---
+
 # L'idempotence des scripts de déploiement
 
 ## Cas d'école

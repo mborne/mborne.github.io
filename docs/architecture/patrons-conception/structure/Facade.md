@@ -1,3 +1,8 @@
+---
+type: Patron de conception
+description: Patron de structure offrant une interface simple aux cas d'usage courants d'un système complexe, illustré par une bibliothèque de triangulation.
+---
+
 # Facade
 
 ## Problème

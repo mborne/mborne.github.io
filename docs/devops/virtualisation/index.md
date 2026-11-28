@@ -1,3 +1,8 @@
+---
+type: Rubrique
+description: "Point d'entrée de la rubrique virtualisation : hyperviseurs et gestionnaires de VM utilisables sur un poste de travail (KVM, QEMU, Vagrant, WSL...)."
+---
+
 # DevOps - La virtualisation
 
 > 🤖 Rédaction assistée par IA.

@@ -1,3 +1,8 @@
+---
+type: Journal
+description: Historique des principales évolutions du site, de l'inventaire initial des dépôts en 2024 à la migration vers Zensical.
+---
+
 # Historique
 
 ## Migration vers Zensical

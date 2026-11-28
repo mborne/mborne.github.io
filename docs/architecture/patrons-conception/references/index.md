@@ -1,3 +1,8 @@
+---
+type: Panorama
+description: Bibliographie et catalogues en ligne de référence sur les patrons de conception, du GoF aux ressources plus accessibles.
+---
+
 # Les références
 
 ## Bibliographie

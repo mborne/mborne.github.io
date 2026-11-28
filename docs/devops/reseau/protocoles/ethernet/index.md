@@ -1,3 +1,8 @@
+---
+type: Concept
+description: "Fonctionnement d'Ethernet (couche 2) : adresses MAC, structure des trames, MTU, modes de diffusion, équipements et sécurité des switchs."
+---
+
 # Ethernet
 
 > 🤖 Rédaction assistée par IA.

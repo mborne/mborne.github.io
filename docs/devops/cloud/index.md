@@ -1,3 +1,8 @@
+---
+type: Point de vue
+description: Points clés pour choisir ses offres cloud service par service (IaaS, CaaS, PaaS, FaaS, SaaS), du stockage aux applications sans état.
+---
+
 # DevOps dans le cloud
 
 Cette fiche est une annexe du [cours-devops - DevOps dans le cloud](https://mborne.github.io/cours-devops/cloud.html).

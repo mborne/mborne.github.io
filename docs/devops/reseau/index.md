@@ -1,3 +1,8 @@
+---
+type: Rubrique
+description: "Point d'entrée de la rubrique réseaux : protocoles, virtualisation des réseaux, flux entrants et sortants, expérimentations."
+---
+
 # DevOps - Les réseaux
 
 <div class="grid cards" markdown>

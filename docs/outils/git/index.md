@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: Installation de git et outils de gestion de dépôts (GitHub CLI, git-manager, satis-gitlab), avec un rappel des conventional commits.
 tags:
     - Outil
     - Gestion de code

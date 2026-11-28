@@ -1,3 +1,8 @@
+---
+type: Outil
+description: "Orchestrateur de traitements de données : installation avec pip, démarrage d'un serveur auto-hébergé et liens vers la documentation et les exemples."
+---
+
 # Prefect
 
 [Prefect](https://docs.prefect.io/v3/get-started/index) est un orchestrateur de traitement de données.

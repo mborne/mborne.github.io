@@ -1,3 +1,8 @@
+---
+type: Rubrique
+description: "Point d'entrée des bonnes pratiques d'écriture du code : conventions de nommage et de codage, formatage automatique et analyse statique."
+---
+
 # Les bonnes pratiques
 
 !!! info "À construire"
