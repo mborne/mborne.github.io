@@ -4,7 +4,7 @@ tags:
     - Docs as code
 ---
 
-# Débuter avec l'usine logicielle
+# Documenter directement dans GitHub ou GitLab
 
 > 🤖 Rédaction assistée par IA.
 
