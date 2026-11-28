@@ -32,12 +32,6 @@ validation:
   links:
     # les ancres des liens internes doivent exister
     anchors: warn
-not_in_nav: |
-  # pages accessibles depuis le pied de page (overrides/partials/copyright.html)
-  /mentions-legales/index.md
-  /cookies/index.md
-  # fiches outils accessibles depuis outils/index.md (fil d'Ariane via overrides/partials/path.html)
-  /outils/
 nav:
   - Accueil: index.md
   - Programmation:
@@ -204,8 +198,7 @@ nav:
       - Générateurs de site: documentation/sites-web/index.md
       - Diaporamas: documentation/presentations/index.md
       - Enregistrement du terminal: documentation/terminal/index.md
-  - Outils:
-      - outils/index.md
+  - Outils: outils/index.md
   - Veille techno: veille/index.md
   - Historique: historique/index.md
 plugins:

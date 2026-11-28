@@ -30,10 +30,10 @@ npx -y markdown-link-check -c markdown-link-check.config.json ./docs
 
 ## Contrôle du site
 
-Le mode `--strict` signale notamment les **pages absentes de la navigation** (`nav` dans [mkdocs.yml](mkdocs.yml)) ainsi que les **liens et ancres internes cassés** :
+Le mode `--strict` interrompt la construction en cas d'avertissement (ex : **liens internes cassés**) :
 
 ```bash
-uv run mkdocs build --strict
+uv run zensical build --strict
 ```
 
 ## Ressources
