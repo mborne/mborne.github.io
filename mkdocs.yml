@@ -254,7 +254,8 @@ markdown_extensions:
       guess_lang: false
   - toc:
       permalink: true
-      toc_depth: 2-4
+      # 1-4 et non 2-4 : zensical déduit le titre de la page du H1 présent dans la TOC (sinon "Index")
+      toc_depth: 1-4
   - tables
   - footnotes
   - pymdownx.superfences
