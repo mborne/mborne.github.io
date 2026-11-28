@@ -15,10 +15,6 @@
 * [mapshaper](../outils/mapshaper/index.md) - Simplification, nettoyage topologique et conversion de données géographiques.
 * [osm2pgsql](https://osm2pgsql.org/doc/) - Chargement des données OpenStreetMap dans PostgreSQL/PostGIS.
 
-!!!info "En construction"
-
-    Voir [issue 9](https://github.com/mborne/mborne.github.io/issues/9) pour grass.
-
 ## Les services
 
 * [geoserver](../outils/geoserver/index.md) - Publication de services cartographiques OGC (WMS, WMTS, WFS).
