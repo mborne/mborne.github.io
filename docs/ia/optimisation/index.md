@@ -26,17 +26,17 @@ tags:
 
 ## Expérimentations
 
-Le dépôt [mborne/numpy-experiments](https://github.com/mborne/numpy-experiments#readme) (Python, Jupyter notebooks avec numpy, matplotlib et PyTorch) illustre ces méthodes :
+Le dépôt [mborne/py-experiments](https://github.com/mborne/py-experiments#readme) (Python, Jupyter notebooks avec numpy, matplotlib et PyTorch) illustre ces méthodes ([fitting](https://github.com/mborne/py-experiments/tree/master/fitting#readme) et [neural-networks](https://github.com/mborne/py-experiments/tree/master/neural-networks#readme)) :
 
 | Notebook | Problème | Méthode |
 | -------- | -------- | ------- |
-| [01-noisy-line](https://github.com/mborne/numpy-experiments/blob/master/01-noisy-line.ipynb) | Estimer une droite à partir de points bruités | Moindres carrés (`numpy.linalg.lstsq`) |
-| [02-noisy-circle](https://github.com/mborne/numpy-experiments/blob/master/02-noisy-circle.ipynb) | Estimer un cercle à partir de points bruités | Linéarisation itérative + moindres carrés |
-| [03-noisy-circle-gradient](https://github.com/mborne/numpy-experiments/blob/master/03-noisy-circle-gradient.ipynb) | Idem | Descente de gradient (dérivées symboliques) |
-| [04-noisy-circle-autograd](https://github.com/mborne/numpy-experiments/blob/master/04-noisy-circle-autograd.ipynb) | Idem | Descente de gradient (*autograd* PyTorch) |
-| [nn-two-classes-linear](https://github.com/mborne/numpy-experiments/blob/master/binary-classification/nn-two-classes-linear.ipynb) | Classer des points en deux classes séparables par une droite | Réseau de neurones à une couche |
-| [nn-two-classes-non-linear](https://github.com/mborne/numpy-experiments/blob/master/binary-classification/nn-two-classes-non-linear.ipynb) | Classer des points en deux classes concentriques | Réseau de neurones avec une couche cachée (ReLU) |
+| [01-noisy-line](https://github.com/mborne/py-experiments/blob/master/fitting/01-noisy-line.ipynb) | Estimer une droite à partir de points bruités | Moindres carrés (`numpy.linalg.lstsq`) |
+| [02-noisy-circle](https://github.com/mborne/py-experiments/blob/master/fitting/02-noisy-circle.ipynb) | Estimer un cercle à partir de points bruités | Linéarisation itérative + moindres carrés |
+| [03-noisy-circle-gradient](https://github.com/mborne/py-experiments/blob/master/fitting/03-noisy-circle-gradient.ipynb) | Idem | Descente de gradient (dérivées symboliques) |
+| [04-noisy-circle-autograd](https://github.com/mborne/py-experiments/blob/master/fitting/04-noisy-circle-autograd.ipynb) | Idem | Descente de gradient (*autograd* PyTorch) |
+| [01-two-classes-linear](https://github.com/mborne/py-experiments/blob/master/neural-networks/01-two-classes-linear.ipynb) | Classer des points en deux classes séparables par une droite | Réseau de neurones à une couche |
+| [02-two-classes-non-linear](https://github.com/mborne/py-experiments/blob/master/neural-networks/02-two-classes-non-linear.ipynb) | Classer des points en deux classes concentriques | Réseau de neurones avec une couche cachée (ReLU) |
 
 ## Ressources
 
-* [docs.pytorch.org - Learning PyTorch with Examples](https://docs.pytorch.org/tutorials/beginner/pytorch_with_examples.html)
+- [docs.pytorch.org - Learning PyTorch with Examples](https://docs.pytorch.org/tutorials/beginner/pytorch_with_examples.html)
