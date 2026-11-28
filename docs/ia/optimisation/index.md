@@ -39,4 +39,4 @@ Le dépôt [mborne/py-experiments](https://github.com/mborne/py-experiments#read
 
 ## Ressources
 
-* [docs.pytorch.org - Learning PyTorch with Examples](https://docs.pytorch.org/tutorials/beginner/pytorch_with_examples.html)
+- [docs.pytorch.org - Learning PyTorch with Examples](https://docs.pytorch.org/tutorials/beginner/pytorch_with_examples.html)
