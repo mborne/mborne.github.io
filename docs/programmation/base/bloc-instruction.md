@@ -1,6 +1,10 @@
 ---
 type: Concept
 description: "Notion de bloc d'instructions : syntaxe selon les langages, imbrication et lien avec la portée des variables."
+tags:
+    - Concept
+    - Programmation
+    - Concepts de base
 ---
 
 # Les blocs d'instructions

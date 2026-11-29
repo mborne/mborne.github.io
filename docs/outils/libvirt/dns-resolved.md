@@ -2,8 +2,10 @@
 type: Guide pratique
 description: Procédure pour configurer un domaine DNS sur un réseau libvirt (dnsmasq) afin de résoudre les noms des VM depuis l'hôte et depuis les autres VM.
 tags:
-    - Outil
+    - Guide pratique
+    - DevOps
     - Virtualisation
+    - DNS
 search:
     boost: 5
 ---

@@ -1,6 +1,9 @@
 ---
 type: Patron de conception
 description: Patron de structure rendant compatibles deux interfaces équivalentes, illustré par l'intégration d'une bibliothèque de transformation de coordonnées.
+tags:
+    - Patron de conception
+    - Architecture
 ---
 
 # Adapter (Adaptateur)

@@ -3,8 +3,8 @@ type: Outil
 description: "Client de bases de données open source multi-SGBD (SQLite, DuckDB, PostgreSQL, MySQL...) : installation et liens vers les éditions PRO et web."
 tags:
     - Outil
+    - DevOps
     - Base de données
-    - Client
 search:
     boost: 2
 ---

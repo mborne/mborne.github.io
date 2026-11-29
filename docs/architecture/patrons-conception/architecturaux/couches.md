@@ -1,6 +1,9 @@
 ---
 type: Patron de conception
 description: Patron appliquant le principe de responsabilité unique à l'échelle d'un système en empilant des couches spécialisées, illustré par les architectures n-tiers.
+tags:
+    - Patron de conception
+    - Architecture
 ---
 
 # Architecture en couche

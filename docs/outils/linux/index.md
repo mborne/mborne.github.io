@@ -1,6 +1,10 @@
 ---
 type: Rubrique
 description: "Liens utiles sur Linux : images cloud Ubuntu et Debian, namespaces et cgroups pour les conteneurs, compilation du noyau avec QEMU."
+tags:
+    - Rubrique
+    - DevOps
+    - Linux
 ---
 
 # Linux

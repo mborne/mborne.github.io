@@ -3,6 +3,7 @@ type: Outil
 description: "Plateforme de conteneurs : points clés, concepts, installation, ressources pour débuter et approfondir, images publiées et alternatives comme Podman."
 tags:
     - Outil
+    - DevOps
     - Conteneurs
     - Docker
 search:

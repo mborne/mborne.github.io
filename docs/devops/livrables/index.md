@@ -1,6 +1,10 @@
 ---
 type: Rubrique
 description: "Point d'entrée de la rubrique livrables : gestion sémantique de version et stockage des artefacts avant déploiement en production."
+tags:
+    - Rubrique
+    - DevOps
+    - Livrables
 ---
 
 # DevOps - Les livrables

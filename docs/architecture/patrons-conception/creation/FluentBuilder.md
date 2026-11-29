@@ -1,6 +1,9 @@
 ---
 type: Patron de conception
 description: Utilisation conjointe des patrons Builder et Fluent Interface illustrée par la construction de personnes avec géocodage de leur adresse.
+tags:
+    - Patron de conception
+    - Architecture
 ---
 
 # Couplage de Fluent Interface et Builder

@@ -1,6 +1,10 @@
 ---
 type: Concept
 description: Genèse de DevOps, du manifeste agile à l'automatisation des tests et au blocage DEV/OPS sur le déploiement, avec schéma de synthèse et références.
+tags:
+    - Concept
+    - DevOps
+    - Culture DevOps
 ---
 
 # Les origines de DevOps

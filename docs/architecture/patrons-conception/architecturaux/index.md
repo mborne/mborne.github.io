@@ -1,6 +1,10 @@
 ---
 type: Rubrique
 description: "Point d'entrée des patrons architecturaux : injection de dépendances, couches, microservices, MVC, architecture pilotée par les événements et MapReduce."
+tags:
+    - Rubrique
+    - Architecture
+    - Patrons de conception
 ---
 
 # Les patrons architecturaux

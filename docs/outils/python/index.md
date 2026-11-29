@@ -3,7 +3,9 @@ type: Langage de programmation
 description: "Langage de programmation : gestion des dépendances et des environnements, bibliothèques de calcul, données spatiales, cartographie, machine learning et prototypage."
 tags:
     - Langage de programmation
+    - Programmation
     - Python
+    - Gestion des dépendances
 search:
     boost: 5
 ---

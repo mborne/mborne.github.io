@@ -42,22 +42,26 @@ Ce depot contient la source du site https://mborne.github.io, genere avec [Zensi
 ## Regle creation fiche outil/service
 
 - Les fiches sont au format `docs/outils/{nom}/index.md` (ne pas utiliser `README.md`, réservé aux dossiers d'exemples de code).
-- Les metadonnees YAML doivent etre renseignees (`type: Outil`, `description`, tags).
-- Les tags existants peuvent etre recuperes depuis `docs/outils/index.md`.
+- Les metadonnees YAML doivent etre renseignees (`type: Outil`, `description`, `tags`) : voir la regle metadonnees OKF ci-dessous.
+- Pour apparaitre dans une section de `docs/outils/index.md`, la fiche porte le tag de sujet correspondant (titres de section = valeurs `include` des listes).
 - La mention "> 🤖 Rédaction assistée par IA." doit etre presente dans les fiches generees par IA.
-- La fiche n'est **pas** ajoutee dans `nav` : elle apparait dans `docs/outils/index.md` via ses tags (listes `<!-- material/tags { include: [...] } -->`) et son fil d'Ariane "Accueil > Outils" est calcule par `overrides/partials/path.html`.
+- La fiche n'est **pas** ajoutee dans `nav` : elle apparait dans `docs/outils/index.md` via ses tags (listes `<!-- material/tags { include: [...], exclude: [...], scope: true } -->`) et son fil d'Ariane "Accueil > Outils" est calcule par `overrides/partials/path.html`.
+- Dans ces listes, `scope: true` limite aux pages de `docs/outils/` et `exclude` ecarte les types autres que `Outil` et `Langage de programmation` (guides, concepts...) : conserver ces options et completer `exclude` si un type est ajoute.
 
-## Regle metadonnees OKF (`type` et `description`)
+## Regle metadonnees OKF (`type`, `description` et `tags`)
 
 Chaque page porte un en-tete YAML inspire de l'[Open Knowledge Format (OKF)](docs/ia/llm/okf/index.md) (voir [issue #38](https://github.com/mborne/mborne.github.io/issues/38)) :
 
 - `type` (obligatoire, premiere cle) : une valeur de la liste ci-dessous.
-- `description` (obligatoire, juste apres `type`) : une phrase en francais (80 a 160 caracteres, point final, sans Markdown) resumant ce que la page apporte. Entourer de guillemets doubles si elle contient `: `.
+- `description` (obligatoire, juste apres `type`) : une phrase en francais (80 a 160 caracteres, point final, sans Markdown) resumant ce que la page apporte. Entourer de guillemets doubles si elle contient deux-points suivis d'une espace.
 - Les pages `index.md` portent aussi ces metadonnees (pas de conformite stricte OKF sur les `index.md`, qui restent des pages de contenu MkDocs).
 
 | `type` | Usage |
 | ------ | ----- |
-| `Rubrique` | Page d'accueil d'une rubrique (renvoie principalement vers d'autres pages) |
+| `Site` | Page d'accueil du site |
+| `Thème` | Page d'accueil d'une entree de premier niveau de `nav` (Programmation, Architecture, DevOps, DevSecOps, IA, Documentation) |
+| `Rubrique` | Page d'accueil d'une sous-section d'un theme (renvoie principalement vers d'autres pages) |
+| `Index` | Page construite principalement par des listes de tags (`outils/index.md`, `tags/index.md`) |
 | `Concept` | Explication d'une notion (programmation, reseau, DevOps, IA...) |
 | `Point de vue` | Reflexion argumentee, prise de recul ou position defendue sur un sujet |
 | `Patron de conception` | Fiche d'un patron (`architecture/patrons-conception/`) |
@@ -72,6 +76,28 @@ Chaque page porte un en-tete YAML inspire de l'[Open Knowledge Format (OKF)](doc
 | `Information légale` | Page presente par obligation legale (mentions legales, cookies) |
 | `Journal` | Historique des evolutions groupe par date (equivalent du `log.md` OKF) |
 | `Document` | Type de repli, uniquement si aucun autre type ne convient (plusieurs pages `Document` similaires = type manquant a ajouter) |
+
+Les `tags` (obligatoires, juste apres `description`, liste indentee de 4 espaces ; facultatifs pour les pages du site, voir ci-dessous) suivent un vocabulaire controle, dans cet ordre :
+
+1. **Le type** : meme valeur que `type` (permet d'afficher, filtrer et lister les pages par type dans le site).
+2. **Un tag de domaine** : `Programmation`, `Architecture`, `DevOps`, `Sécurité`, `Documentation`, `IA`, `Données géographiques`.
+3. **Zero a trois tags de sujet**, uniquement parmi :
+
+| Domaine | Tags de sujet |
+| ------- | ------------- |
+| Programmation | `Concepts de base`, `Mémoire`, `Structures de données`, `Système et interfaçage`, `POO`, `Programmation générique`, `Gestion des dépendances`, `C++`, `Java`, `JavaScript`, `Python`, `PHP`, `Rust`, `Go` |
+| Architecture | `Patrons de conception`, `API`, `Refactoring` |
+| DevOps | `Culture DevOps`, `Virtualisation`, `Conteneurs`, `Docker`, `Kubernetes`, `Infrastructure as code`, `Cloud`, `Livrables`, `Réseau`, `DNS`, `Proxy sortant`, `Linux`, `Windows`, `WSL`, `GPU`, `Base de données`, `Fichiers`, `Gestion de code` |
+| Sécurité | `Durcissement`, `Supply chain`, `Scanner de vulnérabilités`, `Scanner de secret`, `Antivirus`, `Génération de certificats`, `Sandboxing agent IA` |
+| Documentation | `Docs as code`, `Markdown`, `Schémas` |
+| IA | `LLM`, `MCP`, `OKF`, `Synthèse vocale` |
+| Données géographiques | `OGC` |
+
+- Un tag de sujet peut etre utilise hors de son domaine (ex : `Supply chain` sur une page DevOps).
+- Les tags de langage ne s'appliquent qu'aux pages propres a un langage (pas aux pages comparant plusieurs langages).
+- Ne pas repeter le type en sujet (ex : pas de `Patrons de conception` sur une page `type: Patron de conception`).
+- Ne pas creer de tag pour une seule page : proposer l'ajout au vocabulaire quand un sujet regroupe plusieurs pages.
+- Les pages propres au site (accueil, historique, mentions legales, cookies, index des tags) ne portent pas de `tags` (seulement `type` et `description`).
 
 ## Regle exemples d'implementation multi-langages
 

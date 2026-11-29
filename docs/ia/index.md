@@ -1,6 +1,12 @@
 ---
-type: Rubrique
-description: "Point d'entrée de la rubrique IA : optimisation, LLM, modèles locaux, développement, OKF, MCP et retours d'expérimentations."
+type: Thème
+description: "Point d'entrée du thème IA : optimisation, LLM, modèles locaux, développement, OKF, MCP et retours d'expérimentations."
+tags:
+    - Thème
+    - IA
+    - LLM
+    - MCP
+    - OKF
 ---
 
 # Intelligence artificielle

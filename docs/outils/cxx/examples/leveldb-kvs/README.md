@@ -1,6 +1,10 @@
 ---
 type: Exemple de code
 description: Expérimentation C++ d'un stockage clé-valeur simple reposant sur LevelDB et boost::serialization, avec construction CMake, tests et benchmark.
+tags:
+    - Exemple de code
+    - Programmation
+    - C++
 ---
 
 # leveldb-kvs

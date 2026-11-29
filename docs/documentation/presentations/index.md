@@ -1,6 +1,10 @@
 ---
 type: Panorama
 description: Outils pour générer des diaporamas HTML à partir de Markdown (Marp, reveal.js, remark) et exemples de supports de cours.
+tags:
+    - Panorama
+    - Documentation
+    - Markdown
 ---
 
 # Les diaporamas

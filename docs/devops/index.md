@@ -1,6 +1,10 @@
 ---
-type: Rubrique
-description: "Point d'entrée de la rubrique DevOps : origines, principes, Infrastructure as Code, virtualisation, livrables, réseaux et cloud."
+type: Thème
+description: "Point d'entrée du thème DevOps : origines, principes, Infrastructure as Code, virtualisation, livrables, réseaux et cloud."
+tags:
+    - Thème
+    - DevOps
+    - Culture DevOps
 ---
 
 # DevOps

@@ -1,6 +1,10 @@
 ---
 type: Rubrique
 description: "Point d'entrée des concepts de base communs aux langages : instructions, blocs, variables, types, opérateurs, expressions, boucles et fonctions."
+tags:
+    - Rubrique
+    - Programmation
+    - Concepts de base
 ---
 
 # Les concepts de base

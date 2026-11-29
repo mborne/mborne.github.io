@@ -1,6 +1,9 @@
 ---
 type: Patron de conception
 description: Patron consistant à fournir ses dépendances à une classe plutôt que de la laisser les créer, avec exemple d'implémentation, conteneurs IoC et mises en garde.
+tags:
+    - Patron de conception
+    - Architecture
 ---
 
 # Injection de dépendances

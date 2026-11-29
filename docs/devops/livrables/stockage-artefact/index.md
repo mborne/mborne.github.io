@@ -1,6 +1,10 @@
 ---
 type: Panorama
 description: "Sélection de solutions pour stocker les livrables : dépôts publics, gestionnaires d'artefacts et releases GitHub, GitLab ou Gitea."
+tags:
+    - Panorama
+    - DevOps
+    - Livrables
 ---
 
 # DevOps - Le stockage des livrables

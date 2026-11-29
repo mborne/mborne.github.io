@@ -3,9 +3,9 @@ type: Outil
 description: "Notes complémentaires au cours DevOps avec Kubernetes : distributions, clients, Pods, charges de travail, services, configuration, stockage et RBAC."
 tags:
     - Outil
-    - Conteneur
-    - Cluster
+    - DevOps
     - Kubernetes
+    - Conteneurs
 search:
     boost: 5
 ---

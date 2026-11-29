@@ -1,6 +1,10 @@
 ---
 type: Outil
 description: "Expérimentations autour de PostgreSQL : chargement de jeux de données dans PostGIS et gestion de l'historique des données."
+tags:
+    - Outil
+    - DevOps
+    - Base de données
 ---
 
 # PostgreSQL

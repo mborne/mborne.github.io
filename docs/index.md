@@ -1,5 +1,5 @@
 ---
-type: Rubrique
+type: Site
 description: Supports de cours (patrons de conception, architecture des SI, DevOps) et base de connaissances sur l'architecture, le DevOps, les données géographiques et l'IA.
 ---
 

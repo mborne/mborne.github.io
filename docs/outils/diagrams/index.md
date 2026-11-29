@@ -5,6 +5,7 @@ tags:
     - Outil
     - Documentation
     - Schémas
+    - Docs as code
 search:
     boost: 2
 ---

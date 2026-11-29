@@ -3,8 +3,8 @@ type: Outil
 description: "Outil de VM Linux locales en ligne de commande : installation, principales commandes, montages, accès SSH, personnalisation (proxy) et limites GPU et KVM."
 tags:
     - Outil
+    - DevOps
     - Virtualisation
-    - Lima VM
 search:
     boost: 2
 ---

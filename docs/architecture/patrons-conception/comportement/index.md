@@ -1,6 +1,10 @@
 ---
 type: Rubrique
 description: "Point d'entrée des patrons de comportement : Iterator, Template Method, Strategy, Visitor, Chain of responsibility et compléments."
+tags:
+    - Rubrique
+    - Architecture
+    - Patrons de conception
 ---
 
 # Les patrons de comportement

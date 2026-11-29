@@ -2,10 +2,11 @@
 type: Outil
 description: "Sous-système Linux de Windows : installation, gestion des instances, sauvegarde, configuration (wsl.conf, .wslconfig, KVM) et limites d'isolation."
 tags:
+    - Outil
+    - DevOps
     - Virtualisation
-    - Windows
     - WSL
-    - WSL2
+    - Windows
 search:
     boost: 5
 ---

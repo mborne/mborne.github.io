@@ -3,6 +3,7 @@ type: Outil
 description: "Outil d'initialisation automatique des instances cloud au démarrage : points clés, exemple cloud-config, statut, logs, validation et débogage."
 tags:
     - Outil
+    - DevOps
     - Infrastructure as code
     - Cloud
 search:

@@ -1,6 +1,11 @@
 ---
 type: Concept
 description: "Différences entre langages qui influencent la mise en oeuvre des patrons de conception : typage, signatures, mémoire, concepts complémentaires et patrons intégrés."
+tags:
+    - Concept
+    - Architecture
+    - Patrons de conception
+    - POO
 ---
 
 # Les spécificités des langages

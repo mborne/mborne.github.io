@@ -1,6 +1,11 @@
 ---
 type: Tutoriel
 description: TP guidé de refactoring d'une API Express de calcul de plus court chemin en TypeScript, jusqu'à l'introduction d'une stratégie A-star.
+tags:
+    - Tutoriel
+    - Architecture
+    - Refactoring
+    - Patrons de conception
 ---
 
 # TP - Refactoring de traitement de graphe

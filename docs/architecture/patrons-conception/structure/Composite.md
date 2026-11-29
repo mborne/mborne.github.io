@@ -1,6 +1,9 @@
 ---
 type: Patron de conception
 description: Patron de structure traitant uniformément feuilles et noeuds d'un arbre, illustré par des formes et des groupes de formes dans un éditeur.
+tags:
+    - Patron de conception
+    - Architecture
 ---
 
 # Composite

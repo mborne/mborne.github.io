@@ -1,6 +1,10 @@
 ---
 type: Rubrique
 description: "Point d'entrée des annexes du cours sur les patrons de conception : création, structure, comportement, TP, patrons architecturaux, cloud et spécificités des langages."
+tags:
+    - Rubrique
+    - Architecture
+    - Patrons de conception
 ---
 
 # Les patrons de conception

@@ -1,6 +1,10 @@
 ---
 type: Rubrique
 description: "Point d'entrée de la rubrique Infrastructure as Code : principes, bonnes pratiques (idempotence, cohabitation...) et outils d'automatisation."
+tags:
+    - Rubrique
+    - DevOps
+    - Infrastructure as code
 ---
 
 # Infrastructure as Code

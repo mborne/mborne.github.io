@@ -3,7 +3,9 @@ type: Outil
 description: "Création de VM de développement reproductibles à partir d'un Vagrantfile : installation, utilisation et remarques suite au changement de licence."
 tags:
     - Outil
+    - DevOps
     - Infrastructure as code
+    - Virtualisation
 search:
     boost: 5
 ---

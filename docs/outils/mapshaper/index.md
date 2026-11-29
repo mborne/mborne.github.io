@@ -4,7 +4,6 @@ description: "Outil d'édition et de conversion de données géographiques : sim
 tags:
     - Outil
     - Données géographiques
-    - Simplification
 search:
     boost: 2
 ---

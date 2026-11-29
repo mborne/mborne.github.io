@@ -1,6 +1,11 @@
 ---
 type: Outil
 description: Création d'environnements Python isolés, illustrée par l'installation de Jupyter dans un environnement virtuel.
+tags:
+    - Outil
+    - Programmation
+    - Python
+    - Gestion des dépendances
 ---
 
 # virtualenv

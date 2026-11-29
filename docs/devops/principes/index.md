@@ -1,6 +1,10 @@
 ---
 type: Panorama
 description: "Ressources sur les principes de DevOps : le framework CALMS, la culture, le Lean, les métriques et les tests."
+tags:
+    - Panorama
+    - DevOps
+    - Culture DevOps
 ---
 
 # Les principes de DevOps

@@ -2,8 +2,9 @@
 type: Concept
 description: "Principe de fonctionnement d'un LLM : réseau de neurones de type Transformeur, tokens et lien entre taille du modèle et puissance."
 tags:
+    - Concept
+    - IA
     - LLM
-    - Principe de fonctionnement
 ---
 
 # Les LLM - Principe de fonctionnement

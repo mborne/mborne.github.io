@@ -3,7 +3,9 @@ type: Langage de programmation
 description: "Langage compilé de même niveau que C++ garantissant la sûreté mémoire et l'absence de race conditions : installation, rustc, cargo et exemples."
 tags:
     - Langage de programmation
+    - Programmation
     - Rust
+    - Gestion des dépendances
 search:
     boost: 5
 ---

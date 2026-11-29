@@ -4,7 +4,6 @@ description: "Serveur open source de diffusion de données géographiques via WM
 tags:
     - Outil
     - Données géographiques
-    - Service
     - OGC
 search:
     boost: 2

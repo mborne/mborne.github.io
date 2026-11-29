@@ -1,6 +1,10 @@
 ---
 type: Rubrique
 description: "Point d'entrée des patrons de structure : Facade, Decorator, Composite, Adapter et Bridge pour assembler classes et objets de façon souple."
+tags:
+    - Rubrique
+    - Architecture
+    - Patrons de conception
 ---
 
 # Les patrons de structure

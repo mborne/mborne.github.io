@@ -2,8 +2,9 @@
 type: Point de vue
 description: "Techniques d'affichage des réponses d'un LLM par l'application : formatage Markdown, cartographie et interaction avec un SIG."
 tags:
+    - Point de vue
+    - IA
     - LLM
-    - Rendu
 ---
 
 # Les LLM - Techniques de rendu

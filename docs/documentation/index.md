@@ -1,9 +1,15 @@
 ---
-type: Rubrique
-description: "Point d'entrée de la rubrique Documentation : Markdown, docs as code, schémas, générateurs de site, diaporamas et enregistrement du terminal."
+type: Thème
+description: "Point d'entrée du thème Documentation : Markdown, docs as code, schémas, générateurs de site, diaporamas et enregistrement du terminal."
+tags:
+    - Thème
+    - Documentation
+    - Markdown
+    - Docs as code
+    - Schémas
 ---
 
-# La documentation
+# Documentation
 
 Cette rubrique est une annexe du [cours-devops - Les principes de DevOps](https://mborne.github.io/cours-devops/principes.html#49) où l'approche *Docs as code* est présentée. Elle la complète pour **faire le lien avec l'IA** (voir [Markdown](markdown/index.md#linteret-pour-lia)) et pour **guider dans la mise en oeuvre** (voir [Docs as code](docs-as-code/index.md#debuter-sans-ecrire-de-code)).
 

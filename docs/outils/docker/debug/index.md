@@ -1,6 +1,12 @@
 ---
 type: Guide pratique
 description: "Solutions aux problèmes Docker fréquents : proxy sortant, serveur DNS spécifique et dépôt d'images privé en HTTP."
+tags:
+    - Guide pratique
+    - DevOps
+    - Docker
+    - Proxy sortant
+    - DNS
 ---
 
 # Docker - résoudre les problèmes fréquents

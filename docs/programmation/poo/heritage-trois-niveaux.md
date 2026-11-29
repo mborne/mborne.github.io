@@ -1,6 +1,10 @@
 ---
 type: Concept
 description: Combinaison d'une interface, d'une classe abstraite et de classes concrètes pour mutualiser le code, avec lien vers le patron Template Method.
+tags:
+    - Concept
+    - Programmation
+    - POO
 ---
 
 # L'héritage à trois niveaux

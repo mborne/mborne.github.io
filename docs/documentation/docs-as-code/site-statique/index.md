@@ -2,9 +2,9 @@
 type: Guide pratique
 description: Publication d'une documentation Markdown sous forme de site statique avec Material for MkDocs sur GitHub Pages ou GitLab Pages.
 tags:
+    - Guide pratique
     - Documentation
     - Docs as code
-    - MkDocs
 ---
 
 # Publier un site statique

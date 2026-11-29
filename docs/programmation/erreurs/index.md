@@ -1,6 +1,9 @@
 ---
 type: Concept
 description: Formes que prend la gestion des erreurs selon les langages et paradigmes, des codes de retour aux exceptions.
+tags:
+    - Concept
+    - Programmation
 ---
 
 # La gestion des erreurs

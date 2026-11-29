@@ -1,6 +1,11 @@
 ---
 type: Concept
 description: "Mécanisme du noyau Linux isolant processus, réseau, montages ou utilisateurs, à la base des conteneurs : types, commandes et exemple avec Docker."
+tags:
+    - Concept
+    - DevOps
+    - Linux
+    - Conteneurs
 ---
 
 # Les namespaces Linux

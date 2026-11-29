@@ -3,6 +3,7 @@ type: Langage de programmation
 description: "Langage Go, de plus en plus présent dans l'outillage DevOps : motivation, installation et ressources pour l'apprendre."
 tags:
     - Langage de programmation
+    - Programmation
     - Go
 search:
     boost: 1

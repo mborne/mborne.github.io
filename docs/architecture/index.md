@@ -1,6 +1,12 @@
 ---
-type: Rubrique
-description: "Point d'entrée de la rubrique Architecture : cours sur les patrons de conception, API, refactoring, gestion des dépendances et roadmaps."
+type: Thème
+description: "Point d'entrée du thème Architecture : cours sur les patrons de conception, API, refactoring, gestion des dépendances et roadmaps."
+tags:
+    - Thème
+    - Architecture
+    - Patrons de conception
+    - API
+    - Refactoring
 ---
 
 # Architecture

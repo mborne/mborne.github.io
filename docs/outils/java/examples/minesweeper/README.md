@@ -1,6 +1,10 @@
 ---
 type: Exemple de code
 description: Implémentation du démineur en Java, avec les pré-requis OpenJDK et Maven et les commandes de construction et d'exécution.
+tags:
+    - Exemple de code
+    - Programmation
+    - Java
 ---
 
 # minesweeper

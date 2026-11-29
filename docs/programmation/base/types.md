@@ -1,6 +1,10 @@
 ---
 type: Concept
 description: "Notion de type : types primitifs, typage statique ou dynamique, fort ou faible, tableaux, structures, énumérations et alias, comparés entre langages."
+tags:
+    - Concept
+    - Programmation
+    - Concepts de base
 ---
 
 # Les types

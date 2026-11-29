@@ -1,6 +1,9 @@
 ---
 type: Patron de conception
 description: Patron partageant le squelette d'un traitement dans une classe parente en faisant varier certaines étapes, comparé à Strategy sur le même cas d'école.
+tags:
+    - Patron de conception
+    - Architecture
 ---
 
 # Template Method (Patron de méthode)

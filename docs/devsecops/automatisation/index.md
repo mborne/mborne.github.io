@@ -1,6 +1,10 @@
 ---
 type: Panorama
 description: "Sélection d'outils pour automatiser les contrôles de sécurité : durcissement des serveurs, configuration TLS et entêtes de sécurité."
+tags:
+    - Panorama
+    - Sécurité
+    - Durcissement
 ---
 
 # DevSecOps - l'automatisation des contrôles et des correctifs

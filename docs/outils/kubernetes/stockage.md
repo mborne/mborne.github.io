@@ -1,6 +1,10 @@
 ---
 type: Concept
 description: "Vue d'ensemble du stockage dans Kubernetes : types de volumes, pilotes CSI, PVC et StorageClass, modes d'accès RWO/RWX, StatefulSet et mises en garde."
+tags:
+    - Concept
+    - DevOps
+    - Kubernetes
 ---
 
 # Kubernetes - les volumes et le stockage

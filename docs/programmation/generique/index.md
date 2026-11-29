@@ -1,6 +1,10 @@
 ---
 type: Concept
 description: Notion de programmation générique fondée sur les paramètres de type et présentation des deux approches, génération de code et restriction de type.
+tags:
+    - Concept
+    - Programmation
+    - Programmation générique
 ---
 
 # La programmation générique

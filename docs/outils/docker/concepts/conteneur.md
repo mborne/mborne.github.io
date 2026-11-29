@@ -2,9 +2,10 @@
 type: Concept
 description: Notion de conteneur Docker, instance d'une image, avec les commandes utiles pour les lister, démarrer, arrêter, inspecter et suivre leurs journaux.
 tags:
-    - Docker
     - Concept
-    - Container
+    - DevOps
+    - Conteneurs
+    - Docker
 ---
 
 # Docker - les conteneurs

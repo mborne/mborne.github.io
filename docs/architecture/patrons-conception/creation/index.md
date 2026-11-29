@@ -1,6 +1,10 @@
 ---
 type: Rubrique
 description: "Point d'entrée des patrons de création : Singleton, Prototype, Factory, Builder et compléments pour découpler l'usage des objets de leur création."
+tags:
+    - Rubrique
+    - Architecture
+    - Patrons de conception
 ---
 
 # Les patrons de création

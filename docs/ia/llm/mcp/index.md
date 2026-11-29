@@ -1,6 +1,10 @@
 ---
 type: Concept
 description: Protocole standardisant la mise à disposition d'outils, de ressources et de prompts pour les agents LLM, avec exemples de serveurs, catalogues, clients et frameworks.
+tags:
+    - Concept
+    - IA
+    - MCP
 ---
 
 # MCP (Model Context Protocol)

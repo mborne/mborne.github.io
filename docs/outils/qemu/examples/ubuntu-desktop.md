@@ -1,6 +1,10 @@
 ---
 type: Guide pratique
 description: "Procédure pour installer une VM Ubuntu Desktop avec QEMU/KVM : téléchargement et vérification de l'ISO, création du disque qcow2 et démarrages."
+tags:
+    - Guide pratique
+    - DevOps
+    - Virtualisation
 ---
 
 # QEMU - Création d'une VM Ubuntu Desktop

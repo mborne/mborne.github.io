@@ -1,6 +1,9 @@
 ---
 type: Concept
 description: "Concepts de base de la programmation fonctionnelle appliqués aux collections : générateurs, fonctions anonymes, map, filter et reduce."
+tags:
+    - Concept
+    - Programmation
 ---
 
 # La programmation fonctionnelle

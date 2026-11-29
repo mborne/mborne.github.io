@@ -1,6 +1,10 @@
 ---
 type: Panorama
 description: Générateurs de site statique transformant des fichiers Markdown en site web (Jekyll, MkDocs, Zensical, Docsify) avec des exemples de mise en oeuvre.
+tags:
+    - Panorama
+    - Documentation
+    - Docs as code
 ---
 
 # Générateurs de site

@@ -1,6 +1,9 @@
 ---
 type: Patron de conception
 description: Patron de création construisant un objet complexe par étapes, illustré par une triangulation de Delaunay, avec couplage Fluent Interface et mises en garde.
+tags:
+    - Patron de conception
+    - Architecture
 ---
 
 # Builder (Monteur)

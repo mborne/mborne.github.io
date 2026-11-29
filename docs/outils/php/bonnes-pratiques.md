@@ -1,6 +1,11 @@
 ---
 type: Bonnes pratiques
 description: Synthèse de bonnes pratiques PHP pour la gestion des dépendances, la qualité, la scalabilité et la sécurité (XSS, injections SQL, organisation des dossiers).
+tags:
+    - Bonnes pratiques
+    - Programmation
+    - PHP
+    - Gestion des dépendances
 ---
 
 # PHP - Les bonnes pratiques

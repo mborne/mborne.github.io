@@ -1,6 +1,10 @@
 ---
 type: Point de vue
 description: Intérêt du format Markdown pour la documentation et pour l'IA, ses limites (variantes, ancres, tableaux) et des ressources pour apprendre la syntaxe.
+tags:
+    - Point de vue
+    - Documentation
+    - Markdown
 ---
 
 # Rédiger la documentation en Markdown

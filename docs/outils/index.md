@@ -1,47 +1,50 @@
 ---
-type: Rubrique
-description: "Point d'entrée de la rubrique Outils : aide-mémoire et scripts d'installation classés par thème (langages, virtualisation, conteneurs, Kubernetes, sécurité...)."
+type: Index
+description: "Index des outils : aide-mémoire et scripts d'installation classés par thème (langages, virtualisation, conteneurs, Kubernetes, sécurité...)."
+tags:
+    - Index
+    - DevOps
 ---
 
 # Les outils
 
 Ce dossier regroupe des **notes (aide mémoire)** et des **scripts d'installation** pour différents outils.
 
-<!-- material/tags { include: [Langage de programmation] } -->
+<!-- material/tags { include: [Langage de programmation], exclude: [Site, Thème, Index, Rubrique, Concept, Point de vue, Patron de conception, Guide pratique, Bonnes pratiques, Tutoriel, Panorama, Retour d'expérience, Exemple de code, Information légale, Journal, Document], scope: true } -->
 
-<!-- material/tags { include: [Virtualisation] } -->
+<!-- material/tags { include: [Virtualisation], exclude: [Site, Thème, Index, Rubrique, Concept, Point de vue, Patron de conception, Guide pratique, Bonnes pratiques, Tutoriel, Panorama, Retour d'expérience, Exemple de code, Information légale, Journal, Document], scope: true } -->
 
-<!-- material/tags { include: [Conteneurs] } -->
+<!-- material/tags { include: [Conteneurs], exclude: [Site, Thème, Index, Rubrique, Concept, Point de vue, Patron de conception, Guide pratique, Bonnes pratiques, Tutoriel, Panorama, Retour d'expérience, Exemple de code, Information légale, Journal, Document], scope: true } -->
 
-<!-- material/tags { include: [Kubernetes] } -->
+<!-- material/tags { include: [Kubernetes], exclude: [Site, Thème, Index, Rubrique, Concept, Point de vue, Patron de conception, Guide pratique, Bonnes pratiques, Tutoriel, Panorama, Retour d'expérience, Exemple de code, Information légale, Journal, Document], scope: true } -->
 
-<!-- material/tags { include: [Infrastructure as code] } -->
+<!-- material/tags { include: [Infrastructure as code], exclude: [Site, Thème, Index, Rubrique, Concept, Point de vue, Patron de conception, Guide pratique, Bonnes pratiques, Tutoriel, Panorama, Retour d'expérience, Exemple de code, Information légale, Journal, Document], scope: true } -->
 
-<!-- material/tags { include: [Base de données] } -->
+<!-- material/tags { include: [Base de données], exclude: [Site, Thème, Index, Rubrique, Concept, Point de vue, Patron de conception, Guide pratique, Bonnes pratiques, Tutoriel, Panorama, Retour d'expérience, Exemple de code, Information légale, Journal, Document], scope: true } -->
 
-<!-- material/tags { include: [Génération de certificats] } -->
+<!-- material/tags { include: [Génération de certificats], exclude: [Site, Thème, Index, Rubrique, Concept, Point de vue, Patron de conception, Guide pratique, Bonnes pratiques, Tutoriel, Panorama, Retour d'expérience, Exemple de code, Information légale, Journal, Document], scope: true } -->
 
-<!-- material/tags { include: [Fichiers] } -->
+<!-- material/tags { include: [Fichiers], exclude: [Site, Thème, Index, Rubrique, Concept, Point de vue, Patron de conception, Guide pratique, Bonnes pratiques, Tutoriel, Panorama, Retour d'expérience, Exemple de code, Information légale, Journal, Document], scope: true } -->
 
-<!-- material/tags { include: [Réseau] } -->
+<!-- material/tags { include: [Réseau], exclude: [Site, Thème, Index, Rubrique, Concept, Point de vue, Patron de conception, Guide pratique, Bonnes pratiques, Tutoriel, Panorama, Retour d'expérience, Exemple de code, Information légale, Journal, Document], scope: true } -->
 
-<!-- material/tags { include: [LLM] } -->
+<!-- material/tags { include: [LLM], exclude: [Site, Thème, Index, Rubrique, Concept, Point de vue, Patron de conception, Guide pratique, Bonnes pratiques, Tutoriel, Panorama, Retour d'expérience, Exemple de code, Information légale, Journal, Document], scope: true } -->
 
-<!-- material/tags { include: [Sandboxing agent IA] } -->
+<!-- material/tags { include: [Sandboxing agent IA], exclude: [Site, Thème, Index, Rubrique, Concept, Point de vue, Patron de conception, Guide pratique, Bonnes pratiques, Tutoriel, Panorama, Retour d'expérience, Exemple de code, Information légale, Journal, Document], scope: true } -->
 
-<!-- material/tags { include: [Synthèse vocale] } -->
+<!-- material/tags { include: [Synthèse vocale], exclude: [Site, Thème, Index, Rubrique, Concept, Point de vue, Patron de conception, Guide pratique, Bonnes pratiques, Tutoriel, Panorama, Retour d'expérience, Exemple de code, Information légale, Journal, Document], scope: true } -->
 
-<!-- material/tags { include: [Antivirus] } -->
+<!-- material/tags { include: [Antivirus], exclude: [Site, Thème, Index, Rubrique, Concept, Point de vue, Patron de conception, Guide pratique, Bonnes pratiques, Tutoriel, Panorama, Retour d'expérience, Exemple de code, Information légale, Journal, Document], scope: true } -->
 
-<!-- material/tags { include: [Scanner de secret] } -->
+<!-- material/tags { include: [Scanner de secret], exclude: [Site, Thème, Index, Rubrique, Concept, Point de vue, Patron de conception, Guide pratique, Bonnes pratiques, Tutoriel, Panorama, Retour d'expérience, Exemple de code, Information légale, Journal, Document], scope: true } -->
 
-<!-- material/tags { include: [Scanner de vulnérabilités] } -->
+<!-- material/tags { include: [Scanner de vulnérabilités], exclude: [Site, Thème, Index, Rubrique, Concept, Point de vue, Patron de conception, Guide pratique, Bonnes pratiques, Tutoriel, Panorama, Retour d'expérience, Exemple de code, Information légale, Journal, Document], scope: true } -->
 
-<!-- material/tags { include: [Supply chain] } -->
+<!-- material/tags { include: [Supply chain], exclude: [Site, Thème, Index, Rubrique, Concept, Point de vue, Patron de conception, Guide pratique, Bonnes pratiques, Tutoriel, Panorama, Retour d'expérience, Exemple de code, Information légale, Journal, Document], scope: true } -->
 
-<!-- material/tags { include: [Gestion de code] } -->
+<!-- material/tags { include: [Gestion de code], exclude: [Site, Thème, Index, Rubrique, Concept, Point de vue, Patron de conception, Guide pratique, Bonnes pratiques, Tutoriel, Panorama, Retour d'expérience, Exemple de code, Information légale, Journal, Document], scope: true } -->
 
-<!-- material/tags { include: [Documentation] } -->
+<!-- material/tags { include: [Documentation], exclude: [Site, Thème, Index, Rubrique, Concept, Point de vue, Patron de conception, Guide pratique, Bonnes pratiques, Tutoriel, Panorama, Retour d'expérience, Exemple de code, Information légale, Journal, Document], scope: true } -->
 
 <!--
 

@@ -1,6 +1,10 @@
 ---
 type: Exemple de code
 description: Exemple Python générant la fractale des triangles de Sierpenski au format SVG.
+tags:
+    - Exemple de code
+    - Programmation
+    - Python
 ---
 
 # Sierpenski

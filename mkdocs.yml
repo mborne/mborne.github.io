@@ -196,6 +196,7 @@ nav:
   - Outils: outils/index.md
   - Veille techno: veille/index.md
   - Historique: historique/index.md
+  - Tags: tags/index.md
 plugins:
   - tags
   - privacy:

@@ -4,11 +4,8 @@ description: "Plateforme d'hébergement de modèles, jeux de données et applica
 tags:
     - Outil
     - IA
-    - Modèles
-    - Jeux de données
-    - Python
-    - Synthèse vocale
     - LLM
+    - Synthèse vocale
 search:
     boost: 2
 ---

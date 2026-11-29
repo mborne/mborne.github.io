@@ -2,9 +2,8 @@
 type: Concept
 description: Méthodes d'optimisation (moindres carrés, descente de gradient, réseaux de neurones) et intérêt de PyTorch, illustrés par des notebooks Jupyter.
 tags:
-    - Optimisation
-    - Descente de gradient
-    - Réseau de neurones
+    - Concept
+    - IA
 ---
 
 # L'optimisation

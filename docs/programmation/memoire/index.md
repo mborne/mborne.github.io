@@ -1,6 +1,10 @@
 ---
 type: Concept
 description: "Gestion de la mémoire par les programmes : pile et tas, pointeurs et références, passage par valeur ou par référence et mémoire managée."
+tags:
+    - Concept
+    - Programmation
+    - Mémoire
 ---
 
 # Les variables et la mémoire

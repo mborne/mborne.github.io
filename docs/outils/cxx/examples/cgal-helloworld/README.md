@@ -1,6 +1,10 @@
 ---
 type: Exemple de code
 description: Exemple C++ minimal utilisant CGAL pour un calcul de snap rounding, avec les instructions de construction CMake.
+tags:
+    - Exemple de code
+    - Programmation
+    - C++
 ---
 
 # cgal-helloworld

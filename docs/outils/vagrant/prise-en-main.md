@@ -1,6 +1,11 @@
 ---
 type: Tutoriel
 description: TP pour créer une VM VirtualBox avec Vagrant (Vagrantfile, proxy, réseau privé) et y installer manuellement nginx.
+tags:
+    - Tutoriel
+    - DevOps
+    - Virtualisation
+    - Proxy sortant
 ---
 
 # TP de prise en main de Vagrant

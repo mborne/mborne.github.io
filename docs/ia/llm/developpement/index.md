@@ -1,6 +1,11 @@
 ---
 type: Panorama
 description: Liens vers les ressources pour développer des applications exploitant des LLM en JavaScript ou en Python et avec MCP.
+tags:
+    - Panorama
+    - IA
+    - LLM
+    - MCP
 ---
 
 # Les LLM - Développer des applications

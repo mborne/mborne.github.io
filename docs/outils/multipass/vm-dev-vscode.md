@@ -2,7 +2,10 @@
 type: Guide pratique
 description: Procédure pour créer avec Multipass et cloud-init une VM de développement accessible en SSH et l'utiliser avec VSCode en remote SSH.
 tags:
+    - Guide pratique
+    - DevOps
     - Sandboxing agent IA
+    - Virtualisation
 ---
 
 # Multipass - création d'une VM de DEV pour VSCode en remote SSH

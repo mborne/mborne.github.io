@@ -1,6 +1,10 @@
 ---
 type: Concept
 description: Notion d'instruction comme étape élémentaire d'un programme, distinguée de l'expression, du langage machine aux langages de haut niveau.
+tags:
+    - Concept
+    - Programmation
+    - Concepts de base
 ---
 
 # Les instructions

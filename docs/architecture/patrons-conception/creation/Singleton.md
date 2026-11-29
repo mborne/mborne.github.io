@@ -1,6 +1,9 @@
 ---
 type: Patron de conception
 description: Patron de création garantissant une instance unique accessible globalement, avec exemple d'implémentation, mises en garde et variantes.
+tags:
+    - Patron de conception
+    - Architecture
 ---
 
 # Singleton

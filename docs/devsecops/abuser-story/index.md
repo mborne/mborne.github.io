@@ -1,6 +1,10 @@
 ---
 type: Concept
 description: Principe des abuser stories, qui décrivent une user story du point de vue d'un attaquant, et intérêt pour intégrer la sécurité au backlog.
+tags:
+    - Concept
+    - Sécurité
+    - Culture DevOps
 ---
 
 # DevSecOps - les abuser stories

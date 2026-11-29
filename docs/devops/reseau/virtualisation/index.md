@@ -1,6 +1,10 @@
 ---
 type: Concept
 description: VLAN et VXLAN, leurs usages avec Docker et Kubernetes, et impact de l'encapsulation sur la MTU.
+tags:
+    - Concept
+    - DevOps
+    - Réseau
 ---
 
 # La virtualisation des réseaux

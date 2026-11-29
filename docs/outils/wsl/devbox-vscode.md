@@ -2,7 +2,11 @@
 type: Guide pratique
 description: Procédure pour créer une instance WSL de développement dédiée, l'utiliser avec VSCode et renforcer son isolation vis-à-vis de Windows.
 tags:
+    - Guide pratique
+    - DevOps
     - Sandboxing agent IA
+    - WSL
+    - Windows
 ---
 
 # WSL - création d'une instance de DEV pour VSCode

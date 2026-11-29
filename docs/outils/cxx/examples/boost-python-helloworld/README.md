@@ -1,6 +1,10 @@
 ---
 type: Exemple de code
 description: Exemple de module Python écrit en C++ avec boost-python autour d'une classe Point, construit avec CMake et testé par un script Python.
+tags:
+    - Exemple de code
+    - Programmation
+    - C++
 ---
 
 # boost-python-helloworld

@@ -1,6 +1,10 @@
 ---
 type: Concept
 description: "Principe regroupant données et traitements et masquant l'implémentation : visibilité, propriétés et encapsulation au niveau du module, comparées entre langages."
+tags:
+    - Concept
+    - Programmation
+    - POO
 ---
 
 # L'encapsulation

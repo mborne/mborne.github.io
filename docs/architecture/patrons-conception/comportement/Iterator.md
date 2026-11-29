@@ -1,6 +1,9 @@
 ---
 type: Patron de conception
 description: Patron de comportement permettant de parcourir une collection sans dépendre de sa structure interne, avec variantes et mises en garde.
+tags:
+    - Patron de conception
+    - Architecture
 ---
 
 # Iterator (Itérateur)

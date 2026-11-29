@@ -1,6 +1,10 @@
 ---
 type: Panorama
 description: Sélection d'outils pour dessiner des schémas (draw.io, StarUML, GanttProject) ou les générer à partir de code (Mermaid, Diagrams).
+tags:
+    - Panorama
+    - Documentation
+    - Schémas
 ---
 
 # Les schémas

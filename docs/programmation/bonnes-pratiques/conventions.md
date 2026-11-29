@@ -1,6 +1,9 @@
 ---
 type: Bonnes pratiques
 description: Conventions de nommage et de codage pour améliorer la lisibilité du code, avec leurs avantages et inconvénients.
+tags:
+    - Bonnes pratiques
+    - Programmation
 ---
 
 # Les conventions de nommage et de codage

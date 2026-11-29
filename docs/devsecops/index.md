@@ -1,6 +1,10 @@
 ---
-type: Rubrique
-description: "Point d'entrée de la rubrique DevSecOps : intégrer la sécurité au processus de livraison par la sensibilisation, les abuser stories et l'automatisation."
+type: Thème
+description: "Point d'entrée du thème DevSecOps : intégrer la sécurité au processus de livraison par la sensibilisation, les abuser stories et l'automatisation."
+tags:
+    - Thème
+    - Sécurité
+    - Durcissement
 ---
 
 # DevSecOps

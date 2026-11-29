@@ -1,6 +1,11 @@
 ---
 type: Concept
 description: Principaux types d'enregistrements DNS, serveurs publics, outils de test, configuration de la résolution, cas des conteneurs et sécurité.
+tags:
+    - Concept
+    - DevOps
+    - Réseau
+    - DNS
 ---
 
 # DNS - La résolution de nom de domaine

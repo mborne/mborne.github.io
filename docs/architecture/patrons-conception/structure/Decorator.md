@@ -1,6 +1,9 @@
 ---
 type: Patron de conception
 description: Patron de structure modifiant dynamiquement le comportement d'un objet existant, illustré par le poids de personnages dans un jeu.
+tags:
+    - Patron de conception
+    - Architecture
 ---
 
 # Decorator

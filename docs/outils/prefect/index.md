@@ -1,6 +1,9 @@
 ---
 type: Outil
 description: "Orchestrateur de traitements de données : installation avec pip, démarrage d'un serveur auto-hébergé et liens vers la documentation et les exemples."
+tags:
+    - Outil
+    - DevOps
 ---
 
 # Prefect

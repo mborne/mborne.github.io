@@ -5,9 +5,8 @@ tags:
     - Outil
     - Sécurité
     - Scanner de vulnérabilités
-    - Kubernetes
     - Conteneurs
-    - Virtualisation
+    - Kubernetes
 search:
     boost: 3
 ---

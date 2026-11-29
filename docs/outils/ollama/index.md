@@ -3,6 +3,7 @@ type: Outil
 description: Exécution locale de grands modèles de langage en ligne de commande ou via une API REST, avec des modèles adaptés à un GPU de 6 Go.
 tags:
     - Outil
+    - IA
     - LLM
 search:
     boost: 5

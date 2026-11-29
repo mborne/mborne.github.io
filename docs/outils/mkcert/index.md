@@ -3,6 +3,7 @@ type: Outil
 description: Génération de certificats de développement reconnus localement grâce à une autorité racine ajoutée aux stores, avec mises en garde sur les risques.
 tags:
     - Outil
+    - Sécurité
     - Génération de certificats
 search:
     boost: 2

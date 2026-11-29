@@ -1,6 +1,10 @@
 ---
 type: Concept
 description: "Notion de variable immuable : intérêt, types immuables, moyens de rendre une variable immuable et immuabilité par défaut selon les langages."
+tags:
+    - Concept
+    - Programmation
+    - Concepts de base
 ---
 
 # Les variables immuables

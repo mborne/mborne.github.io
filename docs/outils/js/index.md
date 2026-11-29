@@ -3,6 +3,7 @@ type: Langage de programmation
 description: "Notes sur JavaScript et TypeScript : NodeJS, npm, bundlers, API web, tests, cartographie web, données géographiques, 3D, LLM et expérimentations."
 tags:
     - Langage de programmation
+    - Programmation
     - JavaScript
 search:
     boost: 5

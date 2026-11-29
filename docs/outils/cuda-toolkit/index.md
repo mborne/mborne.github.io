@@ -3,9 +3,10 @@ type: Outil
 description: Installation du CUDA Toolkit sous WSL et ajout du support GPU à Docker avec nvidia-container-toolkit, avec un test de bon fonctionnement.
 tags:
     - Outil
-    - IA
-    - GPU
+    - DevOps
     - Conteneurs
+    - GPU
+    - WSL
 search:
     boost: 2
 ---

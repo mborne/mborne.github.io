@@ -1,6 +1,11 @@
 ---
 type: Outil
 description: "Orchestration de conteneurs sur une machine avec docker compose : principes, commandes utiles et partage d'un réseau entre plusieurs stacks."
+tags:
+    - Outil
+    - DevOps
+    - Docker
+    - Conteneurs
 ---
 
 # docker compose - Orchestration des conteneurs sur une machine

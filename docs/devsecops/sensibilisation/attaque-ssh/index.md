@@ -1,6 +1,10 @@
 ---
 type: Document
 description: Extrait de journaux illustrant la fréquence des attaques SSH et intérêt de durcir la configuration, d'utiliser fail2ban ou un bastion.
+tags:
+    - Document
+    - Sécurité
+    - Durcissement
 ---
 
 # Les attaques au niveau SSH

@@ -1,6 +1,9 @@
 ---
 type: Patron de conception
 description: Patron architectural découpant une application monolithique en services indépendants, avec cas d'école, variantes et mises en garde.
+tags:
+    - Patron de conception
+    - Architecture
 ---
 
 # Architecture microservices

@@ -1,6 +1,10 @@
 ---
 type: Rubrique
 description: "Point d'entrée de la sensibilisation à la sécurité : attaques SSH et services exposés sur internet, en annexe du cours DevOps avec des VM."
+tags:
+    - Rubrique
+    - Sécurité
+    - Durcissement
 ---
 
 # DevSecOps - sensibilisation aux problématiques de sécurité

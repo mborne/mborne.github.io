@@ -1,6 +1,10 @@
 ---
 type: Concept
 description: "Méthodes appartenant à la classe et appelées sans instance : fabriques statiques, fonctions utilitaires et méthodes de classe en Python."
+tags:
+    - Concept
+    - Programmation
+    - POO
 ---
 
 # Les méthodes statiques

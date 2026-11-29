@@ -1,6 +1,10 @@
 ---
 type: Concept
 description: "Méthode appelée à la création d'un objet pour sécuriser son initialisation : validation, surcharge, valeurs par défaut et promotion des paramètres."
+tags:
+    - Concept
+    - Programmation
+    - POO
 ---
 
 # Les constructeurs

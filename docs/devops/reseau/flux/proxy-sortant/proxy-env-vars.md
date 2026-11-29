@@ -1,6 +1,12 @@
 ---
 type: Guide pratique
 description: Procédure pour configurer un proxy sortant via les variables HTTP_PROXY, HTTPS_PROXY et NO_PROXY sous Ubuntu et Windows.
+tags:
+    - Guide pratique
+    - DevOps
+    - Proxy sortant
+    - Linux
+    - Windows
 ---
 
 

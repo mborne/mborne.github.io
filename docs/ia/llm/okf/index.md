@@ -2,8 +2,10 @@
 type: Concept
 description: Format ouvert de Google Cloud pour représenter la connaissance en Markdown avec en-tête YAML, lisible par les humains et les agents.
 tags:
-    - LLM
+    - Concept
+    - IA
     - OKF
+    - LLM
     - Docs as code
 ---
 

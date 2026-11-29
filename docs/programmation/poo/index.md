@@ -1,6 +1,10 @@
 ---
 type: Rubrique
 description: "Point d'entrée de la programmation orientée objet : abstraction, objets, constructeurs, encapsulation, héritage, interfaces et concepts avancés."
+tags:
+    - Rubrique
+    - Programmation
+    - POO
 ---
 
 # La programmation orientée objet

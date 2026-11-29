@@ -1,6 +1,9 @@
 ---
 type: Patron de conception
 description: Patron architectural séparant vues, modèles et contrôleurs, avec son application aux applications WEB et ses variantes côté serveur et côté navigateur.
+tags:
+    - Patron de conception
+    - Architecture
 ---
 
 # MVC

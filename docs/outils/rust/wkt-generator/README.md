@@ -1,6 +1,10 @@
 ---
 type: Exemple de code
 description: Exemple Rust de prise en main de Cargo générant des points dans un fichier CSV lisible par QGIS et GDAL.
+tags:
+    - Exemple de code
+    - Programmation
+    - Rust
 ---
 
 # wkt-generator - génération d'un tableau de ponctuel pour prise en main de cargo
