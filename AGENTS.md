@@ -1,4 +1,4 @@
-# AGENT.md
+# AGENTS.md
 
 Ce depot contient la source du site https://mborne.github.io, genere avec [Zensical](https://zensical.org/) (configuration compatible MkDocs dans `mkdocs.yml`).
 
