@@ -4,7 +4,6 @@ description: Notion d'expression combinant opérateurs, valeurs et appels de fon
 tags:
     - Concept
     - Programmation
-    - Concepts de base
 ---
 
 # Les expressions

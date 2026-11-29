@@ -4,7 +4,6 @@ description: "Notion de fonction pour nommer et réutiliser des blocs d'instruct
 tags:
     - Concept
     - Programmation
-    - Concepts de base
 ---
 
 # Les fonctions

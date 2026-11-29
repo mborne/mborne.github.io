@@ -4,7 +4,6 @@ description: Notion de variable caractérisée par un nom, un type et une porté
 tags:
     - Concept
     - Programmation
-    - Concepts de base
 ---
 
 # Les variables

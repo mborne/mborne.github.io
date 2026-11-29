@@ -1,10 +1,12 @@
 ---
 type: Index
-description: Index de tous les tags du site permettant de retrouver les pages traitant d'un même sujet ou partageant un même type.
+description: Index des tags de domaine et de sujet du site permettant de retrouver les pages traitant d'un même sujet.
 search:
     exclude: true
 ---
 
 # Tags
 
-<!-- material/tags -->
+Pages regroupées par domaine et par sujet (voir [Types de page](../types/index.md) pour les pages regroupées par type).
+
+<!-- material/tags tags -->

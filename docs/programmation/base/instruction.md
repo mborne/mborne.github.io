@@ -4,7 +4,6 @@ description: Notion d'instruction comme étape élémentaire d'un programme, dis
 tags:
     - Concept
     - Programmation
-    - Concepts de base
 ---
 
 # Les instructions

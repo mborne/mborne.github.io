@@ -4,7 +4,6 @@ description: "Notion de type : types primitifs, typage statique ou dynamique, fo
 tags:
     - Concept
     - Programmation
-    - Concepts de base
 ---
 
 # Les types

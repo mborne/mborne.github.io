@@ -4,7 +4,6 @@ description: "Panorama des opérateurs : affectation, arithmétique, booléens, 
 tags:
     - Concept
     - Programmation
-    - Concepts de base
 ---
 
 # Les opérateurs

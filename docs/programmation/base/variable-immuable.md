@@ -4,7 +4,6 @@ description: "Notion de variable immuable : intérêt, types immuables, moyens d
 tags:
     - Concept
     - Programmation
-    - Concepts de base
 ---
 
 # Les variables immuables

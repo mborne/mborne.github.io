@@ -4,7 +4,6 @@ description: Présentation des boucles classiques et ensemblistes selon les lang
 tags:
     - Concept
     - Programmation
-    - Concepts de base
 ---
 
 # Les boucles

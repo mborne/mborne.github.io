@@ -6,6 +6,7 @@ tags:
     - Sécurité
     - Durcissement
     - Réseau
+    - Pare-feu
 search:
     boost: 2
 ---

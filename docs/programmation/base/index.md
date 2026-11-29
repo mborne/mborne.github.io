@@ -4,7 +4,6 @@ description: "Point d'entrée des concepts de base communs aux langages : instru
 tags:
     - Rubrique
     - Programmation
-    - Concepts de base
 ---
 
 # Les concepts de base

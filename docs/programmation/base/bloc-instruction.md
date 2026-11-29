@@ -4,7 +4,6 @@ description: "Notion de bloc d'instructions : syntaxe selon les langages, imbric
 tags:
     - Concept
     - Programmation
-    - Concepts de base
 ---
 
 # Les blocs d'instructions

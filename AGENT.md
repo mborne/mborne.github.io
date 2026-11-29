@@ -43,10 +43,10 @@ Ce depot contient la source du site https://mborne.github.io, genere avec [Zensi
 
 - Les fiches sont au format `docs/outils/{nom}/index.md` (ne pas utiliser `README.md`, réservé aux dossiers d'exemples de code).
 - Les metadonnees YAML doivent etre renseignees (`type: Outil`, `description`, `tags`) : voir la regle metadonnees OKF ci-dessous.
-- Pour apparaitre dans une section de `docs/outils/index.md`, la fiche porte le tag de sujet correspondant (titres de section = valeurs `include` des listes).
+- Pour apparaitre dans une section de `docs/outils/index.md`, la fiche porte le tag de sujet correspondant (titres de section = sujets de la liste `outils`, triés par ordre alphabétique) : ajouter le sujet à `include` de la liste `outils` dans `mkdocs.yml` s'il n'y figure pas.
 - La mention "> 🤖 Rédaction assistée par IA." doit etre presente dans les fiches generees par IA.
-- La fiche n'est **pas** ajoutee dans `nav` : elle apparait dans `docs/outils/index.md` via ses tags (listes `<!-- material/tags { include: [...], exclude: [...], scope: true } -->`) et son fil d'Ariane "Accueil > Outils" est calcule par `overrides/partials/path.html`.
-- Dans ces listes, `scope: true` limite aux pages de `docs/outils/` et `exclude` ecarte les types autres que `Outil` et `Langage de programmation` (guides, concepts...) : conserver ces options et completer `exclude` si un type est ajoute.
+- La fiche n'est **pas** ajoutee dans `nav` : elle apparait dans `docs/outils/index.md` via ses tags (liste `<!-- material/tags outils -->` définie dans `listings_map` du plugin `tags` de `mkdocs.yml`) et son fil d'Ariane "Accueil > Outils" est calcule par `overrides/partials/path.html`.
+- Dans cette liste, `scope: true` limite aux pages de `docs/outils/` et `exclude` ecarte les types autres que `Outil` et `Langage de programmation` (guides, concepts...) : conserver ces options et completer `exclude` si un type est ajoute.
 
 ## Regle metadonnees OKF (`type`, `description` et `tags`)
 
@@ -56,26 +56,13 @@ Chaque page porte un en-tete YAML inspire de l'[Open Knowledge Format (OKF)](doc
 - `description` (obligatoire, juste apres `type`) : une phrase en francais (80 a 160 caracteres, point final, sans Markdown) resumant ce que la page apporte. Entourer de guillemets doubles si elle contient deux-points suivis d'une espace.
 - Les pages `index.md` portent aussi ces metadonnees (pas de conformite stricte OKF sur les `index.md`, qui restent des pages de contenu MkDocs).
 
-| `type` | Usage |
-| ------ | ----- |
-| `Site` | Page d'accueil du site |
-| `Thème` | Page d'accueil d'une entree de premier niveau de `nav` (Programmation, Architecture, DevOps, DevSecOps, IA, Documentation) |
-| `Rubrique` | Page d'accueil d'une sous-section d'un theme (renvoie principalement vers d'autres pages) |
-| `Index` | Page construite principalement par des listes de tags (`outils/index.md`, `tags/index.md`) |
-| `Concept` | Explication d'une notion (programmation, reseau, DevOps, IA...) |
-| `Point de vue` | Reflexion argumentee, prise de recul ou position defendue sur un sujet |
-| `Patron de conception` | Fiche d'un patron (`architecture/patrons-conception/`) |
-| `Outil` | Fiche outil ou service (`outils/{nom}/index.md`) |
-| `Langage de programmation` | Fiche d'un langage (`outils/{langage}/index.md`) |
-| `Guide pratique` | Procedure pas a pas pour realiser une tache |
-| `Bonnes pratiques` | Recommandations sur un sujet |
-| `Tutoriel` | TP guide |
-| `Panorama` | Selection commentee d'outils ou de ressources sur un theme |
-| `Retour d'expérience` | Enseignements tires d'experimentations |
-| `Exemple de code` | `README.md` d'un dossier d'exemple de code |
-| `Information légale` | Page presente par obligation legale (mentions legales, cookies) |
-| `Journal` | Historique des evolutions groupe par date (equivalent du `log.md` OKF) |
-| `Document` | Type de repli, uniquement si aucun autre type ne convient (plusieurs pages `Document` similaires = type manquant a ajouter) |
+La liste des types et leur usage est publiee dans [docs/types/index.md](docs/types/index.md) (source de reference, a mettre a jour en cas d'ajout). Precisions pour les agents :
+
+- `Thème` : pages d'accueil des entrees de premier niveau de `nav` ; `Rubrique` : pages d'accueil de leurs sous-sections.
+- `Index` : `outils/index.md`, `tags/index.md`, `types/index.md` (le tag `Index` est masque via `shadow_tags`).
+- `Outil` / `Langage de programmation` : fiches `outils/{nom}/index.md` ; `Exemple de code` : `README.md` d'un dossier d'exemple.
+- `Document` : type de repli, uniquement si aucun autre type ne convient (plusieurs pages `Document` similaires = type manquant a ajouter).
+- Ajout d'un type : le declarer dans `docs/types/index.md`, dans `include` de la liste `types` et dans `exclude` de la liste `outils` (`listings_map` de `mkdocs.yml`).
 
 Les `tags` (obligatoires, juste apres `description`, liste indentee de 4 espaces ; facultatifs pour les pages du site, voir ci-dessous) suivent un vocabulaire controle, dans cet ordre :
 
@@ -85,7 +72,7 @@ Les `tags` (obligatoires, juste apres `description`, liste indentee de 4 espaces
 
 | Domaine | Tags de sujet |
 | ------- | ------------- |
-| Programmation | `Concepts de base`, `Mémoire`, `Structures de données`, `Système et interfaçage`, `POO`, `Programmation générique`, `Gestion des dépendances`, `C++`, `Java`, `JavaScript`, `Python`, `PHP`, `Rust`, `Go` |
+| Programmation | `Mémoire`, `Structures de données`, `Système et interfaçage`, `POO`, `Programmation générique`, `Gestion des dépendances`, `C++`, `Java`, `JavaScript`, `Python`, `PHP`, `Rust`, `Go` |
 | Architecture | `Patrons de conception`, `API`, `Refactoring` |
 | DevOps | `Culture DevOps`, `Virtualisation`, `Conteneurs`, `Docker`, `Kubernetes`, `Infrastructure as code`, `Cloud`, `Livrables`, `Réseau`, `DNS`, `Proxy sortant`, `Linux`, `Windows`, `WSL`, `GPU`, `Base de données`, `Fichiers`, `Gestion de code` |
 | Sécurité | `Durcissement`, `Supply chain`, `Scanner de vulnérabilités`, `Scanner de secret`, `Antivirus`, `Génération de certificats`, `Sandboxing agent IA` |
@@ -97,7 +84,8 @@ Les `tags` (obligatoires, juste apres `description`, liste indentee de 4 espaces
 - Les tags de langage ne s'appliquent qu'aux pages propres a un langage (pas aux pages comparant plusieurs langages).
 - Ne pas repeter le type en sujet (ex : pas de `Patrons de conception` sur une page `type: Patron de conception`).
 - Ne pas creer de tag pour une seule page : proposer l'ajout au vocabulaire quand un sujet regroupe plusieurs pages.
-- Les pages propres au site (accueil, historique, mentions legales, cookies, index des tags) ne portent pas de `tags` (seulement `type` et `description`).
+- Ajout d'un tag de domaine ou de sujet : l'ajouter au tableau ci-dessus et a `include` de la liste `tags` (`listings_map` de `mkdocs.yml`), sinon il n'apparait pas dans `docs/tags/index.md` et n'est pas cliquable.
+- Les pages propres au site (accueil, historique, mentions legales, cookies, index des tags et des types) ne portent pas de `tags` (seulement `type` et `description`).
 
 ## Regle exemples d'implementation multi-langages
 
