@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Outil de VM Linux locales en ligne de commande : installation, principales commandes, montages, accès SSH, personnalisation (proxy) et limites GPU et KVM."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - DevOps
@@ -10,8 +12,6 @@ search:
 ---
 
 # Lima VM
-
-> 🤖 Rédaction assistée par IA.
 
 [Lima](https://lima-vm.io/) permet d'exécuter des machines virtuelles Linux locales de manière légère, avec une expérience orientée ligne de commande.
 

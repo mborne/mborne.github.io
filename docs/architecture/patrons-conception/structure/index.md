@@ -1,6 +1,8 @@
 ---
 type: Rubrique
 description: "Point d'entrée des patrons de structure : Facade, Decorator, Composite, Adapter et Bridge pour assembler classes et objets de façon souple."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Rubrique
     - Architecture
@@ -8,8 +10,6 @@ tags:
 ---
 
 # Les patrons de structure
-
-> 🤖 Rédaction assistée par IA.
 
 Les patrons de structure traitent de l'**assemblage des classes et des objets** pour former des structures plus larges, tout en gardant ces structures **souples et réutilisables**.
 

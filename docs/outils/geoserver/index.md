@@ -1,6 +1,7 @@
 ---
 type: Outil
 description: "Serveur open source de diffusion de données géographiques via WMS, WMTS et WFS : installation Docker, datastore PostGIS, sécurité, performances et projections."
+generated: true
 tags:
     - Outil
     - Données géographiques
@@ -10,8 +11,6 @@ search:
 ---
 
 # GeoServer
-
-> 🤖 Rédaction assistée par IA.
 
 GeoServer est un serveur open source de diffusion de données géographiques.
 

@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Exécution d'images OCI dans des microVM pour isoler du code non fiable (agents IA) : installation, commandes, réseau, secrets, proxy et limites."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - DevOps
@@ -11,8 +13,6 @@ search:
 ---
 
 # microsandbox
-
-> 🤖 Rédaction assistée par IA.
 
 !!! warning "En construction"
 

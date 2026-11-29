@@ -1,6 +1,8 @@
 ---
 type: Concept
 description: Format ouvert de Google Cloud pour représenter la connaissance en Markdown avec en-tête YAML, lisible par les humains et les agents.
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Concept
     - IA
@@ -10,8 +12,6 @@ tags:
 ---
 
 # OKF (Open Knowledge Format)
-
-> 🤖 Rédaction assistée par IA.
 
 ## Points clés
 

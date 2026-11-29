@@ -1,6 +1,8 @@
 ---
 type: Point de vue
 description: Intérêt du format Markdown pour la documentation et pour l'IA, ses limites (variantes, ancres, tableaux) et des ressources pour apprendre la syntaxe.
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Point de vue
     - Documentation
@@ -8,8 +10,6 @@ tags:
 ---
 
 # Rédiger la documentation en Markdown
-
-> 🤖 Rédaction assistée par IA.
 
 [Markdown](https://fr.wikipedia.org/wiki/Markdown) est un **format texte léger** : la mise en forme (titres, listes, liens, tableaux,...) est exprimée par quelques caractères.
 

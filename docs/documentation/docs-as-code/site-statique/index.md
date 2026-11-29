@@ -1,6 +1,8 @@
 ---
 type: Guide pratique
 description: Publication d'une documentation Markdown sous forme de site statique avec Material for MkDocs sur GitHub Pages ou GitLab Pages.
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Guide pratique
     - Documentation
@@ -8,8 +10,6 @@ tags:
 ---
 
 # Publier un site statique
-
-> 🤖 Rédaction assistée par IA.
 
 ## Principe
 

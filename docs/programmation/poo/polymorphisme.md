@@ -1,6 +1,8 @@
 ---
 type: Concept
 description: Héritage entre classes et polymorphisme pour manipuler des objets de types différents via un type commun, illustrés en TypeScript, Java, Python, C++ et PHP.
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Concept
     - Programmation
@@ -8,8 +10,6 @@ tags:
 ---
 
 # L'héritage et le polymorphisme
-
-> 🤖 Rédaction assistée par IA.
 
 ## Définition
 

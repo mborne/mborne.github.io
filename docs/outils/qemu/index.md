@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Émulateur et hyperviseur bas niveau : installation, gestion des disques qcow2 et images de base, lancement et arrêt d'une VM, console série."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - DevOps
@@ -10,8 +12,6 @@ search:
 ---
 
 # QEMU
-
-> 🤖 Rédaction assistée par IA.
 
 [QEMU](https://www.qemu.org/) est un émulateur et un hyperviseur de type 2 qui exécute des machines virtuelles complètes (CPU, mémoire, disques, réseau, affichage).
 

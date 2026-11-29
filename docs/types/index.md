@@ -32,6 +32,10 @@ Chaque page du site porte un **type** dans son en-tête YAML (champ `type`), ins
 | Journal                  | Historique des évolutions groupé par date.                                                     |
 | Document                 | Type de repli, lorsqu'aucun autre type ne convient.                                            |
 
+## Rédaction assistée par IA
+
+Les pages rédigées avec l'aide d'une IA portent dans leur en-tête le champ `generated` d'OKF, qui précise le modèle utilisé (ex : `by: Claude (Opus 5.5)`). Elles sont signalées par le badge « Rédaction assistée par IA » affiché avant les tags (le modèle est indiqué au survol).
+
 ## Pages par type
 
 <!-- material/tags types -->

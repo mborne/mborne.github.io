@@ -1,14 +1,14 @@
 ---
 type: Patron de conception
 description: Patron partageant le squelette d'un traitement dans une classe parente en faisant varier certaines étapes, comparé à Strategy sur le même cas d'école.
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Patron de conception
     - Architecture
 ---
 
 # Template Method (Patron de méthode)
-
-> 🤖 Rédaction assistée par IA.
 
 ## Problème
 

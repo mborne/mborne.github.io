@@ -1,14 +1,14 @@
 ---
 type: Patron de conception
 description: Patron de création garantissant une instance unique accessible globalement, avec exemple d'implémentation, mises en garde et variantes.
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Patron de conception
     - Architecture
 ---
 
 # Singleton
-
-> 🤖 Rédaction assistée par IA.
 
 ## Problème
 

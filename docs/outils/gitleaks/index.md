@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Outil open source de détection de secrets (tokens, clés API, mots de passe) dans les dépôts Git : installation et scan du dépôt et de l'historique."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - Sécurité
@@ -10,8 +12,6 @@ search:
 ---
 
 # Gitleaks
-
-> 🤖 Rédaction assistée par IA.
 
 [Gitleaks](https://github.com/gitleaks/gitleaks#readme) est un outil open source pour détecter des secrets (tokens, clés API, mots de passe, etc.) dans les dépôts Git.
 

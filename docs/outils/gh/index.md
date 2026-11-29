@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Client en ligne de commande officiel de GitHub : installation, authentification OAuth ou token, intégration à git et gestion des dépôts, issues, PR, Actions et API."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - DevOps
@@ -10,8 +12,6 @@ search:
 ---
 
 # GitHub CLI
-
-> 🤖 Rédaction assistée par IA.
 
 [GitHub CLI](https://cli.github.com/) (`gh`) est l'outil en ligne de commande officiel de GitHub. Il permet de manipuler les **dépôts**, les **issues**, les **pull requests**, les **releases** et les **workflows GitHub Actions** depuis le terminal, ainsi que d'appeler directement l'**API GitHub**.
 

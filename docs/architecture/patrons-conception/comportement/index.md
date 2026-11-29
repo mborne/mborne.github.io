@@ -1,6 +1,8 @@
 ---
 type: Rubrique
 description: "Point d'entrée des patrons de comportement : Iterator, Template Method, Strategy, Visitor, Chain of responsibility et compléments."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Rubrique
     - Architecture
@@ -8,8 +10,6 @@ tags:
 ---
 
 # Les patrons de comportement
-
-> 🤖 Rédaction assistée par IA.
 
 Les patrons de comportement traitent de la **répartition des responsabilités** entre les objets et de la **manière dont ils communiquent**. Ils permettent de **faire varier un traitement ou d'en étendre le fonctionnement sans modifier le code existant**.
 

@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Outil de Canonical pour créer des VM Ubuntu en une commande : drivers par OS, principales commandes, cloud-init et limites GPU et KVM."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - DevOps
@@ -10,8 +12,6 @@ search:
 ---
 
 # Multipass
-
-> 🤖 Rédaction assistée par IA.
 
 [Multipass](https://canonical.com/multipass) est un outil de Canonical qui permet de créer rapidement des **VM Ubuntu** (mais aussi Debian et Fedora depuis la version 1.17) sous Linux, macOS et Windows.
 

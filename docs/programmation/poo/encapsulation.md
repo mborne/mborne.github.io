@@ -1,6 +1,8 @@
 ---
 type: Concept
 description: "Principe regroupant données et traitements et masquant l'implémentation : visibilité, propriétés et encapsulation au niveau du module, comparées entre langages."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Concept
     - Programmation
@@ -8,8 +10,6 @@ tags:
 ---
 
 # L'encapsulation
-
-> 🤖 Rédaction assistée par IA.
 
 ## Définition
 

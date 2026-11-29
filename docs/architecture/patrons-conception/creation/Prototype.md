@@ -1,14 +1,14 @@
 ---
 type: Patron de conception
 description: Patron de création permettant de copier un objet sans connaître sa classe concrète, illustré par la duplication de formes dans un éditeur.
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Patron de conception
     - Architecture
 ---
 
 # Prototype
-
-> 🤖 Rédaction assistée par IA.
 
 ## Problème
 

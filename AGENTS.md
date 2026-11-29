@@ -44,7 +44,7 @@ Ce depot contient la source du site https://mborne.github.io, genere avec [Zensi
 - Les fiches sont au format `docs/outils/{nom}/index.md` (ne pas utiliser `README.md`, réservé aux dossiers d'exemples de code).
 - Les metadonnees YAML doivent etre renseignees (`type: Outil`, `description`, `tags`) : voir la regle metadonnees OKF ci-dessous.
 - Pour apparaitre dans une section de `docs/outils/index.md`, la fiche porte le tag de sujet correspondant (titres de section = sujets de la liste `outils`, triés par ordre alphabétique) : ajouter le sujet à `include` de la liste `outils` dans `mkdocs.yml` s'il n'y figure pas.
-- La mention "> 🤖 Rédaction assistée par IA." doit etre presente dans les fiches generees par IA.
+- Les fiches generees par IA portent le champ `generated` dans leur en-tete YAML (voir la regle metadonnees OKF ci-dessous).
 - La fiche n'est **pas** ajoutee dans `nav` : elle apparait dans `docs/outils/index.md` via ses tags (liste `<!-- material/tags outils -->` définie dans `listings_map` du plugin `tags` de `mkdocs.yml`) et son fil d'Ariane "Accueil > Outils" est calcule par `overrides/partials/path.html`.
 - Dans cette liste, `scope: true` limite aux pages de `docs/outils/` et `exclude` ecarte les types autres que `Outil` et `Langage de programmation` (guides, concepts...) : conserver ces options et completer `exclude` si un type est ajoute.
 
@@ -54,6 +54,7 @@ Chaque page porte un en-tete YAML inspire de l'[Open Knowledge Format (OKF)](doc
 
 - `type` (obligatoire, premiere cle) : une valeur de la liste ci-dessous.
 - `description` (obligatoire, juste apres `type`) : une phrase en francais (80 a 160 caracteres, point final, sans Markdown) resumant ce que la page apporte. Entourer de guillemets doubles si elle contient deux-points suivis d'une espace.
+- `generated` (pages redigees avec l'aide d'une IA, juste apres `description`) : champ de confiance OKF, avec `by` = modele utilise au format `Claude (Opus 5.5)` (`generated: true` si le modele est inconnu). Un badge "Rédaction assistée par IA" est alors affiche en haut de page (`overrides/partials/tags.html`) : ne pas ajouter de mention dans le texte.
 - Les pages `index.md` portent aussi ces metadonnees (pas de conformite stricte OKF sur les `index.md`, qui restent des pages de contenu MkDocs).
 
 La liste des types et leur usage est publiee dans [docs/types/index.md](docs/types/index.md) (source de reference, a mettre a jour en cas d'ajout). Precisions pour les agents :

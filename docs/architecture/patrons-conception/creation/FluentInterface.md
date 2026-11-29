@@ -1,14 +1,14 @@
 ---
 type: Patron de conception
 description: Patron hors GoF permettant d'enchaîner des appels lisibles sur un même objet, avec variante immuable, exemples d'API et mises en garde.
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Patron de conception
     - Architecture
 ---
 
 # Fluent Interface (Interface fluide)
-
-> 🤖 Rédaction assistée par IA.
 
 !!! info "Hors GoF"
 

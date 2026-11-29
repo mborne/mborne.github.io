@@ -1,6 +1,8 @@
 ---
 type: Concept
 description: Notion de programmation générique fondée sur les paramètres de type et présentation des deux approches, génération de code et restriction de type.
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Concept
     - Programmation
@@ -8,8 +10,6 @@ tags:
 ---
 
 # La programmation générique
-
-> 🤖 Rédaction assistée par IA.
 
 ## Définition
 

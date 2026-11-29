@@ -1,6 +1,8 @@
 ---
 type: Retour d'expérience
 description: Workflow de bout en bout avec le serveur MCP GitHub, de la création d'une issue à la revue de code, illustré par les prompts utilisés.
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Retour d'expérience
     - IA
@@ -9,8 +11,6 @@ tags:
 ---
 
 # MCP GitHub - De l'issue à la revue de code
-
-> 🤖 Rédaction assistée par IA.
 
 Cette fiche présente un workflow de bout en bout avec [GitHub MCP Server](https://github.com/github/github-mcp-server#readme). La même approche sera possible avec [GitLab MCP Server](https://docs.gitlab.com/user/gitlab_duo/model_context_protocol/mcp_server/) (`/api/v4/mcp`)
 

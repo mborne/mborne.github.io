@@ -1,6 +1,7 @@
 ---
 type: Outil
 description: "Outil d'édition et de conversion de données géographiques : simplification des géométries (Visvalingam, Douglas-Peucker), nettoyage et allègement d'un GeoJSON pour le web."
+generated: true
 tags:
     - Outil
     - Données géographiques
@@ -9,8 +10,6 @@ search:
 ---
 
 # Mapshaper
-
-> 🤖 Rédaction assistée par IA.
 
 Mapshaper est un outil complet pour éditer et convertir les données géographiques (Shapefile, GeoJSON, TopoJSON, GeoPackage, FlatGeobuf, GeoParquet, KML, CSV...), disponible en interface web et en ligne de commande.
 

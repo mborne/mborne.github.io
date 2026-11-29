@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Bibliothèque et démon de gestion d'hyperviseurs (QEMU/KVM, Xen, LXC) : installation, commandes virsh et création scriptée d'une VM Ubuntu avec cloud-init."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - DevOps
@@ -10,8 +12,6 @@ search:
 ---
 
 # libvirt
-
-> 🤖 Rédaction assistée par IA.
 
 libvirt est une bibliothèque C et un démon (libvirtd / virtd) qui fournit :
 
