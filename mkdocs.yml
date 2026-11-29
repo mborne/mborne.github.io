@@ -189,6 +189,7 @@ nav:
       - documentation/index.md
       - Markdown:
           - documentation/markdown/index.md
+          - Markdown et IA: documentation/markdown/ia/index.md
           - OKF: documentation/markdown/okf/index.md
       - Docs as code:
           - documentation/docs-as-code/index.md

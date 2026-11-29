@@ -16,8 +16,8 @@ Le résultat est un ensemble de fichiers statiques qui peut être publié sur n'
 ## Outils
 
 - [Jekyll](https://jekyllrb.com/) qui est utilisé par défaut pour GitHub pages.
-- [MkDocs](https://www.mkdocs.org/)
-    - [Zensical](https://zensical.org/)
+- [Zensical](https://zensical.org/) qui est le successeur de [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) (fin de vie : 05/05/2027)
+- [MkDocs](https://www.mkdocs.org/) et [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)
 - [Docsify](https://docsify.js.org/#/)
 - [github.com - Static Site Generators](https://github.com/collections/static-site-generators)
 - [jamstack.org - Site Generators](https://jamstack.org/generators/)

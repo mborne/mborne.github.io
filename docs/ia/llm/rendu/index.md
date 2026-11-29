@@ -14,9 +14,7 @@ tags:
 
 ## Le formatage markdown
 
-De nombreux modèles produisent naturellement des réponses avec un [formatage markdown](https://www.markdownguide.org/cheat-sheet/).
-
-Il suffit donc de convertir le texte en sortie du LLM au format markdown en HTML pour afficher des listes à puce, des liens, des tableaux,...
+De nombreux modèles produisent naturellement des réponses avec un [formatage markdown](https://www.markdownguide.org/cheat-sheet/). Il suffit donc de convertir le texte en sortie du LLM au format markdown en HTML pour afficher des listes à puce, des liens, des tableaux,...
 
 ## La cartographie
 
