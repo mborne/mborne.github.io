@@ -1,12 +1,17 @@
 ---
+type: Guide pratique
+description: Procédure pour installer Lima dans une distribution WSL2 avec QEMU/KVM en virtualisation imbriquée et y créer une première VM.
+generated:
+    by: Claude (Opus 5.5)
 tags:
-    - Windows
+    - Guide pratique
+    - DevOps
     - Virtualisation
+    - WSL
+    - Windows
 ---
 
 # Lima - utilisation sous Windows avec WSL2
-
-> 🤖 Rédaction assistée par IA.
 
 Cette fiche illustre l'installation de [Lima](index.md) dans une distribution [WSL2](../wsl/index.md) en s'appuyant sur [QEMU](../qemu/index.md) et [KVM](../kvm/index.md) (virtualisation imbriquée).
 

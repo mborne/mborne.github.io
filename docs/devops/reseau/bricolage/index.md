@@ -1,3 +1,12 @@
+---
+type: Rubrique
+description: "Liste d'expérimentations réseau : machine routeur avec VirtualBox, namespace branché sur un bridge et DHCP/DNS conteneurisé."
+tags:
+    - Rubrique
+    - DevOps
+    - Réseau
+---
+
 # DevOps - quelques expérimentations
 
 ## Avec des réseaux privés VirtualBox

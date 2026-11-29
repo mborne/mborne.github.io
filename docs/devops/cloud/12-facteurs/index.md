@@ -1,8 +1,11 @@
 ---
+type: Bonnes pratiques
+description: Les 12 facteurs d'une application prête pour le cloud, relus un par un à la lumière d'Ansible, Docker et Kubernetes.
 tags:
-    - DevOps
     - Bonnes pratiques
-    - 12 facteurs
+    - DevOps
+    - Culture DevOps
+    - Cloud
 search:
     boost: 1.5
 hide:

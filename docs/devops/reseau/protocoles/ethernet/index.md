@@ -1,6 +1,15 @@
-# Ethernet
+---
+type: Concept
+description: "Fonctionnement d'Ethernet (couche 2) : adresses MAC, structure des trames, MTU, modes de diffusion, équipements et sécurité des switchs."
+generated:
+    by: Claude (Opus 5.5)
+tags:
+    - Concept
+    - DevOps
+    - Réseau
+---
 
-> 🤖 Rédaction assistée par IA.
+# Ethernet
 
 **Ethernet** est le protocole dominant au niveau **couche 2 (liaison de données)**. Il fait abstraction sur le transfert physique (L1) et permet le contrôle d'intégrité de celui-ci.
 

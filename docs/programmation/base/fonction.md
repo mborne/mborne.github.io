@@ -1,3 +1,11 @@
+---
+type: Concept
+description: "Notion de fonction pour nommer et réutiliser des blocs d'instructions : paramètres, récursivité, pile d'appel et signature."
+tags:
+    - Concept
+    - Programmation
+---
+
 # Les fonctions
 
 !!! warning "En construction"

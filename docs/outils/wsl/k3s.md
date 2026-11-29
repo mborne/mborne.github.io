@@ -1,12 +1,17 @@
 ---
+type: Guide pratique
+description: Procédure pour installer K3S dans une instance WSL dédiée, avec mise en garde sur les interfaces réseau partagées entre instances.
+generated:
+    by: Claude (Opus 5.5)
 tags:
-    - Windows
+    - Guide pratique
+    - DevOps
     - Kubernetes
+    - WSL
+    - Windows
 ---
 
 # WSL - utilisation de Kubernetes (K3S)
-
-> 🤖 Rédaction assistée par IA.
 
 Cette fiche illustre l'installation de [K3S](../k3s/index.md) dans une instance [WSL](index.md) dédiée.
 

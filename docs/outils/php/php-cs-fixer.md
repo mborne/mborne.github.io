@@ -1,3 +1,12 @@
+---
+type: Outil
+description: "Mise en forme automatique du code PHP selon une convention de codage (ex. Symfony) : installation avec Composer et utilisation en ligne de commande."
+tags:
+    - Outil
+    - Programmation
+    - PHP
+---
+
 
 # PHP-CS-Fixer - mise en forme automatique du code PHP
 

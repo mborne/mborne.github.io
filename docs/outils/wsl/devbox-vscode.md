@@ -1,11 +1,17 @@
 ---
+type: Guide pratique
+description: Procédure pour créer une instance WSL de développement dédiée, l'utiliser avec VSCode et renforcer son isolation vis-à-vis de Windows.
+generated:
+    by: Claude (Opus 5.5)
 tags:
+    - Guide pratique
+    - DevOps
     - Sandboxing agent IA
+    - WSL
+    - Windows
 ---
 
 # WSL - création d'une instance de DEV pour VSCode
-
-> 🤖 Rédaction assistée par IA.
 
 Cette fiche illustre la création avec [WSL](index.md) d'une instance de développement `devbox` isolée de la distribution principale, puis son utilisation avec VSCode en remote WSL.
 

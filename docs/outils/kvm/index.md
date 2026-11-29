@@ -1,7 +1,11 @@
 ---
+type: Outil
+description: "Module de virtualisation matérielle du noyau Linux : points clés, diagnostic du support, installation de qemu-kvm et outils qui l'exploitent."
 tags:
     - Outil
+    - DevOps
     - Virtualisation
+    - Linux
 search:
     boost: 5
 ---

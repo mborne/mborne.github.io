@@ -1,3 +1,12 @@
+---
+type: Panorama
+description: "Sélection de solutions pour stocker les livrables : dépôts publics, gestionnaires d'artefacts et releases GitHub, GitLab ou Gitea."
+tags:
+    - Panorama
+    - DevOps
+    - Livrables
+---
+
 # DevOps - Le stockage des livrables
 
 Cette fiche présente quelques solutions permettant de stocker le résultat de la construction d'une application (hors cas des images Docker qui est vu dans le cours [DevOps avec des conteneurs](https://mborne.github.io/cours-devops/conteneurs.html)).

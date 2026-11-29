@@ -1,6 +1,15 @@
-# Les interfaces
+---
+type: Concept
+description: Contrat listant les méthodes qu'une classe s'engage à fournir, avec implémentations multiples, interfaces implicites et alternatives selon les langages.
+generated:
+    by: Claude (Opus 5.5)
+tags:
+    - Concept
+    - Programmation
+    - POO
+---
 
-> 🤖 Rédaction assistée par IA.
+# Les interfaces
 
 ## Définition
 

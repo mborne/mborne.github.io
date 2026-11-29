@@ -1,4 +1,14 @@
-# La programmation
+---
+type: Thème
+description: "Point d'entrée du thème Programmation : concepts de base, mémoire, programmation orientée objet et autres prérequis du cours sur les patrons de conception."
+tags:
+    - Thème
+    - Programmation
+    - POO
+    - Programmation générique
+---
+
+# Programmation
 
 Cette rubrique, **en construction**, regroupe des concepts de programmation, notamment pour traiter des prérequis du cours [Les patrons de conception](https://mborne.github.io/cours-patron-conception/) :
 

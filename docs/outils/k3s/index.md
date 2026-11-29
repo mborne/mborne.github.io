@@ -1,8 +1,10 @@
 ---
+type: Outil
+description: "Distribution Kubernetes légère pour le développement et les petites machines : installation, principaux fichiers, commandes et accès au cluster."
 tags:
     - Outil
+    - DevOps
     - Kubernetes
-    - Distribution
 search:
     boost: 2
 ---

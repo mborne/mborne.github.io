@@ -1,6 +1,15 @@
-# Le ramasse-miettes (garbage collector)
+---
+type: Concept
+description: "Fonctionnement du ramasse-miettes qui libère automatiquement la mémoire : comptage de références, traçage, alternatives et mises en garde."
+generated:
+    by: Claude (Opus 5.5)
+tags:
+    - Concept
+    - Programmation
+    - Mémoire
+---
 
-> 🤖 Rédaction assistée par IA.
+# Le ramasse-miettes (garbage collector)
 
 ## Définition
 

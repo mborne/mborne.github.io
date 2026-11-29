@@ -7,6 +7,23 @@ a[href^="https://"]:not([href*="mborne.github.io"])::after {
     opacity: 0.7;
 }
 
+/* Badge "Rédaction assistée par IA" (champ generated, overrides/partials/tags.html)
+-------------------------------------------------- */
+.md-typeset .md-tag.md-tag--generated {
+    background-color: transparent;
+    border: 1px dashed var(--md-default-fg-color--lighter);
+    color: var(--md-default-fg-color--light);
+    cursor: help;
+}
+
+.md-typeset .md-tag--generated .md-tag-generated__icon {
+    width: 1.2em;
+    height: 1.2em;
+    margin-right: 0.2em;
+    vertical-align: -0.25em;
+    fill: currentcolor;
+}
+
 /* Footer (overrides/partials/copyright.html)
 -------------------------------------------------- */
 .md-footer-meta__inner {

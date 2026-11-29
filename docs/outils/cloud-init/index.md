@@ -1,6 +1,11 @@
 ---
+type: Outil
+description: "Outil d'initialisation automatique des instances cloud au démarrage : points clés, exemple cloud-config, statut, logs, validation et débogage."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
+    - DevOps
     - Infrastructure as code
     - Cloud
 search:
@@ -8,8 +13,6 @@ search:
 ---
 
 # cloud-init
-
-> 🤖 Rédaction assistée par IA.
 
 [cloud-init](https://cloud-init.io/) est un outil permettant l'initialisation et la configuration automatique d'instances cloud (VM) au démarrage.
 

@@ -1,6 +1,14 @@
-# Les variables
+---
+type: Concept
+description: Notion de variable caractérisée par un nom, un type et une portée, avec exemples comparés en C++, Java, PHP, Python et TypeScript.
+generated:
+    by: Claude (Opus 5.5)
+tags:
+    - Concept
+    - Programmation
+---
 
-> 🤖 Rédaction assistée par IA.
+# Les variables
 
 ## Définition
 

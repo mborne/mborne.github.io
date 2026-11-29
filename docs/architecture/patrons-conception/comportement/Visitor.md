@@ -1,3 +1,11 @@
+---
+type: Patron de conception
+description: Patron permettant d'ajouter des traitements sur une hiérarchie de géométries sans tester les types, avec son fonctionnement, ses limites et ses variantes.
+tags:
+    - Patron de conception
+    - Architecture
+---
+
 # Visitor
 
 ## Problème

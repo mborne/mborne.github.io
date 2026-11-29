@@ -1,6 +1,9 @@
 ---
+type: Outil
+description: "Antivirus open source : installation, mise à jour des définitions avec freshclam, scan d'un dossier et ressources dont le fichier de test Eicar."
 tags:
     - Outil
+    - Sécurité
     - Antivirus
 search:
     boost: 2

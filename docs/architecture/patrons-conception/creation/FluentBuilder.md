@@ -1,6 +1,14 @@
-# Couplage de Fluent Interface et Builder
+---
+type: Patron de conception
+description: Utilisation conjointe des patrons Builder et Fluent Interface illustrée par la construction de personnes avec géocodage de leur adresse.
+generated:
+    by: Claude (Opus 5.5)
+tags:
+    - Patron de conception
+    - Architecture
+---
 
-> 🤖 Rédaction assistée par IA.
+# Couplage de Fluent Interface et Builder
 
 !!! info "Hors GoF"
 

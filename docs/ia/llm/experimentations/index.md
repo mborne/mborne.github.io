@@ -1,8 +1,11 @@
 ---
+type: Retour d'expérience
+description: "Enseignements tirés d'expérimentations de LLM sur les données géographiques de l'IGN : géocodage, données de référence, MCP et génération de cartes web."
 tags:
+    - Retour d'expérience
+    - IA
     - LLM
     - MCP
-    - Données géographiques
 ---
 
 # Les LLM - Retours d'expérimentations

@@ -1,3 +1,11 @@
+---
+type: Concept
+description: "Panorama des opérateurs : affectation, arithmétique, booléens, comparaison et manipulation des bits."
+tags:
+    - Concept
+    - Programmation
+---
+
 # Les opérateurs
 
 !!! warning "En construction"

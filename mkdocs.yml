@@ -28,7 +28,12 @@ validation:
   unresolved_footnotes: true
   unused_footnotes: true
 nav:
-  - Accueil: index.md
+  - Accueil:
+      - index.md
+      - Historique: historique/index.md
+      - Conventions: conventions/index.md
+      - Types de page: types/index.md
+      - Tags: tags/index.md
   - Programmation:
       - programmation/index.md
       - Concepts de base:
@@ -123,8 +128,8 @@ nav:
       - Dépendances: architecture/dependances/index.md
   - DevOps:
       - devops/index.md
-      - Origines: devops/origines/index.md
-      - Principes: devops/principes/index.md
+      - Origines de DevOps: devops/origines/index.md
+      - Principes de DevOps: devops/principes/index.md
       - Infrastructure as Code:
           - devops/iac/index.md
           - Idempotence: devops/iac/idempotence/index.md
@@ -176,14 +181,16 @@ nav:
           - Techniques de rendu: ia/llm/rendu/index.md
           - Modèles locaux: ia/llm/modeles-locaux/index.md
           - Développement: ia/llm/developpement/index.md
-          - OKF: ia/llm/okf/index.md
           - MCP:
               - ia/llm/mcp/index.md
               - MCP GitHub: ia/llm/mcp/mcp-github.md
           - Expérimentations: ia/llm/experimentations/index.md
   - Documentation:
       - documentation/index.md
-      - Markdown: documentation/markdown/index.md
+      - Markdown:
+          - documentation/markdown/index.md
+          - Markdown et IA: documentation/markdown/ia/index.md
+          - OKF: documentation/markdown/okf/index.md
       - Docs as code:
           - documentation/docs-as-code/index.md
           - Usine logicielle: documentation/docs-as-code/usine-logicielle/index.md
@@ -195,9 +202,134 @@ nav:
       - Enregistrement du terminal: documentation/terminal/index.md
   - Outils: outils/index.md
   - Veille techno: veille/index.md
-  - Historique: historique/index.md
 plugins:
-  - tags
+  - tags:
+      # tags masqués (affichage en haut de page et page Tags)
+      shadow_tags:
+        - Index
+      listings_map:
+        # liste de docs/tags/index.md : tags de domaine et de sujet (les tags
+        # de type sont listés dans docs/types/index.md)
+        tags:
+          include:
+            - API
+            - Antivirus
+            - Architecture
+            - Base de données
+            - C++
+            - Cloud
+            - Conteneurs
+            - Culture DevOps
+            - DNS
+            - DevOps
+            - Docker
+            - Docs as code
+            - Documentation
+            - Données géographiques
+            - Durcissement
+            - Fichiers
+            - GPU
+            - Gestion de code
+            - Gestion des dépendances
+            - Go
+            - Génération de certificats
+            - IA
+            - Infrastructure as code
+            - Java
+            - JavaScript
+            - Kubernetes
+            - LLM
+            - Linux
+            - Livrables
+            - MCP
+            - Markdown
+            - Mémoire
+            - OGC
+            - OKF
+            - PHP
+            - POO
+            - Pare-feu
+            - Patrons de conception
+            - Programmation
+            - Programmation générique
+            - Proxy sortant
+            - Python
+            - Refactoring
+            - Rust
+            - Réseau
+            - Sandboxing agent IA
+            - Scanner de secret
+            - Scanner de vulnérabilités
+            - Schémas
+            - Structures de données
+            - Supply chain
+            - Synthèse vocale
+            - Système et interfaçage
+            - Sécurité
+            - Virtualisation
+            - WSL
+            - Windows
+        # liste de docs/types/index.md : pages regroupées par type (premier tag)
+        types:
+          include:
+            - Thème
+            - Rubrique
+            - Index
+            - Concept
+            - Point de vue
+            - Patron de conception
+            - Outil
+            - Langage de programmation
+            - Guide pratique
+            - Bonnes pratiques
+            - Tutoriel
+            - Panorama
+            - Retour d'expérience
+            - Exemple de code
+            - Information légale
+            - Journal
+            - Document
+        # liste de docs/outils/index.md : fiches de docs/outils/ (types Outil et
+        # Langage de programmation) regroupées par sujet (sections triées A→Z)
+        outils:
+          scope: true
+          include:
+            - Langage de programmation
+            - Virtualisation
+            - Conteneurs
+            - Kubernetes
+            - Infrastructure as code
+            - Base de données
+            - Génération de certificats
+            - Fichiers
+            - Réseau
+            - LLM
+            - Sandboxing agent IA
+            - Synthèse vocale
+            - Antivirus
+            - Scanner de secret
+            - Scanner de vulnérabilités
+            - Supply chain
+            - Gestion de code
+            - Documentation
+          # tous les types autres que Outil et Langage de programmation
+          exclude:
+            - Site
+            - Thème
+            - Index
+            - Rubrique
+            - Concept
+            - Point de vue
+            - Patron de conception
+            - Guide pratique
+            - Bonnes pratiques
+            - Tutoriel
+            - Panorama
+            - Retour d'expérience
+            - Exemple de code
+            - Information légale
+            - Journal
+            - Document
   - privacy:
       # toutes les ressources externes sont copiées dans le site
       # à l'exception de matomo
@@ -210,6 +342,7 @@ plugins:
       ignored_commits_file: .git-blame-ignore-revs
   - redirects:
       redirect_maps:
+        ia/llm/okf/index.md: documentation/markdown/okf/index.md
         devops/reseau/ethernet/index.md: devops/reseau/protocoles/ethernet/index.md
         devops/reseau/dns/index.md: devops/reseau/protocoles/dns/index.md
         ia/mcp/index.md: ia/llm/mcp/index.md

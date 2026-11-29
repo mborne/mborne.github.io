@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: "Utilitaire d'enregistrement de sessions de terminal : installation, enregistrement et lecture, conversion en SVG et intégration du lecteur dans une page HTML."
 tags:
     - Outil
     - Documentation

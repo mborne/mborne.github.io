@@ -1,3 +1,12 @@
+---
+type: Concept
+description: Notion de bibliothèque pour partager des fonctionnalités réutilisables entre programmes, des bibliothèques standards aux bibliothèques systèmes.
+tags:
+    - Concept
+    - Programmation
+    - Système et interfaçage
+---
+
 # Les bibliothèques
 
 !!! warning "En construction"

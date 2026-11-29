@@ -1,3 +1,11 @@
+---
+type: Patron de conception
+description: Patron remplaçant les références nulles par un objet neutre pour éviter les NullPointerException, illustré par une interface d'envoi de courriels.
+tags:
+    - Patron de conception
+    - Architecture
+---
+
 # Null Object
 
 ## Problème

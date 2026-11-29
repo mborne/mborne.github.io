@@ -1,6 +1,15 @@
-# L'héritage à trois niveaux
+---
+type: Concept
+description: Combinaison d'une interface, d'une classe abstraite et de classes concrètes pour mutualiser le code, avec lien vers le patron Template Method.
+generated:
+    by: Claude (Opus 5.5)
+tags:
+    - Concept
+    - Programmation
+    - POO
+---
 
-> 🤖 Rédaction assistée par IA.
+# L'héritage à trois niveaux
 
 ## Définition
 

@@ -28,15 +28,22 @@
     {% endif %}
   {% endif %}
 {% endif %}
+{#
+  Accueil : nav.homepage est vide lorsque l'accueil est une section de "nav"
+  (Accueil > Historique, Types de page, Tags) : on utilise alors la première
+  entrée de "nav", sans la répéter si elle figure déjà parmi les ancêtres.
+#}
+{% set home = nav.homepage or (nav.items | first) %}
 {% set depth = ancestors | length %}
-{% if nav.homepage %}
+{% set show_home = home and not (ancestors and (ancestors | last).title == home.title) %}
+{% if show_home %}
   {% set depth = depth + 1 %}
 {% endif %}
 {% if depth > 1 %}
   <nav class="md-path" aria-label="{{ lang.t('nav') }}" {{ hidden }}>
     <ol class="md-path__list">
-      {% if nav.homepage %}
-        {{ item.render(nav.homepage) }}
+      {% if show_home %}
+        {{ item.render(home) }}
       {% endif %}
       {% for nav_item in ancestors | reverse %}
         {{ item.render(nav_item) }}

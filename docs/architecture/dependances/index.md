@@ -1,6 +1,15 @@
-# La gestion des dépendances
+---
+type: Concept
+description: Principes communs aux gestionnaires de dépendances (descripteur, outil CLI, dépôts, numérotation des versions) et exemples pour Java, JavaScript, PHP, Python et Rust.
+generated:
+    by: Claude (Opus 5.5)
+tags:
+    - Concept
+    - Architecture
+    - Gestion des dépendances
+---
 
-> 🤖 Rédaction assistée par IA.
+# La gestion des dépendances
 
 ## Principe
 

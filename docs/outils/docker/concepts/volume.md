@@ -1,8 +1,10 @@
 ---
+type: Concept
+description: "Volumes Docker pour persister les données au-delà de la recréation des conteneurs : volumes nommés et mappés, différences de comportement et commandes."
 tags:
-    - Docker
     - Concept
-    - Volume
+    - DevOps
+    - Docker
 ---
 
 # Docker - les volumes

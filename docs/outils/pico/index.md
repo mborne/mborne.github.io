@@ -1,6 +1,9 @@
 ---
+type: Outil
+description: "Synthèse vocale en ligne de commande avec pico2wave et sox : installation et script pour lire un texte à haute voix en français ou en anglais."
 tags:
     - Outil
+    - IA
     - Synthèse vocale
 search:
     boost: 2

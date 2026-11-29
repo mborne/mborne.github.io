@@ -1,4 +1,8 @@
 ---
+type: Outil
+description: Génération de SBOM pour des images de conteneur ou des dossiers, aux formats CycloneDX et SPDX, à exploiter avec Grype ou Cosign.
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - Sécurité
@@ -9,8 +13,6 @@ search:
 ---
 
 # Syft
-
-> 🤖 Rédaction assistée par IA.
 
 [Syft](https://github.com/anchore/syft#readme) est un outil open source (Anchore) permettant de générer un **SBOM** (*Software Bill of Materials*), c'est-à-dire l'inventaire des composants (paquets système, bibliothèques Python, npm, Java, Go,...) présents dans une image de conteneur, un dossier ou une archive.
 

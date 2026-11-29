@@ -1,5 +1,10 @@
 ---
+type: Concept
+description: Approche consistant à traiter la documentation comme du code (Markdown, Git, revue, CI) avec ses principes, ses limites et une mise en oeuvre progressive.
+generated:
+    by: Claude (Opus 5.5)
 tags:
+    - Concept
     - Documentation
     - Docs as code
 search:
@@ -7,8 +12,6 @@ search:
 ---
 
 # Docs as code
-
-> 🤖 Rédaction assistée par IA.
 
 **Docs as code** consiste à **traiter la documentation comme du code** : elle est rédigée en texte brut, versionnée, relue, contrôlée et publiée automatiquement sous forme de page web.
 

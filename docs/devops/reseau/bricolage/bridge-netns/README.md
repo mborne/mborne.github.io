@@ -1,3 +1,13 @@
+---
+type: Guide pratique
+description: Script pour créer manuellement un bridge Linux et un namespace réseau reliés par un veth, avec NAT, afin de comprendre les réseaux Docker.
+tags:
+    - Guide pratique
+    - DevOps
+    - Réseau
+    - Linux
+---
+
 # Réseau - branchement d'un namespace sur un bridge via un veth
 
 ## Objectif

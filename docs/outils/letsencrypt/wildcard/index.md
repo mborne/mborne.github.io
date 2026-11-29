@@ -1,3 +1,13 @@
+---
+type: Guide pratique
+description: Procédure pour générer un certificat wildcard LetsEncrypt avec certbot et le challenge DNS, manuellement ou de façon automatisée avec lego.
+tags:
+    - Guide pratique
+    - Sécurité
+    - Génération de certificats
+    - DNS
+---
+
 # Génération d'un certificat wildcard avec LetsEncrypt et le challenge DNS
 
 En s'appuyant sur [dns-01-challenge](https://letsencrypt.org/docs/challenge-types/#dns-01-challenge), il est possible de générer gratuitement des certificats wildcard avec LetsEncrypt.

@@ -1,3 +1,12 @@
+---
+type: Rubrique
+description: "Point d'entrée sur les protocoles réseau : modèles OSI et TCP/IP, puis Ethernet, IP, ARP, DHCP, TCP, TLS, HTTP et DNS."
+tags:
+    - Rubrique
+    - DevOps
+    - Réseau
+---
+
 # Les protocoles réseau
 
 ## Les modèles

@@ -1,6 +1,15 @@
-# La programmation générique par génération de code
+---
+type: Concept
+description: Programmation générique où le compilateur génère une version du code par type, avec fonctions, structures, contraintes et cas du C++ et de Rust.
+generated:
+    by: Claude (Opus 5.5)
+tags:
+    - Concept
+    - Programmation
+    - Programmation générique
+---
 
-> 🤖 Rédaction assistée par IA.
+# La programmation générique par génération de code
 
 ## Définition
 

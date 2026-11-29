@@ -1,20 +1,24 @@
 ---
+type: Concept
+description: Format ouvert de Google Cloud pour représenter la connaissance en Markdown avec en-tête YAML, lisible par les humains et les agents.
+generated:
+    by: Claude (Opus 5.5)
 tags:
-    - LLM
+    - Concept
+    - Documentation
     - OKF
-    - Docs as code
+    - Markdown
+    - LLM
 ---
 
 # OKF (Open Knowledge Format)
-
-> 🤖 Rédaction assistée par IA.
 
 ## Points clés
 
 - L'[Open Knowledge Format (OKF)](https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md) est un **format ouvert de représentation de la connaissance** (métadonnées, contexte, savoir-faire autour des données et des systèmes) proposé par Google Cloud (version 0.2).
 - Il est conçu pour être **rédigé par des humains, généré par des agents et consommé par les deux**.
 - Le format est volontairement minimal : **un dossier de fichiers Markdown avec un en-tête YAML** (*front matter*). Il n'y a ni registre de schémas, ni outillage obligatoire.
-- La distribution sous forme de **dépôt Git** est recommandée (historique, auteurs, différences) : c'est une application directe de [docs as code](../../../documentation/docs-as-code/index.md).
+- La distribution sous forme de **dépôt Git** est recommandée (historique, auteurs, différences) : c'est une application directe de [docs as code](../../docs-as-code/index.md).
 
 ## Les concepts
 

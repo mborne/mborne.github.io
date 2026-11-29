@@ -1,3 +1,12 @@
+---
+type: Exemple de code
+description: Exemple C++ de résolution de systèmes linéaires creux avec la bibliothèque Eigen, avec les instructions de construction CMake.
+tags:
+    - Exemple de code
+    - Programmation
+    - C++
+---
+
 # eigen-sparse-solve
 
 Test de la bibliothèque [Eigen](https://eigen.tuxfamily.org/dox/GettingStarted.html) pour résoudre des systèmes creux (2013)

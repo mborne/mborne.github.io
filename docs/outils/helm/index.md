@@ -1,9 +1,10 @@
 ---
+type: Outil
+description: "Gestionnaire de paquets pour Kubernetes : principe, installation, dépôts de charts, déploiement, création d'un chart et utilisation en conteneur."
 tags:
     - Outil
-    - Déploiement
+    - DevOps
     - Kubernetes
-    - Client
 search:
     boost: 2
 ---

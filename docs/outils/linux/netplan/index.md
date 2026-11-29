@@ -1,8 +1,11 @@
 ---
+type: Outil
+description: Outil de configuration réseau d'Ubuntu, illustré par un exemple d'adresse IP statique avec serveurs DNS et route par défaut.
 tags:
     - Outil
+    - DevOps
     - Réseau
-    - Configuration
+    - Linux
 search:
     boost: 1
 ---

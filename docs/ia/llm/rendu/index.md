@@ -1,7 +1,10 @@
 ---
+type: Panorama
+description: "Techniques d'affichage des réponses d'un LLM par l'application : formatage Markdown, cartographie et interaction avec un SIG."
 tags:
+    - Panorama
+    - IA
     - LLM
-    - Rendu
 ---
 
 # Les LLM - Techniques de rendu
@@ -11,9 +14,7 @@ tags:
 
 ## Le formatage markdown
 
-De nombreux modèles produisent naturellement des réponses avec un [formatage markdown](https://www.markdownguide.org/cheat-sheet/).
-
-Il suffit donc de convertir le texte en sortie du LLM au format markdown en HTML pour afficher des listes à puce, des liens, des tableaux,...
+De nombreux modèles produisent naturellement des réponses avec un [formatage markdown](https://www.markdownguide.org/cheat-sheet/). Il suffit donc de convertir le texte en sortie du LLM au format markdown en HTML pour afficher des listes à puce, des liens, des tableaux,...
 
 ## La cartographie
 

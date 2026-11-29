@@ -1,11 +1,16 @@
 ---
+type: Guide pratique
+description: Procédure pour créer avec Lima une VM de développement isolée de l'hôte et s'y connecter avec VSCode en remote SSH.
+generated:
+    by: Claude (Opus 5.5)
 tags:
+    - Guide pratique
+    - DevOps
     - Sandboxing agent IA
+    - Virtualisation
 ---
 
 # Lima - création d'une VM de DEV pour VSCode en remote SSH
-
-> 🤖 Rédaction assistée par IA.
 
 Cette fiche illustre la création avec [Lima](index.md) d'une VM de développement `devbox`, puis son utilisation avec VSCode en remote SSH.
 

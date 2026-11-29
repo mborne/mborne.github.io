@@ -1,3 +1,14 @@
+---
+type: Thème
+description: "Point d'entrée du thème Architecture : cours sur les patrons de conception, API, refactoring, gestion des dépendances et roadmaps."
+tags:
+    - Thème
+    - Architecture
+    - Patrons de conception
+    - API
+    - Refactoring
+---
+
 # Architecture
 
 !!!info "En construction"

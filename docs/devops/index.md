@@ -1,3 +1,12 @@
+---
+type: Thème
+description: "Point d'entrée du thème DevOps : origines, principes, Infrastructure as Code, virtualisation, livrables, réseaux et cloud."
+tags:
+    - Thème
+    - DevOps
+    - Culture DevOps
+---
+
 # DevOps
 
 Ces fiches sont les annexes venant compléter la présentation [mborne.github.io/cours-devops - Introduction à la méthode DevOps](https://mborne.github.io/cours-devops).

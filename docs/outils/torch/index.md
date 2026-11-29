@@ -1,4 +1,6 @@
 ---
+type: Outil
+description: Installation de PyTorch avec le support CUDA dans un environnement conda dédié.
 tags:
     - Outil
     - IA

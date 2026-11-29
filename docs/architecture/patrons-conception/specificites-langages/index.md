@@ -1,6 +1,16 @@
-# Les spécificités des langages
+---
+type: Concept
+description: "Différences entre langages qui influencent la mise en oeuvre des patrons de conception : typage, signatures, mémoire, concepts complémentaires et patrons intégrés."
+generated:
+    by: Claude (Opus 5.5)
+tags:
+    - Concept
+    - Architecture
+    - Patrons de conception
+    - POO
+---
 
-> 🤖 Rédaction assistée par IA.
+# Les spécificités des langages
 
 Cette fiche est une annexe venant compléter la présentation [mborne.github.io/cours-patron-conception - Les patrons de conception](https://mborne.github.io/cours-patron-conception). Elle vise à guider dans l'**adaptation des patrons de conception en fonction du langage utilisé**.
 

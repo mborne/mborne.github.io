@@ -1,8 +1,10 @@
 ---
+type: Guide pratique
+description: "Configuration du démon Docker via daemon.json : stockage, réseau, userns-remap, miroir DockerHub et pilote de journaux, avec un exemple commenté."
 tags:
+    - Guide pratique
+    - DevOps
     - Docker
-    - Configuration
-    - Sécurité
 search:
     boost: 1.5
 ---

@@ -1,6 +1,9 @@
 ---
+type: Outil
+description: "Gestionnaire de paquets et d'environnements multi-OS : mise en garde sur les licences, installation de Miniforge et exemples pour mkdocs, GDAL et PyTorch avec CUDA."
 tags:
     - Outil
+    - Programmation
     - Gestion des dépendances
 search:
     boost: 2

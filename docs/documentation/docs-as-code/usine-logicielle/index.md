@@ -1,12 +1,15 @@
 ---
+type: Guide pratique
+description: Première étape de docs as code sans rien installer, avec des fichiers Markdown rendus et édités directement dans GitHub ou GitLab.
+generated:
+    by: Claude (Opus 5.5)
 tags:
+    - Guide pratique
     - Documentation
     - Docs as code
 ---
 
 # Documenter directement dans GitHub ou GitLab
-
-> 🤖 Rédaction assistée par IA.
 
 ## Principe
 

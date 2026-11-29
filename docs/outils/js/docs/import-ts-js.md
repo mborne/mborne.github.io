@@ -1,3 +1,12 @@
+---
+type: Retour d'expérience
+description: Retour sur la gestion des extensions dans les imports TypeScript transpilés pour NodeJS, avec le contournement par l'extension .js et des pistes.
+tags:
+    - Retour d'expérience
+    - Programmation
+    - JavaScript
+---
+
 # TypeScript et NodeJS - La blague de la gestion des extensions
 
 ## Problème

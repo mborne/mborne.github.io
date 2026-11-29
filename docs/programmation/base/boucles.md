@@ -1,3 +1,11 @@
+---
+type: Concept
+description: Présentation des boucles classiques et ensemblistes selon les langages et des possibilités de parallélisation de leur exécution.
+tags:
+    - Concept
+    - Programmation
+---
+
 # Les boucles
 
 !!! warning "En construction"

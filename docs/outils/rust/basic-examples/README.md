@@ -1,3 +1,12 @@
+---
+type: Exemple de code
+description: "Exemples Rust à compiler avec rustc pour découvrir le langage : affichage, mutabilité, tableaux, arguments de ligne de commande et génériques."
+tags:
+    - Exemple de code
+    - Programmation
+    - Rust
+---
+
 # Rust - Quelques exemples rédigés pour découvrir le langage
 
 ## Usage

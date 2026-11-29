@@ -1,3 +1,12 @@
+---
+type: Bonnes pratiques
+description: Illustration par un exemple et un contre-exemple de l'idempotence attendue des scripts de déploiement (ajout de clés SSH).
+tags:
+    - Bonnes pratiques
+    - DevOps
+    - Infrastructure as code
+---
+
 # L'idempotence des scripts de déploiement
 
 ## Cas d'école

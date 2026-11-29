@@ -1,6 +1,15 @@
-# Les attributs statiques
+---
+type: Concept
+description: Attributs appartenant à la classe et partagés par ses instances, avec usages dans les bibliothèques, énumérations et mises en garde, en TypeScript, Java et Python.
+generated:
+    by: Claude (Opus 5.5)
+tags:
+    - Concept
+    - Programmation
+    - POO
+---
 
-> 🤖 Rédaction assistée par IA.
+# Les attributs statiques
 
 ## Définition
 

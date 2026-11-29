@@ -1,3 +1,12 @@
+---
+type: Concept
+description: Concepts des systèmes d'exploitation repris par les langages pour construire et exécuter les applications, et interfaçage entre langages.
+tags:
+    - Concept
+    - Programmation
+    - Système et interfaçage
+---
+
 # Système et interfaçage
 
 ## Les concepts des systèmes d'exploitation

@@ -1,6 +1,9 @@
 ---
+type: Outil
+description: "Outil GDAL de conversion vectorielle : changement de format, reprojection, filtrage des attributs et chargement dans PostGIS, avec exemples."
 tags:
     - Outil
+    - Données géographiques
     - Fichiers
     - Base de données
 search:

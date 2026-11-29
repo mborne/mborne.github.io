@@ -1,3 +1,11 @@
+---
+type: Patron de conception
+description: Patron de distribution des traitements sur de gros volumes de données consistant à découper en lots, traiter chaque lot puis fusionner les résultats.
+tags:
+    - Patron de conception
+    - Architecture
+---
+
 # MapReduce
 
 ## Problème

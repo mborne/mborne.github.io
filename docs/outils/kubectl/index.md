@@ -1,8 +1,10 @@
 ---
+type: Outil
+description: "Client en ligne de commande de Kubernetes : installation, plugins avec krew, autocomplétion et astuces d'édition avec nano."
 tags:
     - Outil
+    - DevOps
     - Kubernetes
-    - Client
 search:
     boost: 5
 ---

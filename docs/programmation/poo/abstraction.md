@@ -1,6 +1,15 @@
-# L'abstraction
+---
+type: Concept
+description: Principe consistant à nommer les concepts d'un programme et à les représenter par des classes, illustré en TypeScript, Java, Python, C++ et PHP.
+generated:
+    by: Claude (Opus 5.5)
+tags:
+    - Concept
+    - Programmation
+    - POO
+---
 
-> 🤖 Rédaction assistée par IA.
+# L'abstraction
 
 ## Définition
 

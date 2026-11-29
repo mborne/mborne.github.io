@@ -1,6 +1,15 @@
-# Les patrons de création
+---
+type: Rubrique
+description: "Point d'entrée des patrons de création : Singleton, Prototype, Factory, Builder et compléments pour découpler l'usage des objets de leur création."
+generated:
+    by: Claude (Opus 5.5)
+tags:
+    - Rubrique
+    - Architecture
+    - Patrons de conception
+---
 
-> 🤖 Rédaction assistée par IA.
+# Les patrons de création
 
 Les patrons de création traitent de l'**instanciation des objets**. Ils permettent de **découpler le code utilisant des objets de la manière dont ces objets sont créés**.
 

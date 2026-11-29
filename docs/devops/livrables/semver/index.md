@@ -1,3 +1,12 @@
+---
+type: Concept
+description: Principe de la gestion sémantique de version (MAJEUR.MINEUR.CORRECTIF), son intérêt pour les montées de version et numérotation des builds.
+tags:
+    - Concept
+    - DevOps
+    - Livrables
+---
+
 # DevOps - La gestion sémantique de version
 
 ## Pourquoi ?

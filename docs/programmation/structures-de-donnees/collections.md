@@ -1,3 +1,12 @@
+---
+type: Concept
+description: Notion de collection pour faire abstraction de la structure de données représentant un ensemble d'éléments, avec exemples dans les langages.
+tags:
+    - Concept
+    - Programmation
+    - Structures de données
+---
+
 # Les collections
 
 !!! warning "En construction"

@@ -1,9 +1,10 @@
 ---
+type: Concept
+description: Fonctionnement d'un reverse proxy et répartiteur de charge, impacts sur les applications, autres usages et exemples d'implémentations.
 tags:
+    - Concept
     - DevOps
-    - Service technique
-    - Reverse Proxy
-    - Load Balancer
+    - Réseau
 search:
     boost: 1.5
 ---

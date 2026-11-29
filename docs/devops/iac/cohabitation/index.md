@@ -1,3 +1,13 @@
+---
+type: Bonnes pratiques
+description: Exemple de conflit entre automatismes d'équipes infrastructure et projet sur une VM, son impact sur les délais et le partage des rôles qui l'évite.
+tags:
+    - Bonnes pratiques
+    - DevOps
+    - Culture DevOps
+    - Infrastructure as code
+---
+
 # La cohabitation des automatismes de gestion de configuration
 
 ## Contexte

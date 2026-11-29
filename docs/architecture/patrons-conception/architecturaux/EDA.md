@@ -1,6 +1,14 @@
-# Architecture pilotée par les événements (EDA)
+---
+type: Patron de conception
+description: Patron architectural faisant communiquer des composants sans couplage fort via des événements, avec variantes publication/abonnement et flux d'événements et mises en garde.
+generated:
+    by: Claude (Opus 5.5)
+tags:
+    - Patron de conception
+    - Architecture
+---
 
-> 🤖 Rédaction assistée par IA.
+# Architecture pilotée par les événements (EDA)
 
 ## Problème
 

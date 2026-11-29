@@ -1,3 +1,11 @@
+---
+type: Patron de conception
+description: Patron de comportement notifiant des observateurs lors d'événements sur un objet observable, avec ses déclinaisons dans les langages et cadriciels.
+tags:
+    - Patron de conception
+    - Architecture
+---
+
 # Observer
 
 ## Problème

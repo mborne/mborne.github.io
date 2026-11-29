@@ -1,11 +1,12 @@
 ---
+type: Outil
+description: "Scanner de vulnérabilités pour images de conteneur : installation et scan, avec alerte sur sa compromission et alternatives (Grype, Syft, Cosign)."
 tags:
     - Outil
     - Sécurité
     - Scanner de vulnérabilités
-    - Kubernetes
     - Conteneurs
-    - Virtualisation
+    - Kubernetes
 search:
     boost: 3
 ---

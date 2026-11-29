@@ -1,6 +1,15 @@
-# Le refactoring
+---
+type: Concept
+description: "Principes du refactoring de code : changements cassants, versions, tests, techniques, introduction de patrons, moments opportuns et outils."
+generated:
+    by: Claude (Opus 5.5)
+tags:
+    - Concept
+    - Architecture
+    - Refactoring
+---
 
-> 🤖 Rédaction assistée par IA.
+# Le refactoring
 
 ## Principe
 

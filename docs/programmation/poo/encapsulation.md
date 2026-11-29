@@ -1,6 +1,15 @@
-# L'encapsulation
+---
+type: Concept
+description: "Principe regroupant données et traitements et masquant l'implémentation : visibilité, propriétés et encapsulation au niveau du module, comparées entre langages."
+generated:
+    by: Claude (Opus 5.5)
+tags:
+    - Concept
+    - Programmation
+    - POO
+---
 
-> 🤖 Rédaction assistée par IA.
+# L'encapsulation
 
 ## Définition
 

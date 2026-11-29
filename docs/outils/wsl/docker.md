@@ -1,12 +1,17 @@
 ---
+type: Guide pratique
+description: Procédure pour installer Docker Engine dans une instance WSL en alternative à Docker Desktop.
+generated:
+    by: Claude (Opus 5.5)
 tags:
-    - Windows
+    - Guide pratique
+    - DevOps
+    - WSL
     - Docker
+    - Windows
 ---
 
 # WSL - utilisation de Docker sous Windows
-
-> 🤖 Rédaction assistée par IA.
 
 Cette fiche illustre l'installation de [Docker](../docker/index.md) Engine dans une instance [WSL](index.md), en alternative à Docker Desktop.
 
