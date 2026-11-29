@@ -1,9 +1,19 @@
 ---
 type: Journal
-description: Historique des principales évolutions du site, de l'inventaire initial des dépôts en 2024 à la migration vers Zensical.
+description: Historique des principales évolutions du site, de l'inventaire initial des dépôts en 2024 aux métadonnées des pages inspirées d'OKF.
 ---
 
 # Historique
+
+## Métadonnées des pages inspirées d'OKF
+
+> Novembre 2026
+
+* Expérimentation de l'[Open Knowledge Format (OKF)](../documentation/markdown/okf/index.md) : chaque page porte un en-tête YAML avec un `type` et une `description` ([issue #38](https://github.com/mborne/mborne.github.io/issues/38))
+* Typologie des pages ([Types de page](../types/index.md)) et vocabulaire de tags contrôlé (type, domaine, sujets) avec un index des [Tags](../tags/index.md) cliquables affichés en haut des pages
+* [Conventions](../conventions/index.md) de rédaction publiées (organisation des fichiers, structure des pages, métadonnées, liens), `AGENTS.md` y renvoie
+* Badge « Rédaction assistée par IA » généré à partir du champ OKF `generated` (modèle utilisé) à la place d'une mention dans le texte
+* Page [Markdown et IA](../documentation/markdown/ia/index.md) (AGENTS.md, skills, llms.txt, spécifications, conversion de documents) et déplacement d'OKF sous Documentation > Markdown
 
 ## Migration vers Zensical
 
