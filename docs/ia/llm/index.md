@@ -35,6 +35,6 @@ graph LR
 - [Techniques de rendu](rendu/index.md) : formatage markdown, cartographie, SIG...
 - [Modèles locaux](modeles-locaux/index.md) : faire tourner des modèles en local (Ollama, Hugging Face)
 - [Développement](developpement/index.md) : développer des applications (JavaScript, Python)
-- [OKF (Open Knowledge Format)](okf/index.md) : format ouvert de représentation de la connaissance pour les humains et les agents
+- [OKF (Open Knowledge Format)](../../documentation/markdown/okf/index.md) : format ouvert de représentation de la connaissance pour les humains et les agents
 - [MCP (Model Context Protocol)](mcp/index.md) : standardisation de la mise à disposition d'outils
 - [Retours d'expérimentations](experimentations/index.md) : géocodage, données de référence, services cartographiques, historique de l'intégration d'API et génération de cartes web

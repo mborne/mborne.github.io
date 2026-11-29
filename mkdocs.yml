@@ -31,6 +31,7 @@ nav:
   - Accueil:
       - index.md
       - Historique: historique/index.md
+      - Conventions: conventions/index.md
       - Types de page: types/index.md
       - Tags: tags/index.md
   - Programmation:
@@ -180,14 +181,15 @@ nav:
           - Techniques de rendu: ia/llm/rendu/index.md
           - Modèles locaux: ia/llm/modeles-locaux/index.md
           - Développement: ia/llm/developpement/index.md
-          - OKF: ia/llm/okf/index.md
           - MCP:
               - ia/llm/mcp/index.md
               - MCP GitHub: ia/llm/mcp/mcp-github.md
           - Expérimentations: ia/llm/experimentations/index.md
   - Documentation:
       - documentation/index.md
-      - Markdown: documentation/markdown/index.md
+      - Markdown:
+          - documentation/markdown/index.md
+          - OKF: documentation/markdown/okf/index.md
       - Docs as code:
           - documentation/docs-as-code/index.md
           - Usine logicielle: documentation/docs-as-code/usine-logicielle/index.md
@@ -339,6 +341,7 @@ plugins:
       ignored_commits_file: .git-blame-ignore-revs
   - redirects:
       redirect_maps:
+        ia/llm/okf/index.md: documentation/markdown/okf/index.md
         devops/reseau/ethernet/index.md: devops/reseau/protocoles/ethernet/index.md
         devops/reseau/dns/index.md: devops/reseau/protocoles/dns/index.md
         ia/mcp/index.md: ia/llm/mcp/index.md

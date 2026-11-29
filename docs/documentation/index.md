@@ -17,7 +17,7 @@ Cette rubrique est une annexe du [cours-devops - Les principes de DevOps](https:
 
 - :material-language-markdown-outline: **[Markdown](markdown/index.md)**
 
-    Rédiger la documentation en Markdown : intérêt (y compris pour l'IA), syntaxe de base et étendue, tableaux.
+    Rédiger la documentation en Markdown : intérêt (y compris pour l'IA), syntaxe de base et étendue, tableaux, et le format [OKF](markdown/okf/index.md) pour les bases de connaissance.
 
 - :material-source-branch: **[Docs as code](docs-as-code/index.md)**
 
