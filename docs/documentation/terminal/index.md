@@ -8,10 +8,6 @@ tags:
 
 # Enregistrement du terminal
 
-Pour illustrer une documentation avec des commandes et leurs résultats, il est possible d'**enregistrer une session de terminal** plutôt que de réaliser des captures d'écran :
+Pour illustrer une documentation avec des commandes et leurs résultats, il est possible d'**enregistrer une session de terminal** plutôt que de multiplier les captures d'écran : le texte reste sélectionnable, l'enregistrement est léger et il se **rejoue dans une page web**.
 
-- [asciinema](../../outils/asciinema/index.md) enregistre une session de terminal sous forme de texte (fichier `.cast`) et permet de la **rejouer dans une page web**.
-
-## Exemples
-
-Voir [asciinema.org/~mborne](https://asciinema.org/~mborne) pour des enregistrements illustrant les TP Docker (ex : [mborne/docker-exemples - figlet-run](https://asciinema.org/a/563580)).
+- [asciinema](../../outils/asciinema/index.md) : enregistrement sous forme de texte (fichier `.cast`), lecture, conversion en SVG et intégration dans une page HTML (exemples dans la fiche).

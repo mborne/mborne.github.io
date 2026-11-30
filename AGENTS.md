@@ -24,6 +24,8 @@ Ce depot contient la source du site https://mborne.github.io, genere avec [Zensi
 - Synchroniser les dependances lockees : `uv sync --locked`
 - Linter/fixer le Markdown : `npx markdownlint-cli2 "docs/**/*.md" --fix`
 - Verifier les liens : `npx -y markdown-link-check -c markdown-link-check.config.json ./docs`
+- Mesurer la qualite des pages (skill `md-quality`, configuree par `.md-quality.yml`) : `uv run .claude/skills/md-quality/scripts/metrics.py --docs docs --scope docs/<theme>`
+- Mettre a jour la skill `md-quality` (installee depuis [mborne/skills](https://github.com/mborne/skills), version figee dans `skills-lock.json`) : `npx skills add mborne/skills --skill md-quality -a claude-code`
 
 ## Verification avant livraison
 

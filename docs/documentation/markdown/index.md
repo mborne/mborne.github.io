@@ -18,15 +18,15 @@ tags:
 - Les fichiers sont **lisibles tels quels** et **faciles à versionner** (voir [Docs as code](../docs-as-code/index.md)).
 - Le format est **rendu nativement par GitHub et GitLab**.
 - Il sert de **format source à la plupart des générateurs de site**.
-- Le format est **portable** : contrairement aux syntaxes propres à certains wikis (ex : wikitext de MediaWiki, format de stockage de Confluence), le contenu ne dépend pas d'un outil et passe facilement d'un rendu à l'autre.
+- Le format est globalement **portable** (malgré des [variantes](#variantes-et-extensions)) : contrairement aux syntaxes propres à certains wikis (ex : wikitext de MediaWiki, format de stockage de Confluence), le contenu ne dépend pas d'un outil et passe facilement d'un rendu à l'autre.
 - C'est le **format d'échange privilégié avec les LLM** (voir [Markdown et IA](ia/index.md)).
 
 ## Variantes et extensions
 
 - [CommonMark](https://commonmark.org/) spécifie le **socle commun** de la syntaxe.
 - [GitHub Flavored Markdown (GFM)](https://github.github.com/gfm/) y ajoute notamment les tableaux, les listes de tâches et le texte barré.
-- Les **générateurs de site** ajoutent leurs propres extensions (ex : admonitions, onglets et grilles de cartes avec MkDocs ou Zensical).
-- Un **en-tête YAML** (*front matter*) placé en début de fichier porte les métadonnées de la page (titre, description, tags...). Il est exploité par les générateurs de site et par des formats comme [OKF](okf/index.md) (voir les [conventions](../../conventions/index.md) de ce site).
+- Les **générateurs de site** ajoutent leurs propres extensions (ex : [admonitions](https://zensical.org/docs/authoring/admonitions/), [onglets](https://zensical.org/docs/authoring/content-tabs/) et [grilles de cartes](https://zensical.org/docs/authoring/grids/) avec Zensical).
+- Un **[en-tête YAML](en-tete-yaml/index.md)** (*front matter*) placé en début de fichier porte les métadonnées de la page (titre, description, tags...).
 
 ## Limites
 

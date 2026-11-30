@@ -15,20 +15,19 @@ Le résultat est un ensemble de fichiers statiques qui peut être publié sur n'
 
 ## Outils
 
-- [Jekyll](https://jekyllrb.com/) qui est utilisé par défaut pour GitHub pages.
-- [Zensical](https://zensical.org/) qui est le successeur de [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) (fin de vie : 05/05/2027)
-- [MkDocs](https://www.mkdocs.org/) et [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)
-- [Docsify](https://docsify.js.org/#/)
-- [github.com - Static Site Generators](https://github.com/collections/static-site-generators)
-- [jamstack.org - Site Generators](https://jamstack.org/generators/)
-
-!!!warning "Mise en garde"
-
-    Ce site utilise désormais [zensical](https://zensical.org/) et migre progressivement les références historiques vers sa documentation
-    (c.f. [issue #23](https://github.com/mborne/mborne.github.io/issues/23)).
+- [Zensical](https://zensical.org/) : successeur de Material for MkDocs, compatible avec `mkdocs.yml`. C'est le générateur de ce site et des guides [docs as code](../docs-as-code/index.md).
+- [MkDocs](https://www.mkdocs.org/) et [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) : très répandus, mais Material for MkDocs est en fin de vie (05/05/2027).
+- [Jekyll](https://jekyllrb.com/) : rendu par défaut de GitHub Pages, aucune CI à écrire (un fichier `_config.yml` suffit).
+- [Docsify](https://docsify.js.org/#/) : rendu dans le navigateur, sans étape de construction du site.
 
 ## Exemples
 
 - [mborne.github.io](https://mborne.github.io/) ([sources](https://github.com/mborne/mborne.github.io)) : ce site, généré avec Zensical et publié par GitHub Actions.
 - [docker-devbox](https://mborne.github.io/docker-devbox/) ([sources](https://github.com/mborne/docker-devbox)) : rendu par Jekyll avec un simple fichier `_config.yml` (thème `jekyll-theme-slate`), sans CI à écrire.
 - [cours-patron-conception](https://mborne.github.io/cours-patron-conception/) ([sources](https://github.com/mborne/cours-patron-conception)) : généré avec [mborne/markdown-to-html](https://github.com/mborne/markdown-to-html), un générateur expérimental.
+
+## Ressources
+
+- [github.com - Static Site Generators](https://github.com/collections/static-site-generators)
+- [jamstack.org - Site Generators](https://jamstack.org/generators/)
+- [github.com - mborne.github.io - issue #23](https://github.com/mborne/mborne.github.io/issues/23) : migration de ce site vers Zensical

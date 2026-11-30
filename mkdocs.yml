@@ -189,6 +189,7 @@ nav:
       - documentation/index.md
       - Markdown:
           - documentation/markdown/index.md
+          - En-tête YAML: documentation/markdown/en-tete-yaml/index.md
           - Markdown et IA: documentation/markdown/ia/index.md
           - OKF: documentation/markdown/okf/index.md
       - Docs as code:
@@ -245,7 +246,6 @@ plugins:
             - Markdown
             - Mémoire
             - OGC
-            - OKF
             - PHP
             - POO
             - Pare-feu

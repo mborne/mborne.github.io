@@ -47,6 +47,10 @@ npm install -g svg-term-cli
 cat /tmp/demo.cast | svg-term --out docs/demo.svg
 ```
 
+## Exemples
+
+Voir [asciinema.org/~mborne](https://asciinema.org/~mborne) pour des enregistrements illustrant les TP Docker (ex : [mborne/docker-exemples - figlet-run](https://asciinema.org/a/563580)).
+
 ## Ressources
 
 * [asciinema.org - Getting started](https://docs.asciinema.org/getting-started/)
