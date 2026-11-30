@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "md-quality": {
+      "source": "mborne/skills",
+      "commit": "1dc3d3fea32b081e9b8198f6a0038a26eecbfd16",
+      "sourceType": "github",
+      "skillPath": "skills/md-quality/SKILL.md",
+      "computedHash": "355c255c81b23db2f69ac48e35460f2759d114170f2c16b0a6ac0c5be1f0ab4e"
+    }
+  }
+}

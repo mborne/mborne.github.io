@@ -1,0 +1,20 @@
+# Configuration de la skill md-quality (mborne/skills), alignée sur
+# docs/conventions/index.md et docs/types/index.md.
+default_max_words: 800
+max_words:
+    Thème: 300
+    Rubrique: 300
+    Tutoriel: 1500
+    Journal: 0
+required_fields:
+    - type
+    - description
+description:
+    min: 80
+    max: 160
+fallback_types:
+    - Document
+# vocabulaire = tags de domaine et de sujet (tags) + tags de type (types)
+vocabulary_listings:
+    - tags
+    - types
