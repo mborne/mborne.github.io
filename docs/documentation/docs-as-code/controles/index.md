@@ -24,26 +24,27 @@ Troisième étape de [docs as code](../index.md) : **vérifier automatiquement l
 npx markdownlint-cli2 "docs/**/*.md"
 ```
 
-## Contrôler les liens
+## Contrôler les liens externes
 
-- [markdown-link-check](https://github.com/tcort/markdown-link-check#readme)
+- [markdown-link-check](https://github.com/tcort/markdown-link-check#readme) vérifie que les liens répondent. Un fichier de configuration permet d'exclure les sites qui bloquent les robots (ex : `medium.com`).
 
 ```bash
-npx -y markdown-link-check ./docs/outils
+npx -y markdown-link-check -c markdown-link-check.config.json ./docs
 ```
 
 ## Construire le site en mode strict
 
-Avec MkDocs, `mkdocs build --strict` échoue en cas d'avertissement. La section `validation` du fichier `mkdocs.yml` permet de contrôler les liens internes, les ancres et le référencement des pages dans la navigation (voir [mkdocs.yml](https://github.com/mborne/mborne.github.io/blob/main/mkdocs.yml) de ce site) :
+Avec Zensical, `zensical build --strict` échoue en cas d'avertissement. La section `validation` du fichier de configuration contrôle les liens internes et les ancres (voir les [limites de Markdown](../../markdown/index.md#limites)). Extrait du [mkdocs.yml](https://github.com/mborne/mborne.github.io/blob/main/mkdocs.yml) de ce site :
 
 ```yaml
 validation:
-  nav:
-    omitted_files: warn
-    not_found: warn
-  links:
-    anchors: warn
+  invalid_links: true
+  invalid_link_anchors: true
 ```
+
+!!!warning "Pages absentes de la navigation"
+
+    Zensical ne signale pas les pages absentes de `nav` : ce point est à vérifier à la main. Avec MkDocs, `mkdocs build --strict` le contrôle via `validation.nav.omitted_files`.
 
 ## Exécuter les contrôles en CI
 
@@ -58,6 +59,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: npx markdownlint-cli2 "docs/**/*.md"
-      - run: pip install mkdocs-material
-      - run: mkdocs build --strict
+      - run: npx -y markdown-link-check -c markdown-link-check.config.json ./docs
+      - run: pip install zensical
+      - run: zensical build --clean --strict
 ```
+
+## Ressources
+
+- [zensical.org - Validation](https://zensical.org/docs/setup/validation/)
+- [www.mkdocs.org - Configuration - validation](https://www.mkdocs.org/user-guide/configuration/#validation)

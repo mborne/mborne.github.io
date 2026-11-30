@@ -9,13 +9,15 @@ tags:
 
 # Les diaporamas
 
-Il est aussi possible de **générer des diaporamas en HTML** à partir de Markdown.
+Comme la documentation ([docs as code](../docs-as-code/index.md)), les diaporamas peuvent être rédigés en [Markdown](../markdown/index.md) et **générés en HTML**.
 
 ## Outils
 
 - [Marp (Markdown Presentation Ecosystem)](https://marp.app/#get-started)
 - [reveal.js](https://revealjs.com/)
 - [remark](https://remarkjs.com/)
+
+Les bibliothèques JavaScript correspondantes (marpit, remark) sont aussi citées dans la fiche [JS](../../outils/js/index.md).
 
 ## Exemples
 

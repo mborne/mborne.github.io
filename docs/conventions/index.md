@@ -36,7 +36,7 @@ Cette page décrit les conventions suivies par les pages du site. Elles s'appliq
 
 ## Métadonnées
 
-Chaque page commence par un en-tête YAML inspiré de l'[Open Knowledge Format (OKF)](../documentation/markdown/okf/index.md) :
+Chaque page commence par un [en-tête YAML](../documentation/markdown/en-tete-yaml/index.md) inspiré de l'[Open Knowledge Format (OKF)](../documentation/markdown/okf/index.md) :
 
 ```yaml
 ---
@@ -82,7 +82,7 @@ Les tags suivent un vocabulaire contrôlé, dans cet ordre :
 | DevOps | `Culture DevOps`, `Virtualisation`, `Conteneurs`, `Docker`, `Kubernetes`, `Infrastructure as code`, `Cloud`, `Livrables`, `Réseau`, `DNS`, `Proxy sortant`, `Linux`, `Windows`, `WSL`, `GPU`, `Base de données`, `Fichiers`, `Gestion de code` |
 | Sécurité | `Durcissement`, `Pare-feu`, `Supply chain`, `Scanner de vulnérabilités`, `Scanner de secret`, `Antivirus`, `Génération de certificats`, `Sandboxing agent IA` |
 | Documentation | `Docs as code`, `Markdown`, `Schémas` |
-| IA | `LLM`, `MCP`, `OKF`, `Synthèse vocale` |
+| IA | `LLM`, `MCP`, `Synthèse vocale` |
 | Données géographiques | `OGC` |
 
 - Un tag de sujet peut être utilisé hors de son domaine (ex : `Supply chain` sur une page DevOps).

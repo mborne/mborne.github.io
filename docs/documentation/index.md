@@ -11,13 +11,13 @@ tags:
 
 # Documentation
 
-Cette rubrique est une annexe du [cours-devops - Les principes de DevOps](https://mborne.github.io/cours-devops/principes.html#49) où l'approche *Docs as code* est présentée. Elle la complète pour **faire le lien avec l'IA** (voir [Markdown et IA](markdown/ia/index.md)) et pour **guider dans la mise en oeuvre** (voir [Docs as code](docs-as-code/index.md#debuter-sans-ecrire-de-code)).
+Ce thème est une annexe du [cours-devops - Les principes de DevOps](https://mborne.github.io/cours-devops/principes.html#49) où l'approche *Docs as code* est présentée. Elle la complète pour **faire le lien avec l'IA** (voir [Markdown et IA](markdown/ia/index.md)) et pour **guider dans la mise en oeuvre** (voir [Docs as code](docs-as-code/index.md#debuter-sans-ecrire-de-code)).
 
 <div class="grid cards" markdown>
 
 - :material-language-markdown-outline: **[Markdown](markdown/index.md)**
 
-    Rédiger la documentation en Markdown : intérêt, variantes et limites, [usages avec l'IA](markdown/ia/index.md) (AGENTS.md, skills, conversion) et le format [OKF](markdown/okf/index.md).
+    Rédiger la documentation en Markdown : intérêt, variantes et limites, [en-tête YAML](markdown/en-tete-yaml/index.md), [usages avec l'IA](markdown/ia/index.md) (AGENTS.md, skills, conversion) et le format [OKF](markdown/okf/index.md).
 
 - :material-source-branch: **[Docs as code](docs-as-code/index.md)**
 

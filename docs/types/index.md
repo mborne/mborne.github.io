@@ -7,7 +7,8 @@ search:
 
 # Types de page
 
-Chaque page du site porte un **type** dans son en-tête YAML (champ `type`), inspiré de l'[Open Knowledge Format (OKF)](../documentation/markdown/okf/index.md). Ce type est généralement repris comme premier tag de la page pour permettre de retrouver les pages de même nature (voir [Conventions](../conventions/index.md) pour les autres métadonnées).
+Chaque page du site porte un **type** dans son [en-tête YAML](../documentation/markdown/en-tete-yaml/index.md) (champ `type`), inspiré de l'[Open Knowledge Format (OKF)](../documentation/markdown/okf/index.md).
+Ce type est généralement repris comme premier tag de la page pour permettre de retrouver les pages de même nature (voir [Conventions](../conventions/index.md) pour les autres métadonnées).
 
 ## Typologie
 

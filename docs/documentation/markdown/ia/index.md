@@ -24,7 +24,7 @@ tags:
 ## Consignes et capacités des agents
 
 - [AGENTS.md](https://agents.md/) : fichier Markdown placé à la racine d'un dépôt qui donne aux agents de code les consignes du projet (commandes, conventions, vérifications). Il est reconnu par la plupart des agents (Claude Code, Codex, GitHub Copilot, Cursor...).
-- [Agent Skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) : dossier contenant un fichier `SKILL.md` (en-tête YAML `name` et `description`, puis les instructions) et des ressources, chargé par l'agent lorsque la tâche le justifie.
+- [Agent Skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) : dossier contenant un fichier `SKILL.md` ([en-tête YAML](../en-tete-yaml/index.md) `name` et `description`, puis les instructions) et des ressources, chargé par l'agent lorsque la tâche le justifie.
 
 ## Bases de connaissance
 
