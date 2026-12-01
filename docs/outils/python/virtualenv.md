@@ -40,7 +40,7 @@ deactivate
 
 !!!tip "uv"
 
-    [uv](../uv/index.md) offre une alternative plus rapide pour créer les environnements virtuels (`uv venv`) et installer les dépendances (`uv pip install`), ainsi qu'une gestion de projet avec fichier de verrouillage (`uv.lock`).
+    [uv](../uv/index.md) gère automatiquement l'environnement virtuel d'un projet (`.venv` créé par `uv sync` et utilisé par `uv run`) avec un fichier de verrouillage (`uv.lock`).
 
 ## Ressources
 

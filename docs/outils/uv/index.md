@@ -1,6 +1,6 @@
 ---
 type: Outil
-description: "Gestionnaire de projets et de dépendances Python : installation, uv.lock, environnements virtuels, versions de Python, uvx, proxy, cache et CI."
+description: "Gestionnaire de projets et de dépendances Python : installation, uv.lock, versions de Python, uvx, proxy, cache et CI."
 generated:
     by: Claude (Opus 5.5)
 tags:
@@ -68,21 +68,6 @@ uv lock --upgrade
 * `pyproject.toml` déclare les dépendances directes et leurs contraintes de version.
 * `uv.lock` fige les versions de toutes les dépendances (y compris transitives) pour toutes les plateformes. Il est à **versionner** (voir [Gestion des dépendances](../../architecture/dependances/index.md)).
 * `uv run` évite d'activer l'environnement virtuel (`source .venv/bin/activate`).
-
-### Environnements virtuels et compatibilité pip
-
-Pour un projet qui n'est pas géré par `uv` (ex : `requirements.txt`), l'interface `uv pip` reprend les commandes de `pip` :
-
-```bash
-# créer un environnement virtuel (.venv par défaut)
-uv venv
-source .venv/bin/activate
-# installer des dépendances
-uv pip install -r requirements.txt
-uv pip list
-# générer un requirements.txt à partir de uv.lock
-uv export --format requirements.txt --no-hashes > requirements.txt
-```
 
 ### Versions de Python
 
