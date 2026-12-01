@@ -113,19 +113,29 @@ uv tool upgrade --all
 
 ## Points d'attention
 
-* **Proxy sortant** :
-    * `uv` utilise les variables `HTTP_PROXY`, `HTTPS_PROXY` et `NO_PROXY` (voir [Proxy sortant - variables d'environnement](../../devops/reseau/flux/proxy-sortant/proxy-env-vars.md)).
-    * Si le certificat du proxy ou d'un miroir est signé par une autorité interne, `UV_SYSTEM_CERTS=true` (ou `--system-certs`) utilise le magasin de certificats du système.
-* **Miroir PyPI** : `UV_DEFAULT_INDEX` (ou `--default-index`) remplace `https://pypi.org/simple` (`UV_INDEX_URL` est dépréciée).
-* **Cache** :
-    * Les paquets sont mis en cache dans `~/.cache/uv` (`uv cache dir`, `UV_CACHE_DIR`) puis liés dans les environnements.
-    * Le cache peut devenir volumineux : `uv cache size` puis `uv cache prune` (ou `uv cache clean`).
-* **CI** :
-    * `uv sync --locked` échoue si `uv.lock` n'est pas à jour par rapport à `pyproject.toml` (`--frozen` installe sans vérifier).
-    * Pour GitHub Actions, voir [astral-sh/setup-uv](https://github.com/astral-sh/setup-uv) (utilisé dans [.github/workflows/ci.yml](https://github.com/mborne/mborne.github.io/blob/main/.github/workflows/ci.yml) pour ce site).
-* **Python téléchargé** :
-    * Les versions installées par `uv python install` proviennent de [python-build-standalone](https://github.com/astral-sh/python-build-standalone) et non des paquets du système.
-    * `UV_NO_MANAGED_PYTHON=true` (ou `--no-managed-python`) force l'utilisation du Python du système et `UV_PYTHON_DOWNLOADS=never` désactive les téléchargements automatiques.
+### Proxy sortant
+
+* `uv` utilise les variables `HTTP_PROXY`, `HTTPS_PROXY` et `NO_PROXY` (voir [Proxy sortant - variables d'environnement](../../devops/reseau/flux/proxy-sortant/proxy-env-vars.md)).
+* Si le certificat du proxy ou d'un miroir est signé par une autorité interne, `UV_SYSTEM_CERTS=true` (ou `--system-certs`) utilise le magasin de certificats du système.
+
+### Miroir PyPI
+
+`UV_DEFAULT_INDEX` (ou `--default-index`) remplace `https://pypi.org/simple` (`UV_INDEX_URL` est dépréciée).
+
+### Cache
+
+* Les paquets sont mis en cache dans `~/.cache/uv` (`uv cache dir`, `UV_CACHE_DIR`) puis liés dans les environnements.
+* Le cache peut devenir volumineux : `uv cache size` puis `uv cache prune` (ou `uv cache clean`).
+
+### CI
+
+* `uv sync --locked` échoue si `uv.lock` n'est pas à jour par rapport à `pyproject.toml` (`--frozen` installe sans vérifier).
+* Pour GitHub Actions, voir [astral-sh/setup-uv](https://github.com/astral-sh/setup-uv) (utilisé dans [.github/workflows/ci.yml](https://github.com/mborne/mborne.github.io/blob/main/.github/workflows/ci.yml) pour ce site).
+
+### Python téléchargé
+
+* Les versions installées par `uv python install` proviennent de [python-build-standalone](https://github.com/astral-sh/python-build-standalone) et non des paquets du système.
+* `UV_NO_MANAGED_PYTHON=true` (ou `--no-managed-python`) force l'utilisation du Python du système et `UV_PYTHON_DOWNLOADS=never` désactive les téléchargements automatiques.
 
 ## Ressources
 
