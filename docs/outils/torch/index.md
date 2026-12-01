@@ -28,3 +28,5 @@ conda activate torch
 ```bash
 conda install pytorch torchvision torchaudio pytorch-cuda=12.4 -c pytorch -c nvidia
 ```
+
+* Alternative avec un projet Python : [uv - Installation de PyTorch avec CUDA](../uv/pytorch-cuda/index.md)

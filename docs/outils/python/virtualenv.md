@@ -38,6 +38,10 @@ jupyter-notebook python/examples/jupyter-helloworld/
 deactivate
 ```
 
+!!!tip "uv"
+
+    [uv](../uv/index.md) gère automatiquement l'environnement virtuel d'un projet (`.venv` créé par `uv sync` et utilisé par `uv run`) avec un fichier de verrouillage (`uv.lock`).
+
 ## Ressources
 
 * [gist.github.com - mborne - Ansible dans un environnement virtuel Python](https://gist.github.com/mborne/eeb3a0177fe27f5ed393a00eded0a86f)

@@ -19,7 +19,7 @@ search:
 
 ## Gestionnaires d'environnements
 
-* [uv](https://github.com/astral-sh/uv#readme)
+* [uv](../uv/index.md)
 * [virtualenv](virtualenv.md)
 * [conda](../conda/index.md)
 
