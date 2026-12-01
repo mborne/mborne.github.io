@@ -29,6 +29,8 @@ Nous soulignerons la **possibilité de stocker des livrables en annexe des dép�
 
 - [Le système de releases sur GitHub](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository) utilisé par exemple pour fournir les binaires de [drawio-desktop](https://github.com/jgraph/drawio-desktop/releases/tag/v28.2.8)
 - [Le système de stockage sur GitLab](https://docs.gitlab.com/ee/ci/pipelines/job_artifacts.html)
-- [Le système de package de Gitea](https://docs.gitea.io/en-us/usage/packages/overview/)
+- [Le système de package de Gitea](https://docs.gitea.com/usage/packages/overview/)
+
+Ces releases peuvent être publiées en ligne de commande, par exemple avec [GitHub CLI](../../../outils/gh/index.md) (`gh release create`) ou [Gitea CLI](../../../outils/tea/index.md) (`tea releases create`).
 
 En contrepartie d'un rôle toujours plus central pour le gestionnaire de code source, nous soulignerons le **gain en matière de cohérence des droits entre le gestionnaire de code source et le dépôt d'artefact**.
