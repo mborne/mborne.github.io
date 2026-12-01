@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: Installation du CUDA Toolkit sous WSL et ajout du support GPU à Docker avec nvidia-container-toolkit, avec un test de bon fonctionnement.
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - DevOps
@@ -11,10 +13,18 @@ search:
     boost: 2
 ---
 
-
 # NVIDIA® CUDA® Toolkit
 
-## Installation avec WSL
+[NVIDIA® CUDA® Toolkit](https://developer.nvidia.com/cuda-toolkit) fournit les bibliothèques et outils nécessaires à l'exécution de calculs sur GPU NVIDIA.
+
+## Cas d'utilisation
+
+* Exécution de calculs sur GPU sous **WSL** (ex : [PyTorch](../torch/index.md)).
+* Utilisation du GPU dans des conteneurs **Docker**.
+
+## Installation
+
+### Installation avec WSL
 
 * [Installer le driver CUDA Toolkit sur la machine Windows](https://docs.nvidia.com/cuda/wsl-user-guide/index.html#step-1-install-nvidia-driver-for-gpu-support) (il ne faut pas l'installer dans la VM Ubuntu)
 * [cuda-toolkit/install-wsl.sh](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/cuda-toolkit/install-wsl.sh) traite les étapes suivantes **en contexte WSL** :
@@ -23,15 +33,18 @@ search:
 curl -sSL https://mborne.github.io/outils/cuda-toolkit/install-wsl.sh | bash
 ```
 
-## Utilisation avec docker
+### Support GPU pour Docker
 
-[cuda-toolkit/install-container-toolkit.sh](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/cuda-toolkit/install-container-toolkit.sh) ajoute **le support GPU** à [Docker](../docker/index.md) en installant [nvidia-container-toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html) avec un redémarrage et un test de bon fonctionnement :
+[cuda-toolkit/install-container-toolkit.sh](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/cuda-toolkit/install-container-toolkit.sh) ajoute **le support GPU** à [Docker](../docker/index.md)
+en installant [nvidia-container-toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html) avec un redémarrage et un test de bon fonctionnement :
 
 ```bash
 curl -sSL https://mborne.github.io/outils/cuda-toolkit/install-container-toolkit.sh | bash
 ```
 
-## Tester l'installation
+## Utilisation
+
+### Tester l'installation
 
 Vous pouvez rejouer le test du script précédent :
 

@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Commande d'interrogation des serveurs DNS pour déboguer la résolution de noms : installation et exemples de requêtes A, AAAA, TXT et MX."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - DevOps
@@ -13,6 +15,11 @@ search:
 # dig
 
 La commande dig permet d'**interroger des serveurs DNS** et s'avère utile pour déboguer les problèmes de résolution de nom.
+
+## Cas d'utilisation
+
+* Vérification de la **résolution d'un nom** (IPv4, IPv6) auprès d'un serveur DNS donné
+* Contrôle des **entrées TXT** (ex : challenge DNS pour Let's Encrypt) et **MX**
 
 ## Installation
 

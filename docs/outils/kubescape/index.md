@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Scanner open source de sécurité pour Kubernetes : scan à la demande ou en continu, charts Helm, gestion des exceptions et exemples de commandes."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - Sécurité
@@ -14,11 +16,14 @@ search:
 
 [Kubescape](https://kubescape.io/) est un scanner de vulnérabilité OpenSource pour Kubernetes.
 
+## Cas d'utilisation
+
+* **Scan à la demande** d'un cluster avec le [client en ligne de commande](https://kubescape.io/docs/getting-started/)
+* **Scan en continu** d'un cluster avec un [opérateur](https://kubescape.io/docs/operator/) installé dans le cluster
+* **Scan de charts helm** ou de **dossiers Kustomize** en amont des déploiements
+
 ## Points clés
 
-* [Kubescape](https://kubescape.io/) peut être utilisé sous forme d'un [client en ligne de commande](https://kubescape.io/docs/getting-started/) pour un **scan à la demande**.
-* [Kubescape](https://kubescape.io/) peut être installé sous forme dans le cluster à l'aide d'un **opérateur pour un scan en continu**.
-* [Kubescape](https://kubescape.io/) peut **scanner des charts helm** ou **dossier Kustomize** en amont des déploiements.
 * [Kubescape](https://kubescape.io/) dispose d'un mécanisme de [**gestion des exceptions**](https://kubescape.io/docs/accepting-risk/) (non trouvé dans [trivy-operator](https://github.com/aquasecurity/trivy-operator))
 * [Kubescape](https://kubescape.io/) couvre un [**large spectre de contrôles**](https://hub.armosec.io/docs/controls) :
     * Contrôle de la **configuration du cluster** (ex : [C-0069 - Disable anonymous access to Kubelet service](https://hub.armosec.io/docs/c-0069))

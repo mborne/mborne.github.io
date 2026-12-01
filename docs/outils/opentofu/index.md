@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Fork open source de Terraform pour l'infrastructure as code : installation, principales commandes, fournisseurs et backends de stockage de l'état."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - DevOps
@@ -12,6 +14,11 @@ search:
 # OpenTofu
 
 [OpenTofu](https://opentofu.org/) est un fork OpenSource de [Terraform](../terraform/index.md) créé par la communauté suite à un changement de licence.
+
+## Cas d'utilisation
+
+* Gestion **as code** des ressources d'un fournisseur cloud (AWS, Azure, GCP, clouders européens...)
+* Déploiement d'applications dans un cluster Kubernetes (fournisseurs Kubernetes et Helm)
 
 ## Points clés
 
@@ -28,7 +35,9 @@ search:
 curl -sS https://mborne.github.io/outils/opentofu/install.sh | bash
 ```
 
-## Principales commandes
+## Utilisation
+
+### Principales commandes
 
 | Commande                                                               | Description                                                            |
 | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- |
@@ -36,40 +45,40 @@ curl -sS https://mborne.github.io/outils/opentofu/install.sh | bash
 | [terraform validate](https://opentofu.org/docs/cli/commands/validate/) | Contrôle du fichier de configuration                                   |
 | [terraform plan](https://opentofu.org/docs/cli/commands/plan/)         | Visualisation des changements à appliquer sur l'infrastructure         |
 | [terraform apply](https://opentofu.org/docs/cli/commands/apply/)       | Création ou modification de l'infrastructure                           |
-| [terraform destroy](https://opentofu.org/docs/cli/commands/destroy/)   | Destruction des ressources créées                                        |
+| [terraform destroy](https://opentofu.org/docs/cli/commands/destroy/)   | Destruction des ressources créées                                      |
 
-## Expérimentations
+### Quelques fournisseurs
 
-* [mborne/demo-opentofu-kind](https://github.com/mborne/demo-opentofu-kind) : Déploiement de traefik, whoami et wordpress avec [OpenTofu](https://mborne.github.io/outils/opentofu/) dans un cluster Kind.
-
-## Quelques fournisseurs
-
-### Les principaux clouders
+#### Les principaux clouders
 
 * [AWS d'Amazon](https://search.opentofu.org/provider/hashicorp/aws/latest)
 * [Azure de Microsoft](https://search.opentofu.org/provider/hashicorp/azurerm/latest)
 * [Google Cloud Platform](https://search.opentofu.org/provider/hashicorp/google/latest)
 
-### Quelques clouders européens
+#### Quelques clouders européens
 
 * [OVHcloud](https://search.opentofu.org/provider/ovh/ovh/latest)
 * [Scaleway](https://search.opentofu.org/provider/scaleway/scaleway/latest) pour [https://www.scaleway.com](https://www.scaleway.com).
 * [Hetzner Cloud Provider](https://search.opentofu.org/provider/hetznercloud/hcloud/latest) pour [https://www.hetzner.com/cloud](https://www.hetzner.com/cloud)
 
-### Quelques systèmes et outils
+#### Quelques systèmes et outils
 
 * [Kubernetes](https://search.opentofu.org/provider/hashicorp/kubernetes/latest)
 * [Helm](https://search.opentofu.org/provider/hashicorp/helm/latest)
 * [Keycloak](https://search.opentofu.org/provider/keycloak/keycloak/latest)
 * [Gitlab](https://search.opentofu.org/provider/gitlabhq/gitlab/latest)
 
-## Stockage de l'état
+### Stockage de l'état
 
 Quelques *backend* pour le stockage de l'état :
 
 * [s3](https://opentofu.org/docs/language/settings/backends/s3/) permet de stocker l'état dans un bucket S3.
 * [kubernetes](https://opentofu.org/docs/language/settings/backends/kubernetes/) permet de stocker sous forme d'un secret Kubernetes.
 * [gcs](https://opentofu.org/docs/language/settings/backends/gcs/) permet de stocker l'état dans un bucket [Google Cloud Storage (GCS)](https://cloud.google.com/storage?hl=fr).
+
+### Exemples
+
+* [mborne/demo-opentofu-kind](https://github.com/mborne/demo-opentofu-kind) : Déploiement de traefik, whoami et wordpress avec [OpenTofu](https://mborne.github.io/outils/opentofu/) dans un cluster Kind.
 
 ## Ressources
 

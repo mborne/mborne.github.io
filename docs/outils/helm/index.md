@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Gestionnaire de paquets pour Kubernetes : principe, installation, dépôts de charts, déploiement, création d'un chart et utilisation en conteneur."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - DevOps
@@ -12,6 +14,11 @@ search:
 # Helm
 
 [Helm](https://helm.sh/) se présente comme *the package manager for Kubernetes*.
+
+## Cas d'utilisation
+
+* Déploiement d'applications dans Kubernetes à partir de **charts** publiés (ex : Jenkins, Traefik)
+* Création et publication de ses propres charts (dépôt ou image OCI)
 
 ## Principe de fonctionnement
 
@@ -28,7 +35,9 @@ search:
 curl -sS https://mborne.github.io/outils/helm/install.sh | bash
 ```
 
-## Quelques dépôts
+## Utilisation
+
+### Quelques dépôts
 
 !!!warning "Bitnami est devenu payant"
     Voir [Upcoming changes to the Bitnami catalog (effective August 28th, 2025)](https://github.com/bitnami/charts/issues/35164)
@@ -36,13 +45,11 @@ curl -sS https://mborne.github.io/outils/helm/install.sh | bash
 | NAME       | URL                                                                    |
 | ---------- | ---------------------------------------------------------------------- |
 | bitnami    | [https://charts.bitnami.com/bitnami/](https://bitnami.com/stacks/helm) |
-| jenkins    | <https://charts.jenkins.io>                                              |
-| opensearch | <https://opensearch-project.github.io/helm-charts/>                      |
-| traefik    | <https://helm.traefik.io/traefik>                                        |
+| jenkins    | <https://charts.jenkins.io>                                            |
+| opensearch | <https://opensearch-project.github.io/helm-charts/>                    |
+| traefik    | <https://helm.traefik.io/traefik>                                      |
 
 Voir aussi [artifacthub.io](https://artifacthub.io/)
-
-## Utilisation
 
 ### Gestion des dépôts
 
@@ -92,7 +99,7 @@ Les images suivantes intègrent l'exécutable helm :
 
 Elles sont utiles pour exécuter des déploiements helm avec GitLab-CI avec des runners docker.
 
-## Expérimentations
+### Exemples
 
 Mon terrain de jeu pour Docker et [Kubernetes](../kubernetes/index.md) :
 
@@ -103,7 +110,7 @@ Quelques exemples de chart helm :
 * [mborne/helm-charts](https://github.com/mborne/helm-charts) contient quelques **charts helm** rédigés pour **tester la publication sous forme d'image (OCI)**
 * [mborne/crash-test](https://github.com/mborne/crash-test) intègre un chart Helm publié sous [forme d'une image (`oci://ghcr.io/mborne/helm-charts/crash-test`)](https://github.com/users/mborne/packages/container/package/helm-charts%2Fcrash-test) à l'aide de GitHub actions (voir [.github/workflows/helm-publish.yml](https://github.com/mborne/crash-test/blob/master/.github/workflows/helm-publish.yml)).
 
-## Resources
+## Ressources
 
 * [helm.sh - Installing Helm](https://helm.sh/docs/intro/install/)
 * [helm.sh - Quickstart](https://helm.sh/docs/intro/quickstart/)

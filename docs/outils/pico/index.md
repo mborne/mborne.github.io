@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Synthèse vocale en ligne de commande avec pico2wave et sox : installation et script pour lire un texte à haute voix en français ou en anglais."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - IA
@@ -11,7 +13,12 @@ search:
 
 # pico
 
-Installation de pico2wave et sox pour faire facilement de la synthèse vocale.
+pico2wave (SVOX Pico) est un moteur de synthèse vocale en ligne de commande, utilisé ici avec [sox](https://sourceforge.net/projects/sox/) pour faire facilement de la synthèse vocale.
+
+## Cas d'utilisation
+
+* Lecture à haute voix d'un texte en français ou en anglais depuis le terminal
+* Alertes vocales dans des scripts (ex : échec d'une sauvegarde)
 
 ## Pré-requis
 
@@ -45,6 +52,6 @@ bash /tmp/pico-say.sh "La sauvegarde n'a pas fonctionné"
 TTS_LANG=en-US bash /tmp/pico-say.sh "Backup failed!"
 ```
 
-## Resources
+## Ressources
 
 * [www.framboise314.fr - Donnez la parole à votre Raspberry Pi](https://www.framboise314.fr/donnez-la-parole-a-votre-raspberry-pi/)

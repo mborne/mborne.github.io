@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: Installation de git et outils de gestion de dépôts (GitHub CLI, Gitea CLI, git-manager, satis-gitlab), avec un rappel des conventional commits.
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - DevOps
@@ -11,6 +13,13 @@ search:
 
 # git
 
+[git](https://git-scm.com/) est le gestionnaire de versions décentralisé utilisé par GitHub, GitLab et Gitea.
+
+## Cas d'utilisation
+
+* Gestion des **versions** du code et de la documentation
+* Travail collaboratif via des forges (GitHub, GitLab, Gitea)
+
 ## Installation
 
 ```bash
@@ -18,7 +27,9 @@ sudo apt-get update
 sudo apt-get install -y git
 ```
 
-## Gestion des dépôts
+## Utilisation
+
+### Gestion des dépôts
 
 * [GitHub CLI (gh)](../gh/index.md) permet de manipuler les dépôts, issues et pull requests GitHub depuis le terminal (`gh auth setup-git` permet à `git` d'utiliser le token de `gh`).
 * [Gitea CLI (tea)](../tea/index.md) est l'équivalent pour les instances Gitea (et Forgejo).

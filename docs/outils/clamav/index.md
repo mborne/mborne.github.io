@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Antivirus open source : installation, mise à jour des définitions avec freshclam, scan d'un dossier et ressources dont le fichier de test Eicar."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - Sécurité
@@ -13,6 +15,11 @@ search:
 
 [ClamAV®](https://www.clamav.net/) est un antivirus opensource.
 
+## Cas d'utilisation
+
+* Recherche de virus dans un dossier (ex : `$HOME`, fichiers déposés par des utilisateurs).
+* Mise à jour automatique des définitions de virus avec `freshclam`.
+
 ## Installation
 
 * [clamav/install.sh](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/clamav/install.sh) assure l'installation du package :
@@ -21,7 +28,7 @@ search:
 curl -sS https://mborne.github.io/outils/clamav/install.sh | bash
 ```
 
-## Usage
+## Utilisation
 
 ```bash
 # ensure that definitions are updated

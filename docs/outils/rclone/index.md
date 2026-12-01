@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: Outil en ligne de commande pour gérer des fichiers sur différents services de stockage cloud, avec script d'installation et liens utiles.
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - DevOps
@@ -13,6 +15,11 @@ search:
 # rclone
 
 [rclone](https://rclone.org/) est un outil en ligne de commande permettant de gérer les fichiers sur différents services de stockage cloud.
+
+## Cas d'utilisation
+
+* Copie et **synchronisation** de fichiers entre une machine et un stockage cloud (S3, Google Drive,...)
+* Transfert de fichiers **entre deux services** de stockage
 
 ## Installation
 

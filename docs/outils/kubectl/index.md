@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Client en ligne de commande de Kubernetes : installation, plugins avec krew, autocomplétion et astuces d'édition avec nano."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - DevOps
@@ -9,7 +11,15 @@ search:
     boost: 5
 ---
 
-# kubectl - gestion d'un cluster kubernetes
+# kubectl
+
+[kubectl](https://kubernetes.io/docs/reference/kubectl/) est le client en ligne de commande de [Kubernetes](../kubernetes/index.md).
+
+## Cas d'utilisation
+
+* Consultation et modification des ressources d'un cluster Kubernetes (`get`, `describe`, `apply`, `edit`...)
+* Diagnostic des déploiements (`logs`, `exec`, `port-forward`...)
+* Extension des fonctionnalités avec des plugins (ex : authentification OIDC)
 
 ## Installation
 
@@ -19,17 +29,7 @@ search:
 curl -sS https://mborne.github.io/outils/kubectl/install.sh | bash
 ```
 
-## Utilisation
-
-Voir [github.com - mborne/k8s-exemples](https://github.com/mborne/k8s-exemples?tab=readme-ov-file#k8s-exemples)
-
-## Plugins
-
-* [krew](https://krew.sigs.k8s.io/docs/user-guide/setup/install/) permet de les installer
-* <https://krew.sigs.k8s.io/plugins/> présente un catalogue
-* [kubelogin](https://github.com/int128/kubelogin?tab=readme-ov-file#kubelogin--) permet de s'authentifier avec OIDC (voir [developer.okta.com - How to Secure Your Kubernetes Cluster with OpenID Connect and RBAC](https://developer.okta.com/blog/2021/11/08/k8s-api-server-oidc))
-
-## Quelques astuces
+## Configuration
 
 ### Activer l'autocomplétion et configurer des raccourcis en bash
 
@@ -43,6 +43,18 @@ Pour `kubectl edit` avec `EDITOR=nano`, définir `.nanorc` comme suit permet d'u
 set tabstospaces true
 set tabsize 2
 ```
+
+## Utilisation
+
+### Plugins
+
+* [krew](https://krew.sigs.k8s.io/docs/user-guide/setup/install/) permet de les installer
+* <https://krew.sigs.k8s.io/plugins/> présente un catalogue
+* [kubelogin](https://github.com/int128/kubelogin?tab=readme-ov-file#kubelogin--) permet de s'authentifier avec OIDC (voir [developer.okta.com - How to Secure Your Kubernetes Cluster with OpenID Connect and RBAC](https://developer.okta.com/blog/2021/11/08/k8s-api-server-oidc))
+
+### Exemples
+
+* [github.com - mborne/k8s-exemples](https://github.com/mborne/k8s-exemples?tab=readme-ov-file#k8s-exemples)
 
 ## Ressources
 

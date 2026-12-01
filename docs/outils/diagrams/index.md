@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Bibliothèque Python de génération de schémas d'architecture as code s'appuyant sur Graphviz : installation, exemple et conversion d'un dossier avec make."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - Documentation
@@ -10,9 +12,14 @@ search:
     boost: 2
 ---
 
-# Diagrams - les schémas as code
+# Diagrams
 
 [Diagrams (diagrams.mingrammer.com)](https://diagrams.mingrammer.com/docs/getting-started/examples) s'appuie sur [Graphviz](https://graphviz.org/) pour générer des schémas d'architecture.
+
+## Cas d'utilisation
+
+* Rédaction de **schémas d'architecture as code** (Python) versionnés avec la documentation.
+* Génération des images d'un dossier de schémas avec `make`.
 
 ## Installation
 
@@ -21,7 +28,7 @@ sudo apt install graphviz
 pip install --user diagrams
 ```
 
-## Usage
+## Utilisation
 
 ### Conversion d'un fichier
 

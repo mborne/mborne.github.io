@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Gestionnaire de paquets et d'environnements multi-OS : mise en garde sur les licences, installation de Miniforge et exemples pour mkdocs, GDAL et PyTorch avec CUDA."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - Programmation
@@ -12,6 +14,11 @@ search:
 # Conda
 
 [Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/getting-started.html) est un gestionnaire de paquet système et un gestionnaire d'environnement multi-OS (Windows, macOS et Linux).
+
+## Cas d'utilisation
+
+* Création d'**environnements isolés** avec leur propre version de Python.
+* Installation de **dépendances natives** difficiles à installer avec pip (ex : GDAL).
 
 ## Installation
 
@@ -77,7 +84,7 @@ pip3 install torch torchvision torchaudio --index-url https://download.pytorch.o
 python -c "import torch; print('cuda available : ',torch.cuda.is_available())"
 ```
 
-## Quelques commandes complémentaires
+### Commandes complémentaires
 
 ```bash
 # Contrôle de la configuration

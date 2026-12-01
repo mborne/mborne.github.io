@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Pare-feu simplifié pour Ubuntu : installation et exemple de configuration bloquant le trafic entrant sauf SSH, avec journalisation."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - Sécurité
@@ -13,13 +15,17 @@ search:
 
 # UFW - Uncomplicated Firewall
 
-## Contexte
-
 Avec une boxe IPV6 et aucun pare-feu, il est trivial de se connecter aux ports ouverts de la machine qui est routable depuis internet.
 De même, si vous avez un serveur exposé sur internet,
 il est indispensable de bloquer les ports qui n'ont pas vocation à être accessible depuis internet.
 
-C'est là que [UFW (Uncomplicated Firewall)](https://doc.ubuntu-fr.org/ufw) rend service. Il permet de configurer plus facilement le pare-feu local d'en travaillant directement avec [iptables](https://doc.ubuntu-fr.org/iptables).
+C'est là que [UFW (Uncomplicated Firewall)](https://doc.ubuntu-fr.org/ufw) rend service. Il permet de configurer plus facilement le pare-feu local qu'en travaillant directement avec [iptables](https://doc.ubuntu-fr.org/iptables).
+
+## Cas d'utilisation
+
+* Blocage du **trafic entrant** sur un poste de travail ou un serveur exposé sur internet
+* Ouverture ciblée de ports (ex : SSH)
+* Journalisation des connexions bloquées
 
 ## Installation
 
@@ -28,7 +34,9 @@ sudo apt-get update
 sudo apt-get install ufw
 ```
 
-## Exemple de configuration
+## Utilisation
+
+### Exemple de configuration
 
 ```bash
 # désactivation du pare-feu

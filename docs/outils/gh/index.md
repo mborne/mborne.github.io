@@ -17,6 +17,14 @@ search:
 
 Pour les instances Gitea ou Forgejo, voir [Gitea CLI (tea)](../tea/index.md).
 
+## Cas d'utilisation
+
+* Gestion des **issues** et des **pull requests** depuis le terminal (ou par un agent IA)
+* Suivi et déclenchement des **workflows GitHub Actions**
+* Création de **releases** et téléchargement de leurs fichiers
+* Appel de l'**API GitHub** en réutilisant l'authentification (scripts)
+* Fourniture des identifiants à `git` pour les opérations en HTTPS
+
 ## Installation
 
 Le paquet `gh` est disponible dans les dépôts Ubuntu, mais sa version est souvent en retard sur les releases (ex : 2.46.0 sur Ubuntu 26.04) :
@@ -32,7 +40,9 @@ Pour disposer de la dernière version, il est préférable d'utiliser le dépôt
 curl -sS https://mborne.github.io/outils/gh/install.sh | bash
 ```
 
-## Authentification
+## Configuration
+
+### Authentification
 
 Deux modes d'authentification sont possibles : **OAuth** (via le navigateur) ou **token** (personal access token). Dans les deux cas, pour vérifier le compte actif et le type de token utilisé :
 
@@ -40,7 +50,7 @@ Deux modes d'authentification sont possibles : **OAuth** (via le navigateur) ou 
 gh auth status
 ```
 
-### OAuth
+#### OAuth
 
 Par défaut, `gh auth login` propose une authentification OAuth via le navigateur (saisie d'un code à usage unique sur `https://github.com/login/device`) :
 
@@ -56,7 +66,7 @@ Le token OAuth obtenu (préfixe `gho_`) est enregistré par `gh` (trousseau syst
 
     En cas de fuite (ex : poste compromis, fichier `hosts.yml` copié, agent IA disposant d'un accès au terminal), l'impact est important. Pour limiter les droits, privilégier un token à granularité fine (voir ci-dessous).
 
-### Token
+#### Token
 
 Un [fine-grained personal access token](https://docs.github.com/fr/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) (préfixe `github_pat_`) peut être **limité à certains dépôts et aux seules permissions nécessaires** (ex : *Contents* en lecture, *Issues* et *Pull requests* en écriture) avec une **date d'expiration**.
 
@@ -77,7 +87,7 @@ gh issue list -R mborne/mborne.github.io
 
     Dans un workflow GitHub Actions, utiliser le token éphémère fourni par GitHub (`GH_TOKEN: ${{ github.token }}`) dont les droits se règlent avec le bloc `permissions`.
 
-## Configuration de git
+### Configuration de git
 
 Par défaut, `git` et `gh` gèrent leurs identifiants séparément. Pour que les opérations `git` en HTTPS (`git clone`, `git push`, `git pull`) utilisent **le même token que `gh`**, il suffit de déclarer `gh` comme *credential helper* :
 

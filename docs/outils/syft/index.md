@@ -16,6 +16,8 @@ search:
 
 [Syft](https://github.com/anchore/syft#readme) est un outil open source (Anchore) permettant de générer un **SBOM** (*Software Bill of Materials*), c'est-à-dire l'inventaire des composants (paquets système, bibliothèques Python, npm, Java, Go,...) présents dans une image de conteneur, un dossier ou une archive.
 
+## Cas d'utilisation
+
 Le SBOM peut ensuite être :
 
 * Analysé par un scanner de vulnérabilités tel [Grype](../grype/index.md) (sans avoir à rescanner l'image).

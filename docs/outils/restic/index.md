@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Utilitaire de sauvegarde incrémentale : script d'installation du binaire et liens vers la documentation."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - DevOps
@@ -12,6 +14,11 @@ search:
 # restic
 
 [restic](https://restic.net/) est un utilitaire de sauvegarde avec une approche incrémentale.
+
+## Cas d'utilisation
+
+* **Sauvegarde incrémentale** de dossiers vers un dépôt local ou distant
+* **Restauration** de fichiers à partir d'un instantané
 
 ## Installation
 

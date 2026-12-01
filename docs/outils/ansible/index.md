@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Gestionnaire de configuration sans agent (SSH) : points clés, installation sur Ubuntu ou en venv, principaux exécutables, exemples de rôles et ressources."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - DevOps
@@ -12,6 +14,12 @@ search:
 # Ansible
 
 Ansible est un outil permettant d'automatiser la configuration et le déploiement de systèmes.
+
+## Cas d'utilisation
+
+* **Configuration** de machines et de VM (paquets, fichiers, services) depuis un poste d'administration.
+* **Déploiement** d'applications et de clusters (ex : Kubernetes avec K3S) sur un parc de machines.
+* Partage de **rôles réutilisables** entre projets (Ansible Galaxy).
 
 ## Points clés
 
@@ -53,7 +61,9 @@ ansible --version
 ansible -l localhost -m ping localhost
 ```
 
-## Les principaux exécutables
+## Utilisation
+
+### Les principaux exécutables
 
 Ansible se décompose en plusieurs programmes :
 
@@ -64,7 +74,7 @@ Ansible se décompose en plusieurs programmes :
 | [ansible-galaxy](https://docs.ansible.com/ansible/latest/cli/ansible-galaxy.html)     | Création et téléchargement de playbook partagés via [galaxy.ansible.com](https://galaxy.ansible.com/) ou via git |
 | [ansible-vault](https://docs.ansible.com/ansible/latest/cli/ansible-vault.html)       | Gestion de fichiers chiffrés pour le stockage des secrets                                                        |
 
-## Quelques exemples
+### Exemples
 
 Les exemples du cours [DevOps avec des VM](https://mborne.github.io/cours-devops/vm.html) :
 
