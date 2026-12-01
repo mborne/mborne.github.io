@@ -1,6 +1,6 @@
 ---
 type: Outil
-description: "Gestionnaire de projets et de dépendances Python : installation, uv.lock, environnements virtuels, versions de Python, uvx, scripts PEP 723, proxy, cache et CI."
+description: "Gestionnaire de projets et de dépendances Python : installation, uv.lock, environnements virtuels, versions de Python, uvx, proxy, cache et CI."
 generated:
     by: Claude (Opus 5.5)
 tags:
@@ -19,7 +19,7 @@ search:
 * gestion des dépendances d'un projet (`pyproject.toml`) avec un **fichier de verrouillage** (`uv.lock`) ;
 * création des **environnements virtuels** ;
 * installation des **versions de Python** ;
-* exécution d'**outils** et de **scripts** sans installation préalable.
+* exécution d'**outils** sans installation préalable.
 
 Il est utilisé pour construire ce site (`uv sync --locked` puis `uv run zensical build`).
 
@@ -111,35 +111,6 @@ uv tool install ruff
 uv tool upgrade --all
 ```
 
-### Scripts avec dépendances inline
-
-Un script peut déclarer ses dépendances dans un commentaire ([PEP 723](https://peps.python.org/pep-0723/)) :
-
-```bash
-# créer le script et ajouter une dépendance dans l'en-tête
-uv init --script hello.py --python 3.12
-uv add --script hello.py rich
-```
-
-Exemple de script :
-
-```python
-# /// script
-# requires-python = ">=3.12"
-# dependencies = [
-#     "rich",
-# ]
-# ///
-from rich import print
-
-print("[bold green]Bonjour[/bold green]")
-```
-
-```bash
-# exécuter le script (environnement créé à la volée)
-uv run hello.py
-```
-
 ## Points d'attention
 
 * **Proxy sortant** :
@@ -160,7 +131,6 @@ uv run hello.py
 
 * [docs.astral.sh - uv](https://docs.astral.sh/uv/)
 * [docs.astral.sh - uv - Working on projects](https://docs.astral.sh/uv/guides/projects/)
-* [docs.astral.sh - uv - Running scripts](https://docs.astral.sh/uv/guides/scripts/)
 * [docs.astral.sh - uv - Using uv in GitHub Actions](https://docs.astral.sh/uv/guides/integration/github/)
 * [docs.astral.sh - uv - Environment variables](https://docs.astral.sh/uv/reference/environment/)
 * [github.com - astral-sh/uv](https://github.com/astral-sh/uv)
