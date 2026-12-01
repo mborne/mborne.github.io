@@ -61,6 +61,16 @@ Générer un token dans *Paramètres > Applications* avec les scopes nécessaire
 tea login add --name forge --url https://gitea.example.org --token "$TOKEN"
 ```
 
+!!!note "Variables d'environnement"
+
+    Pour une utilisation non interactive (CI, scripts), `GITEA_INSTANCE_URL` et `GITEA_TOKEN` (ou `GH_TOKEN`) sont prioritaires sur les logins enregistrés :
+
+    ```bash
+    export GITEA_INSTANCE_URL=https://gitea.example.org
+    export GITEA_TOKEN=...
+    tea issues list
+    ```
+
 ## Configuration de git
 
 Comme `gh auth setup-git`, `tea` peut servir de *credential helper* pour que `git clone` / `git push` en HTTPS réutilisent le token du login :
