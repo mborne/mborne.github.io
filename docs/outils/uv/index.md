@@ -1,6 +1,6 @@
 ---
 type: Outil
-description: "Gestionnaire de projets et de dépendances Python : installation, uv.lock, versions de Python, PyTorch avec CUDA, uvx, proxy, cache et CI."
+description: "Gestionnaire de projets et de dépendances Python : installation, uv.lock, versions de Python, uvx, cas d'utilisation (PyTorch avec CUDA), proxy, cache et CI."
 generated:
     by: Claude (Opus 5.5)
 tags:
@@ -84,38 +84,6 @@ uv init --python 3.12 mon-projet
 uv python pin 3.12
 ```
 
-### PyTorch avec CUDA
-
-!!!info "Pré-requis"
-    [NVIDIA® CUDA® Toolkit](../cuda-toolkit/index.md) (ou pilote NVIDIA récent sous [WSL](../wsl/index.md)).
-
-Les paquets PyPI de [PyTorch](../torch/index.md) ne ciblent pas forcément la version de CUDA voulue. Les versions compilées pour CUDA sont publiées sur un index dédié par version (`cu128`, `cu130`...) à choisir en fonction de la version supportée par le pilote (`CUDA Version` affichée par `nvidia-smi`).
-
-Dans `pyproject.toml`, déclarer l'index et l'associer aux paquets PyTorch (`explicit = true` limite son utilisation à ces paquets) :
-
-```toml
-[tool.uv.sources]
-torch = [{ index = "pytorch-cu130" }]
-torchvision = [{ index = "pytorch-cu130" }]
-
-[[tool.uv.index]]
-name = "pytorch-cu130"
-url = "https://download.pytorch.org/whl/cu130"
-explicit = true
-```
-
-```bash
-uv add torch torchvision
-# tester l'installation de CUDA
-uv run python -c "import torch; print('cuda available :', torch.cuda.is_available())"
-```
-
-Voir aussi :
-
-* [docs.astral.sh - uv - Using uv with PyTorch](https://docs.astral.sh/uv/guides/integration/pytorch/) (configuration multi-plateformes, choix CPU / GPU par *extras*...)
-* [pytorch.org - Get Started - Start Locally](https://pytorch.org/get-started/locally/)
-* [Conda - Cas Pytorch avec CUDA](../conda/index.md#cas-pytorch-avec-cuda)
-
 ### Outils sans installation
 
 `uvx` (alias de `uv tool run`) exécute un outil dans un environnement temporaire mis en cache, à la manière de `npx` :
@@ -127,6 +95,10 @@ uvx --from 'ruff==0.14.0' ruff --version
 uv tool install ruff
 uv tool upgrade --all
 ```
+
+## Cas d'utilisation
+
+* [Installation de PyTorch avec CUDA à l'aide de uv](pytorch-cuda.md)
 
 ## Points d'attention
 
