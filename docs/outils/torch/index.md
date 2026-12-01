@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: Installation de PyTorch avec le support CUDA dans un environnement conda dédié.
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - IA
@@ -11,6 +13,12 @@ search:
 ---
 
 # torch
+
+[PyTorch](https://pytorch.org/) est une bibliothèque Python d'apprentissage profond, capable d'exploiter les GPU NVIDIA via CUDA.
+
+## Cas d'utilisation
+
+* Entraînement et exécution de **réseaux de neurones** sur GPU
 
 ## Installation
 

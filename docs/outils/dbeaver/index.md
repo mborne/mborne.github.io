@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Client de bases de données open source multi-SGBD (SQLite, DuckDB, PostgreSQL, MySQL...) : installation et liens vers les éditions PRO et web."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - DevOps
@@ -12,6 +14,11 @@ search:
 # DBeaver
 
 [DBeaver Community](https://dbeaver.io/) est un client OpenSource supportant de nombreuses bases de données (sqlite, DuckDB, PostgreSQL, MySQL, OpenSearch...)
+
+## Cas d'utilisation
+
+* Exploration et requêtage de **bases de données** variées depuis une même interface graphique.
+* Ouverture de fichiers **SQLite** ou **DuckDB** locaux.
 
 ## Installation
 

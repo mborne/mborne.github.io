@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Serveur DNS local léger : installation, cohabitation avec systemd-resolved, wildcard sur *.localhost et forward vers un serveur DNS public."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - DevOps
@@ -12,8 +14,12 @@ search:
 
 # dnsmasq
 
-!!!warning "Mise en garde"
-    L'installation d'un serveur DNS en local s'est passablement complexifiée avec l'introduction du service [systemd-resolved](https://www.linuxtricks.fr/wiki/systemd-la-resolution-de-nom-avec-systemd-resolved).
+dnsmasq est un serveur DNS léger, utilisable comme serveur DNS local.
+
+## Cas d'utilisation
+
+* Résolution de `*.localhost` en `127.0.0.1` (wildcard)
+* Forward des requêtes vers un serveur DNS public
 
 ## Installation
 
@@ -24,7 +30,9 @@ sudo apt-get update
 sudo apt-get install dnsmasq
 ```
 
-## Cas de systemd-resolved
+## Configuration
+
+### Cas de systemd-resolved
 
 !!!warning "A contrôler"
     Cette procédure doit être à nouveau testée avec une version récente telle Ubuntu 24.04.
@@ -54,7 +62,7 @@ Domains=*
 
 * Rédémarrer "systemd-resolved" pour prise en compte du changement (`sudo service systemd-resolved restart`)
 
-## Configuration d'un wildcard
+### Configuration d'un wildcard
 
 La configuration de la résolution de `*.localhost` en 127.0.0.1 se résume alors à l'ajout d'un fichier `/etc/dnsmasq.d/localhost` contenant :
 
@@ -62,7 +70,7 @@ La configuration de la résolution de `*.localhost` en 127.0.0.1 se résume alor
 address=/localhost/127.0.0.1
 ```
 
-## Configuration d'un forward sur un serveur DNS
+### Configuration d'un forward sur un serveur DNS
 
 L'utilisation d'un serveur DNS classique via dnsmasq correspondant quand à elle à l'ajout d'un fichier `/etc/dnsmasq.d/cloudfire` contenant :
 
@@ -72,3 +80,7 @@ server=1.0.0.1
 ```
 
 A chaque changement de configuration, il faudra redémarrer dnsmasq (`sudo service dnsmasq restart`) mais les manipulations s'arrête là dès lors que l'on a configuré la connexion réseau pour utiliser dnsmasq (`127.0.0.1`)
+
+## Points d'attention
+
+* L'installation d'un serveur DNS en local s'est passablement complexifiée avec l'introduction du service [systemd-resolved](https://www.linuxtricks.fr/wiki/systemd-la-resolution-de-nom-avec-systemd-resolved) (voir ci-dessus).

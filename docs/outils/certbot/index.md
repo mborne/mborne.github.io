@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: Client ACME en ligne de commande pour obtenir et renouveler des certificats SSL/TLS, avec script d'installation pour Ubuntu.
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - Sécurité
@@ -12,6 +14,11 @@ search:
 # certbot
 
 [Certbot](https://certbot.eff.org/) est un outil en ligne de commande qui automatise l’obtention et le renouvellement de certificats SSL/TLS via le protocole ACME.
+
+## Cas d'utilisation
+
+* Obtention de certificats SSL/TLS auprès d'une autorité ACME (ex : [Let's Encrypt](../letsencrypt/index.md)).
+* Renouvellement automatique de ces certificats.
 
 ## Installation
 

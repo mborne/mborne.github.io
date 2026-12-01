@@ -16,6 +16,11 @@ search:
 
 [cloud-init](https://cloud-init.io/) est un outil permettant l'initialisation et la configuration automatique d'instances cloud (VM) au démarrage.
 
+## Cas d'utilisation
+
+* Initialisation d'une **VM** au premier démarrage (utilisateurs, paquets, scripts).
+* Création de **VM de développement** reproductibles (Multipass, KVM...).
+
 ## Points clés
 
 * cloud-init **standardise l'initialisation des instances** à travers différents fournisseurs cloud (AWS, Azure, Google Cloud, vSphere, OpenStack, KVM, etc.)
@@ -23,7 +28,9 @@ search:
 * Permet de **gérer les utilisateurs**, **installer des packages**, **exécuter des scripts**, **configurer les fichiers** et bien d'autres tâches au démarrage.
 * cloud-init est **inclus par défaut** dans les images Linux modernes (Ubuntu, Debian, RHEL, CentOS, etc.)
 
-## Quelques exemples
+## Utilisation
+
+### Exemple de cloud-config
 
 L'exemple suivant illustre l'utilisation de cloud-init pour **initialiser un utilisateur** et **installer des packages** :
 
@@ -47,8 +54,6 @@ runcmd:
 Voir aussi :
 
 * [cloudinit.readthedocs.io - cloud-init Examples](https://cloudinit.readthedocs.io/en/latest/reference/examples.html)
-
-## Utilisation
 
 ### Vérifier l'installation
 
@@ -85,7 +90,7 @@ sudo cloud-init clean --logs --seed
 sudo cloud-init init --local
 ```
 
-## Expérimentations
+Expérimentations :
 
 * [Multipass - création d'une VM de DEV pour VSCode en remote SSH](../multipass/vm-dev-vscode.md) - VM de développement avec `--cloud-init cloud-init.yaml`.
 * [kvm/create-ubuntu-server.sh](https://github.com/mborne/mborne.github.io/blob/687ad8dc2791e9466b441b9d33b1cd714d4d7df5/docs/outils/kvm/create-ubuntu-server.sh#L91-L166) - user-data (password, package), network-config (DHCP), meta-data (local-hostname) et genisoimage.

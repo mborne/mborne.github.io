@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Utilitaire d'enregistrement de sessions de terminal : installation, enregistrement et lecture, conversion en SVG et intégration du lecteur dans une page HTML."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - Documentation
@@ -8,9 +10,14 @@ search:
     boost: 5
 ---
 
-# asciinema - enregistrement du terminal
+# asciinema
 
 [asciinema](https://asciinema.org/) est un utilitaire permettant d'enregistrer les commandes et leurs résultats dans un terminal.
+
+## Cas d'utilisation
+
+* Enregistrement de **démonstrations** en ligne de commande (TP, documentation).
+* Intégration des enregistrements dans une **page HTML** ou conversion en **SVG**.
 
 ## Installation
 
@@ -21,6 +28,8 @@ curl -sS https://mborne.github.io/outils/asciinema/install.sh | bash
 ```
 
 ## Utilisation
+
+### Enregistrement et lecture
 
 Voir `asciinema --help` :
 
@@ -37,7 +46,7 @@ cat /tmp/demo.cast
 asciinema play /tmp/demo.cast
 ```
 
-## Conversion en SVG
+### Conversion en SVG
 
 ```bash
 # installer l'exécutable svg-term
@@ -47,7 +56,7 @@ npm install -g svg-term-cli
 cat /tmp/demo.cast | svg-term --out docs/demo.svg
 ```
 
-## Exemples
+### Exemples
 
 Voir [asciinema.org/~mborne](https://asciinema.org/~mborne) pour des enregistrements illustrant les TP Docker (ex : [mborne/docker-exemples - figlet-run](https://asciinema.org/a/563580)).
 

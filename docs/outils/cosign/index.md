@@ -1,6 +1,7 @@
 ---
 type: Outil
 description: "Outil Sigstore de signature et de vérification d'images de conteneur : paire de clés, attestation SBOM avec Syft et Grype, mode keyless OIDC."
+generated: true
 tags:
     - Outil
     - Sécurité
@@ -12,9 +13,14 @@ search:
 
 # Cosign
 
-> 🤖 Contenu généré par IA (non vérifié).
-
 [Cosign](https://github.com/sigstore/cosign#readme) est l'outil du projet [Sigstore](https://www.sigstore.dev/) permettant de **signer et vérifier des images de conteneur** (et plus généralement des artefacts OCI ou des fichiers). Il permet aussi d'attacher à une image des **attestations** signées (ex : SBOM produit par [Syft](../syft/index.md)).
+
+## Cas d'utilisation
+
+* Signature et vérification d'**images de conteneur** dans une registry.
+* Attestation signée d'un **SBOM** attaché à une image.
+
+## Points clés
 
 Deux modes de signature sont possibles :
 

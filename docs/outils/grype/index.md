@@ -17,6 +17,12 @@ search:
 
 [Grype](https://github.com/anchore/grype#readme) est un scanner de vulnérabilités open source (Anchore) capable d'analyser une image de conteneur, un dossier ou un **SBOM** généré par [Syft](../syft/index.md) pour y détecter des dépendances vulnérables (alternative à [Trivy](../trivy/index.md)).
 
+## Cas d'utilisation
+
+* Recherche de **vulnérabilités** dans une image de conteneur, un dossier ou un SBOM
+* **Contrôle en CI/CD** avec échec du pipeline au-delà d'une sévérité donnée
+* Production de **rapports** JSON ou SARIF
+
 ## Installation
 
 * [anchore/grype - releases](https://github.com/anchore/grype/releases)

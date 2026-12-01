@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Module de virtualisation matérielle du noyau Linux : points clés, diagnostic du support, installation de qemu-kvm et outils qui l'exploitent."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - DevOps
@@ -11,6 +13,13 @@ search:
 ---
 
 # KVM (Kernel Virtual Machine)
+
+KVM est le module de virtualisation matérielle du noyau Linux.
+
+## Cas d'utilisation
+
+* Accélération matérielle des VM sous Linux, y compris sous [WSL](../wsl/index.md) avec la virtualisation imbriquée
+* Socle des outils de virtualisation ([QEMU](../qemu/index.md), [libvirt](../libvirt/index.md), [Lima](../lima/index.md), [Multipass](../multipass/index.md))
 
 ## Points clés
 

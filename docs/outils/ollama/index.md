@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: Exécution locale de grands modèles de langage en ligne de commande ou via une API REST, avec des modèles adaptés à un GPU de 6 Go.
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - IA
@@ -11,11 +13,18 @@ search:
 
 # Ollama
 
-## Points clés
+[Ollama](https://ollama.com/) permet d'utiliser localement [plusieurs grands modèles de langage (LLM)](https://ollama.com/search).
 
-[Ollama](https://ollama.com/) permet d'utiliser localement [plusieurs grands modèles de langage (LLM)](https://ollama.com/search) :
+## Cas d'utilisation
 
-- [Sous forme d'une API CLI](https://docs.ollama.com/quickstart) (en lignes de commande)
+- Exécution locale d'un LLM en ligne de commande
+- Mise à disposition d'un LLM local au travers d'une API REST/JSON
+
+## Utilisation
+
+### En ligne de commande
+
+Voir [docs.ollama.com - quickstart](https://docs.ollama.com/quickstart) :
 
 ```bash
 ollama run llama3.2
@@ -23,7 +32,9 @@ ollama run llama3.2
 
 ![Illustration de l'utilisation de Ollama](img/ollama-cli.png)
 
-- [Sous forme d'une API REST/JSON](https://docs.ollama.com/api/introduction) :
+### API REST/JSON
+
+Voir [docs.ollama.com - API Reference](https://docs.ollama.com/api/introduction) :
 
 ```bash
 curl http://localhost:11434/api/generate -d '{
@@ -32,7 +43,7 @@ curl http://localhost:11434/api/generate -d '{
 }'
 ```
 
-## Quelques modèles
+### Quelques modèles
 
 Avec un GPU disposant de 6Go de RAM (RTX 3060), les modèles suivants fonctionnent de manière fluide :
 

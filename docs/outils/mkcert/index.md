@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: Génération de certificats de développement reconnus localement grâce à une autorité racine ajoutée aux stores, avec mises en garde sur les risques.
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - Sécurité
@@ -16,6 +18,10 @@ Offre une solution rapide pour générer des certificats reconnus par le systèm
 !!!warning "Mise en garde"
     - **Ne pas utiliser en entreprise** (par exemple à l'IGN).
     - **Comprendre le risque d'attaque man in the middle sur HTTPS en cas de vol du rootCA généré par mkcert**
+
+## Cas d'utilisation
+
+* Génération de certificats HTTPS de développement reconnus par le système et les navigateurs (ex : `localhost`, domaines locaux d'une devbox)
 
 ## Principe de fonctionnement
 

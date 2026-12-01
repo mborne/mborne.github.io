@@ -19,6 +19,12 @@ Il est aussi compatible avec [Forgejo](https://forgejo.org/).
 
 C'est l'équivalent pour Gitea de [GitHub CLI (gh)](../gh/index.md).
 
+## Cas d'utilisation
+
+* Gestion des **issues**, **pull requests** et **releases** depuis le terminal
+* Suivi et déclenchement des **workflows Gitea Actions**
+* Appels à l'**API Gitea** dans des scripts, en réutilisant l'authentification
+
 ## Installation
 
 * `tea` n'est pas packagé dans les dépôts Ubuntu.
@@ -29,7 +35,9 @@ C'est l'équivalent pour Gitea de [GitHub CLI (gh)](../gh/index.md).
     curl -sS https://mborne.github.io/outils/tea/install.sh | bash
     ```
 
-## Authentification
+## Configuration
+
+### Authentification
 
 Les logins (URL de l'instance + token) sont enregistrés dans `~/.config/tea/config.yml` :
 
@@ -41,7 +49,7 @@ tea whoami
 tea login default forge
 ```
 
-### OAuth
+#### OAuth
 
 !!!warning "Portée du token OAuth"
 
@@ -53,7 +61,7 @@ Si l'instance le permet :
 tea login add --oauth --name forge --url https://gitea.example.org
 ```
 
-### Token
+#### Token
 
 Générer un token dans *Paramètres > Applications* avec les scopes nécessaires (ex : `read:user`, `write:repository`, `write:issue`) :
 
@@ -71,7 +79,7 @@ tea login add --name forge --url https://gitea.example.org --token "$TOKEN"
     tea issues list
     ```
 
-## Configuration de git
+### Configuration de git
 
 Comme `gh auth setup-git`, `tea` peut servir de *credential helper* pour que `git clone` / `git push` en HTTPS réutilisent le token du login :
 

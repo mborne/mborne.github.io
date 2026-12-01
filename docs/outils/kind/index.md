@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Outil de création de clusters Kubernetes de développement dont les nœuds sont des conteneurs Docker : installation, utilisation et ressources."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - DevOps
@@ -12,6 +14,11 @@ search:
 # Kind
 
 [Kubernetes in docker (kind)](https://kind.sigs.k8s.io/) permet d'installer un cluster de développement où les noeuds sont des conteneurs docker.
+
+## Cas d'utilisation
+
+* Création d'un cluster Kubernetes de **développement** ou de **test** sur un poste disposant de Docker
+* Tests de déploiement en **CI**
 
 ## Installation
 

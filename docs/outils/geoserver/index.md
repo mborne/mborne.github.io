@@ -34,7 +34,7 @@ Interface d'administration :
 * URL : <http://localhost:8080/geoserver>
 * identifiants par défaut : `admin` / `geoserver`
 
-## Exemples
+## Utilisation
 
 ### Ajouter un workspace et un datastore PostGIS
 

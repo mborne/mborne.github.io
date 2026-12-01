@@ -15,6 +15,11 @@ search:
 
 [Gitleaks](https://github.com/gitleaks/gitleaks#readme) est un outil open source pour détecter des secrets (tokens, clés API, mots de passe, etc.) dans les dépôts Git.
 
+## Cas d'utilisation
+
+* Recherche de secrets dans le **contenu** d'un dépôt
+* Recherche de secrets dans l'**historique** git
+
 ## Installation
 
 * [gitleaks/gitleaks - releases](https://github.com/gitleaks/gitleaks/releases)
@@ -24,7 +29,7 @@ search:
 curl -sS https://mborne.github.io/outils/gitleaks/install.sh | bash
 ```
 
-## Usage
+## Utilisation
 
 ```bash
 # scan du dépôt courant

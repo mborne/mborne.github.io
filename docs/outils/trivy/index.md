@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: "Scanner de vulnérabilités pour images de conteneur : installation et scan, avec alerte sur sa compromission et alternatives (Grype, Syft, Cosign)."
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - Sécurité
@@ -11,10 +13,13 @@ search:
     boost: 3
 ---
 
-
 # Trivy
 
 [Trivy](https://github.com/aquasecurity/trivy#readme) est un scanner de vulnérabilités capable entre autres de scanner des images de conteneur pour y détecter des dépendances vulnérables.
+
+## Cas d'utilisation
+
+* Détection des **dépendances vulnérables** dans une image de conteneur
 
 !!!warning "Trivy a été victime d'un incident de sécurité"
 

@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: Client UPnP IGD pour ouvrir à la volée des redirections de port sur sa box internet, avec mises en garde de sécurité et cas des IPv4 partagées.
+generated:
+    by: Claude (Opus 5.5)
 tags:
     - Outil
     - DevOps
@@ -10,6 +12,14 @@ search:
 ---
 
 # miniupnpc
+
+[miniupnpc](https://github.com/miniupnp/miniupnp#readme) est un client UPnP IGD en ligne de commande (`upnpc`).
+
+## Cas d'utilisation
+
+* Ouverture et suppression à la volée de redirections de port sur sa box internet
+* Liste des redirections configurées
+* Récupération de l'adresse IP publique
 
 ## Principe
 
@@ -38,7 +48,7 @@ upnpc -d 20080 TCP
 upnpc -s | grep ExternalIPAddress | cut -c21-
 ```
 
-## Notes
+## Points d'attention
 
 ### Désactiver la fonctionnalité sur sa box
 
@@ -50,7 +60,7 @@ Avec free par exemple, les clients peuvent désormais partager la même IP avec 
 
 Il sera alors impossible d'exposer certains ports à moins de demander une **IPv4 full stack** ([Freebox : une option pour ne plus partager son IP avec d'autres abonnés](https://www.clubic.com/connexion-internet/fai-free-box-freebox/actualite-808988-freebox-ipv4-dediee-4rd.html))
 
-## Resources
+## Ressources
 
 * [Faire une redirection de port sur son routeur avec UPnP](https://tuxicoman.jesuislibre.net/2017/03/faire-une-redirection-de-port-sur-son-routeur-avec-upnp.html)
 * [github.com - miniupnp/miniupnp](https://github.com/miniupnp/miniupnp#readme)

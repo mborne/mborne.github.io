@@ -37,7 +37,7 @@ Vérifier l'installation :
 ogr2ogr --version
 ```
 
-## Exemples
+## Utilisation
 
 ### Convertir un fichier Shapefile en GeoJSON
 
