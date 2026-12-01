@@ -1,6 +1,6 @@
 ---
 type: Outil
-description: "Client en ligne de commande officiel de Gitea : installation, authentification par token, gestion de plusieurs instances, dépôts, issues, PR, releases, Actions et API."
+description: "Client en ligne de commande officiel de Gitea : installation, authentification par token, multi-instances, dépôts, issues, PR, releases, Actions et API."
 generated:
     by: Claude (Opus 5.5)
 tags:
@@ -15,7 +15,7 @@ search:
 
 [Gitea CLI](https://gitea.com/gitea/tea) (`tea`) est l'outil en ligne de commande officiel de [Gitea](https://about.gitea.com/). Il permet de manipuler les **dépôts**, les **issues**, les **pull requests**, les **releases** et les **workflows Gitea Actions** d'une ou plusieurs instances depuis le terminal, ainsi que d'appeler directement l'**API Gitea**.
 
-Il s'utilise aussi avec [Forgejo](https://forgejo.org/), dont l'API est dérivée de celle de Gitea.
+Il est aussi compatible avec [Forgejo](https://forgejo.org/).
 
 C'est l'équivalent pour Gitea de [GitHub CLI (gh)](../gh/index.md).
 
@@ -70,7 +70,7 @@ tea login add --git-credentials ...
 
 ## Utilisation
 
-Pour afficher l'aide :
+Les exemples ci-dessous correspondent à la version 0.16.0. Pour afficher l'aide :
 
 ```bash
 tea --help
@@ -156,7 +156,7 @@ tea api "repos/{owner}/{repo}/issues?state=open" | jq -r '.[].title'
 ## Points d'attention
 
 * **Version** : les commandes `actions runs`, `actions workflows` et `api` sont récentes (ex : absentes de la version `0.10`). Vérifier la version installée avec `tea --version`.
-* **Forgejo** : l'API reste compatible pour l'essentiel, mais des écarts sont possibles sur les fonctionnalités récentes. Forgejo propose aussi son propre client [forgejo-cli](https://codeberg.org/forgejo-contrib/forgejo-cli).
+* **Forgejo** : son API est dérivée de celle de Gitea et reste compatible pour l'essentiel, mais des écarts sont possibles sur les fonctionnalités récentes. Forgejo propose aussi son propre client [forgejo-cli](https://codeberg.org/forgejo-contrib/forgejo-cli).
 * **Instance interne** : avec un certificat signé par une autorité interne, ajouter l'autorité au magasin du système (`/usr/local/share/ca-certificates` puis `sudo update-ca-certificates`) plutôt que d'utiliser `tea login add --insecure` qui désactive la vérification TLS.
 * **Modèle de travail** : `tea` suppose que l'état local est poussé sur le remote (ex : `git push` avant `tea pulls create`).
 
