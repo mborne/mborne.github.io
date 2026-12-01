@@ -21,13 +21,13 @@ C'est l'équivalent pour Gitea de [GitHub CLI (gh)](../gh/index.md).
 
 ## Installation
 
-`tea` n'est pas packagé dans les dépôts Ubuntu. Les [releases](https://gitea.com/gitea/tea/releases/latest) fournissent un binaire compressé (`.xz`) accompagné de son empreinte SHA-256.
+* `tea` n'est pas packagé dans les dépôts Ubuntu.
+* Les [releases](https://gitea.com/gitea/tea/releases/latest) fournissent un binaire compressé (`.xz`) accompagné de son empreinte SHA-256.
+* [tea/install.sh](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/tea/install.sh) télécharge le binaire, vérifie l'empreinte et l'installe dans `/usr/local/bin` :
 
-[tea/install.sh](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/tea/install.sh) télécharge le binaire, vérifie l'empreinte et l'installe dans `/usr/local/bin` :
-
-```bash
-curl -sS https://mborne.github.io/outils/tea/install.sh | bash
-```
+    ```bash
+    curl -sS https://mborne.github.io/outils/tea/install.sh | bash
+    ```
 
 ## Authentification
 
