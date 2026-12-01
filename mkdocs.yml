@@ -295,6 +295,7 @@ plugins:
           scope: true
           include:
             - Langage de programmation
+            - Gestion des dépendances
             - Virtualisation
             - Conteneurs
             - Kubernetes

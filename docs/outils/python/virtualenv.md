@@ -38,6 +38,10 @@ jupyter-notebook python/examples/jupyter-helloworld/
 deactivate
 ```
 
+!!!tip "uv"
+
+    [uv](../uv/index.md) offre une alternative plus rapide pour créer les environnements virtuels (`uv venv`) et installer les dépendances (`uv pip install`), ainsi qu'une gestion de projet avec fichier de verrouillage (`uv.lock`).
+
 ## Ressources
 
 * [gist.github.com - mborne - Ansible dans un environnement virtuel Python](https://gist.github.com/mborne/eeb3a0177fe27f5ed393a00eded0a86f)
