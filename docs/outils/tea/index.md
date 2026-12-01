@@ -43,6 +43,10 @@ tea login default forge
 
 ### OAuth
 
+!!!warning "Portée du token OAuth"
+
+    Le token OAuth donne accès à **tous les dépôts accessibles au compte** et il est stocké en clair dans `config.yml`. Pour limiter les droits, privilégier un token avec les seuls scopes nécessaires (voir ci-dessous).
+
 Si l'instance le permet :
 
 ```bash
@@ -56,10 +60,6 @@ Générer un token dans *Paramètres > Applications* avec les scopes nécessaire
 ```bash
 tea login add --name forge --url https://gitea.example.org --token "$TOKEN"
 ```
-
-!!!warning "Portée du token"
-
-    Les scopes s'appliquent à **tous les dépôts accessibles au compte** et le token est stocké en clair dans `config.yml` : limiter les scopes au strict nécessaire.
 
 ## Configuration de git
 
