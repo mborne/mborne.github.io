@@ -11,16 +11,16 @@ tags:
     - Gestion des dépendances
 ---
 
-# Installation de PyTorch avec CUDA à l'aide de uv
+# uv - Installation de PyTorch avec CUDA
 
-Les paquets PyPI de [PyTorch](../torch/index.md) ne ciblent pas forcément la version de CUDA voulue. PyTorch publie les versions compilées pour CUDA sur un **index dédié par version de CUDA** (`cu128`, `cu130`...). Ce guide déclare cet index dans un projet [uv](index.md) pour que `uv.lock` fige une version de PyTorch compatible avec le GPU.
+Les paquets PyPI de [PyTorch](../../torch/index.md) ne ciblent pas forcément la version de CUDA voulue. PyTorch publie les versions compilées pour CUDA sur un **index dédié par version de CUDA** (`cu128`, `cu130`...). Ce guide déclare cet index dans un projet [uv](../index.md) pour que `uv.lock` fige une version de PyTorch compatible avec le GPU.
 
 ## Pré-requis
 
-* [uv](index.md#installation)
+* [uv](../index.md#installation)
 * Un GPU NVIDIA avec son pilote :
-    * sous Linux : pilote NVIDIA (voir [NVIDIA® CUDA® Toolkit](../cuda-toolkit/index.md)) ;
-    * sous [WSL](../wsl/index.md) : pilote NVIDIA récent installé côté Windows.
+    * sous Linux : pilote NVIDIA (voir [NVIDIA® CUDA® Toolkit](../../cuda-toolkit/index.md)) ;
+    * sous [WSL](../../wsl/index.md) : pilote NVIDIA récent installé côté Windows.
 
 ## Choisir l'index PyTorch
 
@@ -75,4 +75,4 @@ Si `torch.cuda.is_available()` renvoie `False`, vérifier que la version de l'in
 ## Pour aller plus loin
 
 * [docs.astral.sh - uv - Using uv with PyTorch](https://docs.astral.sh/uv/guides/integration/pytorch/) : configuration multi-plateformes (ex : index CPU sous macOS) et choix CPU / GPU par *extras*.
-* [Conda - Cas Pytorch avec CUDA](../conda/index.md#cas-pytorch-avec-cuda) : alternative avec un environnement conda.
+* [Conda - Cas Pytorch avec CUDA](../../conda/index.md#cas-pytorch-avec-cuda) : alternative avec un environnement conda.

@@ -153,6 +153,8 @@ node_modules
     COPY src/ src
     ```
 
+    Pour un projet Python géré avec [uv](../../uv/index.md), voir [docs.astral.sh - uv - Using uv in Docker](https://docs.astral.sh/uv/guides/integration/docker/).
+
 ## Observabilité
 
 ### Respecter le cadre pour les journaux applicatif

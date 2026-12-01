@@ -1,6 +1,6 @@
 ---
 type: Outil
-description: "Gestionnaire de projets et de dépendances Python : installation, uv.lock, versions de Python, uvx, cas d'utilisation (PyTorch avec CUDA), proxy, cache et CI."
+description: "Gestionnaire de projets et de dépendances Python : installation, liens vers les guides officiels, PyTorch avec CUDA, proxy, miroir, cache et CI."
 generated:
     by: Claude (Opus 5.5)
 tags:
@@ -14,20 +14,24 @@ search:
 
 # uv
 
-[uv](https://docs.astral.sh/uv/) (Astral) est un gestionnaire de projets et de dépendances [Python](../python/index.md) écrit en Rust. Il remplace en un seul binaire **pip**, **[virtualenv](../python/virtualenv.md)**, **pip-tools**, **pipx** et **pyenv** pour la plupart des usages :
+[uv](https://docs.astral.sh/uv/) (Astral) est un gestionnaire de projets et de dépendances [Python](../python/index.md) écrit en Rust. Il remplace en un seul binaire **pip**, **[virtualenv](../python/virtualenv.md)**, **pip-tools**, **pipx** et **pyenv** (pour les versions de Python des projets).
+
+Il est utilisé pour construire ce site (`uv sync --locked` puis `uv run zensical build`).
+
+## Cas d'utilisation
 
 * gestion des dépendances d'un projet (`pyproject.toml`) avec un **fichier de verrouillage** (`uv.lock`) ;
 * création des **environnements virtuels** ;
 * installation des **versions de Python** ;
-* exécution d'**outils** sans installation préalable.
-
-Il est utilisé pour construire ce site (`uv sync --locked` puis `uv run zensical build`).
+* exécution de **scripts** autonomes et d'**outils** sans installation préalable.
 
 ## Installation
 
-* Le [script officiel](https://docs.astral.sh/uv/getting-started/installation/) installe `uv` et `uvx` dans `~/.local/bin` :
+* Le [script officiel](https://docs.astral.sh/uv/getting-started/installation/) installe `uv` et `uvx` dans `~/.local/bin` (`UV_INSTALL_DIR` pour un autre dossier). L'URL peut fixer la version :
 
     ```bash
+    curl -LsSf https://astral.sh/uv/0.13.9/install.sh | sh
+    # ou la dernière version
     curl -LsSf https://astral.sh/uv/install.sh | sh
     ```
 
@@ -41,64 +45,18 @@ Il est utilisé pour construire ce site (`uv sync --locked` puis `uv run zensica
 
 ## Utilisation
 
-Les exemples ci-dessous correspondent à la version 0.13.
+Les guides officiels couvrent les principaux usages :
 
-### Gestion d'un projet
+* [docs.astral.sh - uv - Working on projects](https://docs.astral.sh/uv/guides/projects/) : `uv init`, `uv add`, `uv run`, `uv.lock` et `uv sync --locked --no-dev` pour la production.
+* [docs.astral.sh - uv - Installing and managing Python](https://docs.astral.sh/uv/guides/install-python/) : `uv python install` et `uv python pin`.
+* [docs.astral.sh - uv - The pip interface](https://docs.astral.sh/uv/pip/) : projets existants avec `requirements.txt` (`uv pip compile`, `uv pip sync`), migration avec [Migrating from pip to a uv project](https://docs.astral.sh/uv/guides/migration/pip-to-project/).
+* [docs.astral.sh - uv - Running scripts](https://docs.astral.sh/uv/guides/scripts/) : scripts autonomes avec leurs dépendances (PEP 723).
+* [docs.astral.sh - uv - Using tools](https://docs.astral.sh/uv/guides/tools/) : `uvx` et `uv tool install`.
+* [docs.astral.sh - uv - Using uv in Docker](https://docs.astral.sh/uv/guides/integration/docker/) : construction d'images (penser à exécuter l'application avec un utilisateur non root, voir [Docker - Les bonnes pratiques](../docker/bonnes-pratiques/index.md#ne-pas-executer-les-conteneurs-en-tant-quutilisateur-root)).
 
-```bash
-# créer un projet (pyproject.toml, .python-version, README.md...)
-uv init mon-projet
-cd mon-projet
-# ajouter une dépendance (pyproject.toml et uv.lock sont mis à jour)
-uv add requests
-# ajouter une dépendance de développement (groupe dev)
-uv add --dev pytest
-# installer l'environnement (.venv) à partir de uv.lock
-uv sync
-# exécuter une commande dans l'environnement (synchronisé au besoin)
-uv run python -c "import requests; print(requests.__version__)"
-uv run pytest
-# afficher l'arbre des dépendances
-uv tree
-# mettre à jour une dépendance ou toutes les dépendances
-uv lock --upgrade-package requests
-uv lock --upgrade
-```
+Guide complémentaire :
 
-* `pyproject.toml` déclare les dépendances directes et leurs contraintes de version.
-* `uv.lock` fige les versions de toutes les dépendances (y compris transitives) pour toutes les plateformes. Il est à **versionner** (voir [Gestion des dépendances](../../architecture/dependances/index.md)).
-* `uv run` évite d'activer l'environnement virtuel (`source .venv/bin/activate`).
-
-### Versions de Python
-
-`uv` télécharge au besoin la version de Python demandée (`requires-python` de `pyproject.toml` ou fichier `.python-version`) :
-
-```bash
-# lister les versions installées et disponibles
-uv python list
-# installer une version
-uv python install 3.12
-# créer un projet avec une version donnée
-uv init --python 3.12 mon-projet
-# fixer la version du projet courant (.python-version)
-uv python pin 3.12
-```
-
-### Outils sans installation
-
-`uvx` (alias de `uv tool run`) exécute un outil dans un environnement temporaire mis en cache, à la manière de `npx` :
-
-```bash
-uvx ruff check .
-uvx --from 'ruff==0.14.0' ruff --version
-# installer durablement un outil (~/.local/bin)
-uv tool install ruff
-uv tool upgrade --all
-```
-
-## Cas d'utilisation
-
-* [Installation de PyTorch avec CUDA à l'aide de uv](pytorch-cuda.md)
+* [uv - Installation de PyTorch avec CUDA](pytorch-cuda/index.md)
 
 ## Points d'attention
 
@@ -129,7 +87,6 @@ uv tool upgrade --all
 ## Ressources
 
 * [docs.astral.sh - uv](https://docs.astral.sh/uv/)
-* [docs.astral.sh - uv - Working on projects](https://docs.astral.sh/uv/guides/projects/)
 * [docs.astral.sh - uv - Using uv in GitHub Actions](https://docs.astral.sh/uv/guides/integration/github/)
 * [docs.astral.sh - uv - Environment variables](https://docs.astral.sh/uv/reference/environment/)
 * [github.com - astral-sh/uv](https://github.com/astral-sh/uv)
