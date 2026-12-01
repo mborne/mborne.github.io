@@ -15,6 +15,8 @@ search:
 
 [GitHub CLI](https://cli.github.com/) (`gh`) est l'outil en ligne de commande officiel de GitHub. Il permet de manipuler les **dépôts**, les **issues**, les **pull requests**, les **releases** et les **workflows GitHub Actions** depuis le terminal, ainsi que d'appeler directement l'**API GitHub**.
 
+Pour les instances Gitea ou Forgejo, voir [Gitea CLI (tea)](../tea/index.md).
+
 ## Installation
 
 Le paquet `gh` est disponible dans les dépôts Ubuntu, mais sa version est souvent en retard sur les releases (ex : 2.46.0 sur Ubuntu 26.04) :
