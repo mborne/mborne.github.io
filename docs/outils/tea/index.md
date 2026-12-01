@@ -31,40 +31,35 @@ C'est l'équivalent pour Gitea de [GitHub CLI (gh)](../gh/index.md).
 
 ## Authentification
 
-`tea` enregistre des **logins** (URL de l'instance + token) dans `~/.config/tea/config.yml`. Deux modes d'authentification sont possibles : **OAuth** (via le navigateur) ou **token** (token d'accès). Dans les deux cas, pour vérifier les logins enregistrés et le compte actif :
+Les logins (URL de l'instance + token) sont enregistrés dans `~/.config/tea/config.yml` :
 
 ```bash
+# vérifier les logins et le compte actif
 tea login status
 tea whoami
+# choisir le login par défaut (ou --login pour une commande)
+tea login default forge
 ```
-
-Chaque instance correspond à un login nommé : `tea login default forge` définit celui utilisé par défaut et l'option `--login` permet d'en utiliser ponctuellement un autre (ex : `tea repos list --login gitea.com`).
-
-Dans un dépôt cloné, `tea` déduit l'instance et le dépôt à partir du remote git (`--remote upstream` pour en choisir un autre, `--repo owner/depot` pour cibler un autre dépôt).
 
 ### OAuth
 
-Si l'instance le permet, `tea login add --oauth` propose une authentification OAuth via le navigateur :
+Si l'instance le permet :
 
 ```bash
 tea login add --oauth --name forge --url https://gitea.example.org
 ```
 
-Cette méthode n'est pas disponible sur toutes les instances et devient plus complexe lorsque `tea` s'exécute sur une machine distante (ex : via SSH).
-
 ### Token
 
-Le mode le plus portable consiste à générer un **token d'accès** depuis l'interface web (*Paramètres > Applications*) en choisissant les scopes nécessaires (ex : `read:user`, `write:repository`, `write:issue`), puis à l'enregistrer :
+Générer un token dans *Paramètres > Applications* avec les scopes nécessaires (ex : `read:user`, `write:repository`, `write:issue`) :
 
 ```bash
 tea login add --name forge --url https://gitea.example.org --token "$TOKEN"
 ```
 
-Sans option, `tea login add` pose les questions de manière interactive.
-
 !!!warning "Portée du token"
 
-    Les scopes d'un token Gitea s'appliquent à **tous les dépôts accessibles au compte** (sans restriction à quelques dépôts) et le token est stocké en clair dans `config.yml`. Limiter les scopes au strict nécessaire et révoquer le token dès qu'il n'est plus utilisé.
+    Les scopes s'appliquent à **tous les dépôts accessibles au compte** et le token est stocké en clair dans `config.yml` : limiter les scopes au strict nécessaire.
 
 ## Configuration de git
 
