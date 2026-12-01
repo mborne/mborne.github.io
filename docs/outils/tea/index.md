@@ -172,6 +172,7 @@ tea api "repos/{owner}/{repo}/issues?state=open" | jq -r '.[].title'
 * **Version** : les commandes `actions runs`, `actions workflows` et `api` sont récentes (ex : absentes de la version `0.10`). Vérifier la version installée avec `tea --version`.
 * **Forgejo** : son API est dérivée de celle de Gitea et reste compatible pour l'essentiel, mais des écarts sont possibles sur les fonctionnalités récentes. Forgejo propose aussi son propre client [forgejo-cli](https://codeberg.org/forgejo-contrib/forgejo-cli).
 * **Instance interne** : avec un certificat signé par une autorité interne, ajouter l'autorité au magasin du système (`/usr/local/share/ca-certificates` puis `sudo update-ca-certificates`) plutôt que d'utiliser `tea login add --insecure` qui désactive la vérification TLS.
+* **Accès HTTPS uniquement** : `tea login add` enregistre une clé SSH locale si elle correspond à une clé du compte. `tea clone` et `tea pulls checkout` utilisent alors l'URL SSH du dépôt. Si SSH n'est pas accessible, vider `ssh_key` du login dans `config.yml` (ou utiliser les variables d'environnement) et configurer `tea login helper setup`.
 * **Modèle de travail** : `tea` suppose que l'état local est poussé sur le remote (ex : `git push` avant `tea pulls create`).
 
 ## Ressources
