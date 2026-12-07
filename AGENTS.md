@@ -66,7 +66,7 @@ Precisions pour les agents :
 
 ## Regle navigation (`nav` dans `mkdocs.yml`)
 
-- Toutes les pages sont referencees dans `nav`, sauf les fiches outils (`docs/outils/`, voir ci-dessus) et les pages du pied de page (`mentions-legales`, `cookies`). Zensical ne signale pas les pages absentes de `nav` : verifier a la main.
+- Toutes les pages sont referencees dans `nav`, sauf les fiches outils (`docs/outils/`, voir ci-dessus), les pages du pied de page (`mentions-legales`, `cookies`) et `tp-geometry-check` (reprise de l'URL de l'ancienne page GitHub Pages du depot devenu prive). Zensical ne signale pas les pages absentes de `nav` : verifier a la main.
 - Ne pas utiliser `not_in_nav` : zensical exclut ces pages du build.
 - Chaque page commence par un titre de niveau 1 (`# ...`) : zensical en deduit le titre de la page (necessite `toc_depth: 1-4`, sinon le titre devient le nom du fichier, ex. "Index").
 - Une rubrique commence par sa page d'accueil (`index.md` ou `README.md`) pour que `navigation.indexes` la rende cliquable.
