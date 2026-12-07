@@ -58,6 +58,7 @@ search:
 | `type` | Oui | Type de la page, parmi les [types de page](../types/index.md). |
 | `description` | Oui | Une phrase de 80 à 160 caractères, sans Markdown, terminée par un point, qui résume ce que la page apporte. |
 | `generated` | Si rédaction assistée par IA | Modèle utilisé (`by: Claude (Opus 5.5)`) ou `generated: true` s'il est inconnu (voir ci-dessous). |
+| `verified` | Non | Relecture humaine d'une page générée (`- by: human:<identifiant>` et `at: <date>`), champ d'OKF. |
 | `tags` | Oui, sauf pages du site | Type, domaine et sujets de la page (voir ci-dessous). |
 | `search` | Non | Réglages de la recherche (ex : `boost` pour remonter une fiche outil). |
 

@@ -3,6 +3,9 @@ type: Site
 description: "La synthèse de pré-correction du TP tp-geometry-ts n'est plus publiée : le dépôt tp-geometry-check est privé car il contient la correction de chaque élève."
 generated:
     by: Claude (Opus 5.5)
+verified:
+    - by: human:mborne
+      at: 2026-12-08
 ---
 
 # TP geometry - synthèse de pré-correction
@@ -15,5 +18,5 @@ Le dépôt `mborne/tp-geometry-check` qui la produisait est désormais **privé*
 
 ## Obtenir son retour
 
-* La correction est communiquée **directement à chaque élève**, et non plus via une page publique.
+* La correction détaillée peut être communiquée **directement à chaque élève**, et non plus via une page publique.
 * Avant le rendu, vérifiez vous-même la branche par défaut de votre fork : le code doit compiler et `npm run test` doit passer, avec un rapport de couverture (voir [la mise en garde du sujet](../architecture/patrons-conception/tp-geometry-ts/index.md#mise-en-garde)).
