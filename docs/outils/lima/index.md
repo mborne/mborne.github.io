@@ -85,6 +85,17 @@ Par défaut, le home de l'hôte est monté **en lecture seule** au même chemin 
 
 Le type de montage par défaut est `9p` avec `qemu` et `virtiofs` avec `vz` (voir [lima-vm.io - Filesystem mounts](https://lima-vm.io/docs/config/mount/)).
 
+!!! warning "Montages `9p` en écriture : fichiers vidés"
+    Avec un montage `9p` accessible en écriture (défaut avec `qemu`, en mode `cache: mmap`), des fichiers écrits depuis la VM se sont retrouvés vides (0 octet), en particulier lors des écritures « fichier temporaire puis renommage » :
+
+    - `sed -i` a vidé des fichiers suivis par git, parfois jusque dans un commit ;
+    - des objets git (`.git/objects/...`) vides ont fait échouer un `git push` (`object file ... is empty`).
+
+    En attendant une configuration fiable (voir [mborne.github.io#111](https://github.com/mborne/mborne.github.io/issues/111)) :
+
+    - préférer travailler dans le disque de la VM (`--mount-none`, voir [Création d'une VM de DEV pour VSCode en remote SSH](devbox-vscode.md)) ;
+    - à défaut, éviter `sed -i` sur les dossiers montés et rechercher les fichiers vides avant de pousser (`git ls-tree -r -l HEAD | awk '$4==0'`).
+
 ## Accès SSH
 
 Lima génère pour chaque VM un fichier `~/.lima/<nom>/ssh.config` (clé SSH dédiée, `StrictHostKeyChecking=yes`). En ajoutant la ligne suivante dans `~/.ssh/config` :
