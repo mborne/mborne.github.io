@@ -2,7 +2,7 @@
 type: Outil
 description: "Commande d'interrogation des serveurs DNS pour déboguer la résolution de noms : installation et exemples de requêtes A, AAAA, TXT et MX."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - DevOps

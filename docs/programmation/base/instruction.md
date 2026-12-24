@@ -2,7 +2,7 @@
 type: Concept
 description: Notion d'instruction comme étape élémentaire d'un programme, distinguée de l'expression, du langage machine aux langages de haut niveau.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Concept
     - Programmation

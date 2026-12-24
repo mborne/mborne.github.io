@@ -2,7 +2,7 @@
 type: Outil
 description: Installation de git et outils de gestion de dépôts (GitHub CLI, Gitea CLI, git-manager, satis-gitlab), avec un rappel des conventional commits.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - DevOps

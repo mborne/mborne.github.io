@@ -2,7 +2,7 @@
 type: Concept
 description: Approche consistant à traiter la documentation comme du code (Markdown, Git, revue, CI) avec ses principes, ses limites et une mise en oeuvre progressive.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Concept
     - Documentation

@@ -2,7 +2,7 @@
 type: Outil
 description: "Distribution Kubernetes légère pour le développement et les petites machines : installation, configuration, accès au cluster et points d'attention."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - DevOps

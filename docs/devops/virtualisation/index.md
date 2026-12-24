@@ -2,7 +2,7 @@
 type: Rubrique
 description: "Point d'entrée de la rubrique virtualisation : hyperviseurs et gestionnaires de VM utilisables sur un poste de travail (KVM, QEMU, Vagrant, WSL...)."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Rubrique
     - DevOps

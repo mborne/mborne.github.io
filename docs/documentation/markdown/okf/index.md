@@ -2,7 +2,7 @@
 type: Concept
 description: Format ouvert pour représenter la connaissance en Markdown avec en-tête YAML, lisible par les humains et les agents (version 0.3).
 generated:
-    by: Claude (Opus 5.6)
+    by: claude-code/claude-opus-5-6
 tags:
     - Concept
     - Documentation

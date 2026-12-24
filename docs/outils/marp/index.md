@@ -2,7 +2,7 @@
 type: Outil
 description: "Génération de diaporamas HTML, PDF et PPTX à partir de Markdown : extension VS Code, export en ligne de commande avec Marp CLI et thèmes CSS."
 generated:
-    by: Claude (Opus 5.6)
+    by: claude-code/claude-opus-5-6
 tags:
     - Outil
     - Documentation

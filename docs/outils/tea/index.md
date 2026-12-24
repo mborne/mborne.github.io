@@ -2,7 +2,7 @@
 type: Outil
 description: "Client en ligne de commande officiel de Gitea : installation, authentification par token, multi-instances, dépôts, issues, PR, releases, Actions et API."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - DevOps

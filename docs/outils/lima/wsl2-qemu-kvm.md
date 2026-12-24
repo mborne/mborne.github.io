@@ -2,7 +2,7 @@
 type: Guide pratique
 description: Procédure pour installer Lima dans une distribution WSL2 avec QEMU/KVM en virtualisation imbriquée et y créer une première VM.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Guide pratique
     - DevOps

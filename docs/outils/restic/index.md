@@ -2,7 +2,7 @@
 type: Outil
 description: "Utilitaire de sauvegarde incrémentale : script d'installation du binaire et liens vers la documentation."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - DevOps

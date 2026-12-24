@@ -2,7 +2,7 @@
 type: Concept
 description: "Gestion de la mémoire par les programmes : pile et tas, pointeurs et références, passage par valeur ou par référence et mémoire managée."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Concept
     - Programmation

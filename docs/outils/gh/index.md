@@ -2,7 +2,7 @@
 type: Outil
 description: "Client en ligne de commande officiel de GitHub : installation, authentification OAuth ou token, intégration à git et gestion des dépôts, issues, PR, Actions et API."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - DevOps

@@ -2,7 +2,7 @@
 type: Concept
 description: Principaux types d'enregistrements DNS, serveurs publics, outils de test, configuration de la résolution, cas des conteneurs et sécurité.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Concept
     - DevOps

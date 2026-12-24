@@ -2,7 +2,7 @@
 type: Concept
 description: "L'en-tête YAML (front matter) d'un fichier Markdown : rôle, outils qui l'exploitent et choix des champs pour un projet."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Concept
     - Documentation

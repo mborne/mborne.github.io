@@ -2,7 +2,7 @@
 type: Outil
 description: "Gestionnaire de projets et de dépendances Python : installation, liens vers les guides officiels, PyTorch avec CUDA, proxy, miroir, cache et CI."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - Programmation

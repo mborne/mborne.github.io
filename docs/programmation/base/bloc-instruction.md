@@ -2,7 +2,7 @@
 type: Concept
 description: "Notion de bloc d'instructions : syntaxe selon les langages, imbrication et lien avec la portée des variables."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Concept
     - Programmation
