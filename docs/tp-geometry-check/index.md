@@ -2,7 +2,7 @@
 type: Site
 description: "La synthèse de pré-correction du TP tp-geometry-ts n'est plus publiée : le dépôt tp-geometry-check est privé car il contient la correction de chaque élève."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 verified:
     - by: human:mborne
       at: 2026-12-08

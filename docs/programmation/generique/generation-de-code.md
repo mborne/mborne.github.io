@@ -2,7 +2,7 @@
 type: Concept
 description: Programmation générique où le compilateur génère une version du code par type, avec fonctions, structures, contraintes et cas du C++ et de Rust.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Concept
     - Programmation

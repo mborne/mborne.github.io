@@ -2,7 +2,7 @@
 type: Guide pratique
 description: Procédure pour installer K3S dans une instance WSL dédiée, avec mise en garde sur les interfaces réseau partagées entre instances.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Guide pratique
     - DevOps

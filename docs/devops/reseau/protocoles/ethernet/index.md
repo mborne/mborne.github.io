@@ -2,7 +2,7 @@
 type: Concept
 description: "Fonctionnement d'Ethernet (couche 2) : adresses MAC, structure des trames, MTU, modes de diffusion, équipements et sécurité des switchs."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Concept
     - DevOps

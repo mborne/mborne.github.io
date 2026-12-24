@@ -2,7 +2,7 @@
 type: Outil
 description: Client ACME en ligne de commande pour obtenir et renouveler des certificats SSL/TLS, avec script d'installation pour Ubuntu.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - Sécurité

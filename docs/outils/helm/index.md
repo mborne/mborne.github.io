@@ -2,7 +2,7 @@
 type: Outil
 description: "Gestionnaire de paquets pour Kubernetes : principe, installation, dépôts de charts, déploiement, création d'un chart et utilisation en conteneur."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - DevOps

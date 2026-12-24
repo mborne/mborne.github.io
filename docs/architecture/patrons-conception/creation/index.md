@@ -2,7 +2,7 @@
 type: Rubrique
 description: "Point d'entrée des patrons de création : Singleton, Prototype, Factory, Builder et compléments pour découpler l'usage des objets de leur création."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Rubrique
     - Architecture

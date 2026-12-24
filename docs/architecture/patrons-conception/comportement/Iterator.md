@@ -2,7 +2,7 @@
 type: Patron de conception
 description: Patron de comportement permettant de parcourir une collection sans dépendre de sa structure interne, avec variantes et mises en garde.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Patron de conception
     - Architecture

@@ -2,7 +2,7 @@
 type: Concept
 description: Principe des abuser stories, qui décrivent une user story du point de vue d'un attaquant, et intérêt pour intégrer la sécurité au backlog.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Concept
     - Sécurité

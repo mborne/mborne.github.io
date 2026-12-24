@@ -2,7 +2,7 @@
 type: Panorama
 description: "Formats et outils qui font de Markdown le format d'échange avec les LLM : consignes d'agents, skills, llms.txt, OKF, spécifications et conversion."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Panorama
     - Documentation

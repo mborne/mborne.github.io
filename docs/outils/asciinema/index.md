@@ -2,7 +2,7 @@
 type: Outil
 description: "Utilitaire d'enregistrement de sessions de terminal : installation, enregistrement et lecture, conversion en SVG et intégration du lecteur dans une page HTML."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - Documentation

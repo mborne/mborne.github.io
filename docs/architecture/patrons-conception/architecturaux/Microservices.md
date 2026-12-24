@@ -2,7 +2,7 @@
 type: Patron de conception
 description: Patron architectural découpant une application monolithique en services indépendants, avec cas d'école, variantes et mises en garde.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Patron de conception
     - Architecture

@@ -2,7 +2,7 @@
 type: Outil
 description: "Synthèse vocale en ligne de commande avec pico2wave et sox : installation et script pour lire un texte à haute voix en français ou en anglais."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - IA

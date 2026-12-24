@@ -2,7 +2,7 @@
 type: Patron de conception
 description: Patron de création construisant un objet complexe par étapes, illustré par une triangulation de Delaunay, avec couplage Fluent Interface et mises en garde.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Patron de conception
     - Architecture

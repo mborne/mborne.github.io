@@ -2,7 +2,7 @@
 type: Guide pratique
 description: Procédure pour installer Docker Engine dans une instance WSL en alternative à Docker Desktop.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Guide pratique
     - DevOps

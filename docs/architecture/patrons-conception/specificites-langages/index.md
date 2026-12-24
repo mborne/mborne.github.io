@@ -2,7 +2,7 @@
 type: Concept
 description: "Différences entre langages qui influencent la mise en oeuvre des patrons de conception : typage, signatures, mémoire, concepts complémentaires et patrons intégrés."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Concept
     - Architecture

@@ -2,7 +2,7 @@
 type: Retour d'expérience
 description: Workflow de bout en bout avec le serveur MCP GitHub, de la création d'une issue à la revue de code, illustré par les prompts utilisés.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Retour d'expérience
     - IA
