@@ -13,7 +13,7 @@ Comme la documentation ([docs as code](../docs-as-code/index.md)), les diaporama
 
 ## Outils
 
-- [Marp (Markdown Presentation Ecosystem)](https://marp.app/#get-started)
+- [Marp](../../outils/marp/index.md) (Markdown Presentation Ecosystem)
 - [reveal.js](https://revealjs.com/)
 - [remark](https://remarkjs.com/)
 
