@@ -2,7 +2,7 @@
 type: Guide pratique
 description: "Mise en place de contrôles de la documentation en CI : lint Markdown, vérification des liens et build strict."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Guide pratique
     - Documentation

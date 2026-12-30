@@ -2,7 +2,7 @@
 type: Concept
 description: "Le format Markdown pour la documentation : intérêt, variantes et extensions (CommonMark, GFM, MkDocs, en-tête YAML), limites et ressources."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Concept
     - Documentation

@@ -2,7 +2,7 @@
 type: Outil
 description: "Autorité de certification gratuite basée sur le protocole ACME : challenges HTTP et DNS, outils associés (certbot, traefik, lego, cert-manager) et mises en garde."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - Sécurité

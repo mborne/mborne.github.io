@@ -2,7 +2,7 @@
 type: Outil
 description: "Client en ligne de commande de Kubernetes : installation, plugins avec krew, autocomplétion et astuces d'édition avec nano."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - DevOps

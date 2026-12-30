@@ -2,7 +2,7 @@
 type: Guide pratique
 description: Procédure pour créer une instance WSL de développement dédiée, l'utiliser avec VSCode et renforcer son isolation vis-à-vis de Windows.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Guide pratique
     - DevOps

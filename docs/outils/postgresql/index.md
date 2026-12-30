@@ -2,7 +2,7 @@
 type: Outil
 description: "Expérimentations autour de PostgreSQL : chargement de jeux de données dans PostGIS et gestion de l'historique des données."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - DevOps

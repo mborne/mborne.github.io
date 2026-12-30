@@ -2,7 +2,7 @@
 type: Outil
 description: "Outil de VM Linux locales en ligne de commande : installation, principales commandes, montages, accès SSH, personnalisation (proxy) et limites GPU et KVM."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - DevOps

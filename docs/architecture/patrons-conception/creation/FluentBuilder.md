@@ -2,7 +2,7 @@
 type: Patron de conception
 description: Utilisation conjointe des patrons Builder et Fluent Interface illustrée par la construction de personnes avec géocodage de leur adresse.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Patron de conception
     - Architecture

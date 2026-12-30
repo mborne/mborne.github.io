@@ -2,7 +2,7 @@
 type: Guide pratique
 description: Procédure pour installer PyTorch avec le support CUDA dans un projet uv en déclarant l'index de wheels PyTorch correspondant à la version de CUDA du pilote.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Guide pratique
     - IA

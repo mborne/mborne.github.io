@@ -2,7 +2,7 @@
 type: Concept
 description: Programmation générique par paramètres de type pour détecter les erreurs avant l'exécution, appliquée aux structures de données et algorithmes en Java, TypeScript, PHP et Python.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Concept
     - Programmation

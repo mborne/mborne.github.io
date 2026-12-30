@@ -2,7 +2,7 @@
 type: Outil
 description: "Scanner open source de sécurité pour Kubernetes : scan à la demande ou en continu, charts Helm, gestion des exceptions et exemples de commandes."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - Sécurité

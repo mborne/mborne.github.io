@@ -2,7 +2,7 @@
 type: Outil
 description: "Outil de création de clusters Kubernetes de développement dont les nœuds sont des conteneurs Docker : installation, utilisation et ressources."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - DevOps

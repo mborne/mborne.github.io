@@ -2,7 +2,7 @@
 type: Patron de conception
 description: "Patron de création centralisant l'instanciation de classes dérivées, avec ses variantes : fabrique statique, par copie, utilitaire, Factory Method et Abstract Factory."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Patron de conception
     - Architecture

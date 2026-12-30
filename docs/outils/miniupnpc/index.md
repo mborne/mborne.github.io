@@ -2,7 +2,7 @@
 type: Outil
 description: Client UPnP IGD pour ouvrir à la volée des redirections de port sur sa box internet, avec mises en garde de sécurité et cas des IPv4 partagées.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - DevOps

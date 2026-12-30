@@ -43,7 +43,7 @@ Chaque page commence par un [en-tête YAML](../documentation/markdown/en-tete-ya
 type: Outil
 description: Génération de SBOM pour des images de conteneur ou des dossiers, aux formats CycloneDX et SPDX, à exploiter avec Grype ou Cosign.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - Sécurité
@@ -57,8 +57,8 @@ search:
 | ----- | ----------- | ----- |
 | `type` | Oui | Type de la page, parmi les [types de page](../types/index.md). |
 | `description` | Oui | Une phrase de 80 à 160 caractères, sans Markdown, terminée par un point, qui résume ce que la page apporte. |
-| `generated` | Si rédaction assistée par IA | Modèle utilisé (`by: Claude (Opus 5.5)`) ou `generated: true` s'il est inconnu (voir ci-dessous). |
-| `verified` | Non | Relecture humaine d'une page générée (`- by: human:<identifiant>` et `at: <date>`), champ d'OKF. |
+| `generated` | Si rédaction assistée par IA | Agent et modèle utilisés (`by: claude-code/claude-opus-5-5`) ou `generated: true` s'il est inconnu (voir ci-dessous). |
+| `verified` | Non | Relecture humaine d'une page générée (`- by: human:<identifiant>` et `at: <date>`), champ d'OKF. À renouveler ou à retirer après une modification du contenu. |
 | `tags` | Oui, sauf pages du site | Type, domaine et sujets de la page (voir ci-dessous). |
 | `search` | Non | Réglages de la recherche (ex : `boost` pour remonter une fiche outil). |
 
@@ -66,7 +66,9 @@ Les pages propres au site (accueil, historique, conventions, mentions légales, 
 
 ### Rédaction assistée par IA
 
-Les pages rédigées avec l'aide d'une IA portent le champ `generated` d'OKF. Elles sont signalées par le badge « Rédaction assistée par IA » affiché avant les tags, le modèle utilisé étant indiqué au survol. Aucune mention n'est ajoutée dans le texte.
+Les pages rédigées avec l'aide d'une IA portent le champ `generated` d'OKF. Elles sont signalées par le badge « Rédaction assistée par IA » affiché avant les tags, l'agent et le modèle utilisés étant indiqués au survol. Aucune mention n'est ajoutée dans le texte.
+
+Le champ `by` suit la convention d'acteur d'OKF (`<producteur>/<version>`). Le champ `at`, optionnel, n'est pas renseigné : la date de mise à jour provient de Git.
 
 ## Tags
 

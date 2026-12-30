@@ -2,7 +2,7 @@
 type: Outil
 description: "SIG libre de bureau : installation sous Ubuntu, échelles alignées sur les pyramides de tuiles et carte d'exemple utilisant les flux de la Géoplateforme."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - Données géographiques

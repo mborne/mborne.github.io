@@ -2,7 +2,7 @@
 type: Outil
 description: "Fork open source de Terraform pour l'infrastructure as code : installation, principales commandes, fournisseurs et backends de stockage de l'état."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - DevOps

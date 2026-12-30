@@ -2,7 +2,7 @@
 type: Outil
 description: Génération de certificats de développement reconnus localement grâce à une autorité racine ajoutée aux stores, avec mises en garde sur les risques.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - Sécurité

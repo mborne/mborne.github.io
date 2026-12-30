@@ -2,7 +2,7 @@
 type: Guide pratique
 description: Publication d'une documentation Markdown sous forme de site statique avec Zensical sur GitHub Pages ou GitLab Pages.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Guide pratique
     - Documentation

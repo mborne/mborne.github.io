@@ -2,7 +2,7 @@
 type: Outil
 description: Exécution locale de grands modèles de langage en ligne de commande ou via une API REST, avec des modèles adaptés à un GPU de 6 Go.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - IA

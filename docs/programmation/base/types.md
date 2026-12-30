@@ -2,7 +2,7 @@
 type: Concept
 description: "Notion de type : types primitifs, typage statique ou dynamique, fort ou faible, tableaux, structures, énumérations et alias, comparés entre langages."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Concept
     - Programmation

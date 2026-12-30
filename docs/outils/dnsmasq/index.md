@@ -2,7 +2,7 @@
 type: Outil
 description: "Serveur DNS local léger : installation, cohabitation avec systemd-resolved, wildcard sur *.localhost et forward vers un serveur DNS public."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - DevOps

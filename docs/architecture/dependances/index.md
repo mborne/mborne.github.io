@@ -2,7 +2,7 @@
 type: Concept
 description: Principes communs aux gestionnaires de dépendances (descripteur, outil CLI, dépôts, numérotation des versions) et exemples pour Java, JavaScript, PHP, Python et Rust.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Concept
     - Architecture

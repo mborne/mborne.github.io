@@ -2,7 +2,7 @@
 type: Concept
 description: "Fonctionnement du ramasse-miettes qui libère automatiquement la mémoire : comptage de références, traçage, alternatives et mises en garde."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Concept
     - Programmation

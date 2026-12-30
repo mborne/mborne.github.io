@@ -2,7 +2,7 @@
 type: Outil
 description: "Scanner de vulnérabilités pour images de conteneur : installation et scan, avec alerte sur sa compromission et alternatives (Grype, Syft, Cosign)."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - Sécurité

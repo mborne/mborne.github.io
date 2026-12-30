@@ -2,7 +2,7 @@
 type: Outil
 description: Outil en ligne de commande pour gérer des fichiers sur différents services de stockage cloud, avec script d'installation et liens utiles.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Outil
     - DevOps

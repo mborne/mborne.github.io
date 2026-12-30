@@ -2,7 +2,7 @@
 type: Guide pratique
 description: Procédure pour créer avec Lima une VM de développement isolée de l'hôte et s'y connecter avec VSCode en remote SSH.
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Guide pratique
     - DevOps

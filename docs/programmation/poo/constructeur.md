@@ -2,7 +2,7 @@
 type: Concept
 description: "Méthode appelée à la création d'un objet pour sécuriser son initialisation : validation, surcharge, valeurs par défaut et promotion des paramètres."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Concept
     - Programmation

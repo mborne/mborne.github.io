@@ -49,7 +49,7 @@ La typologie est publiee dans [docs/types/index.md](docs/types/index.md). Ces pa
 Precisions pour les agents :
 
 - En-tete YAML : `type` en premiere cle, puis `description` (entre guillemets doubles si elle contient deux-points suivis d'une espace), `generated`, `tags` (liste indentee de 4 espaces) et `search`.
-- `generated.by` : modele de l'agent qui redige (ex : `Claude (Opus 5.5)`), coherent avec le `Co-Authored-By` du commit ; ne pas ajouter de mention IA dans le texte (badge genere par `overrides/partials/tags.html`).
+- `generated.by` : acteur OKF `<producteur>/<version>` de l'agent qui redige (ex : `claude-code/claude-opus-5-5`), coherent avec le `Co-Authored-By` du commit ; ne pas ajouter de mention IA dans le texte (badge genere par `overrides/partials/tags.html`).
 - `Thème` : pages d'accueil des entrees de premier niveau de `nav` ; `Rubrique` : pages d'accueil de leurs sous-sections ; `Index` : `outils/index.md`, `tags/index.md`, `types/index.md` (tag `Index` masque via `shadow_tags`).
 - `Document` : type de repli, uniquement si aucun autre type ne convient (plusieurs pages `Document` similaires = type manquant a ajouter).
 - Les pages `index.md` portent aussi ces metadonnees (pas de conformite stricte OKF sur les `index.md`, qui restent des pages de contenu MkDocs).

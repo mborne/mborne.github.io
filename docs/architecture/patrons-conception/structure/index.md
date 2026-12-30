@@ -2,7 +2,7 @@
 type: Rubrique
 description: "Point d'entrée des patrons de structure : Facade, Decorator, Composite, Adapter et Bridge pour assembler classes et objets de façon souple."
 generated:
-    by: Claude (Opus 5.5)
+    by: claude-code/claude-opus-5-5
 tags:
     - Rubrique
     - Architecture
