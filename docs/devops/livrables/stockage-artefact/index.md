@@ -31,6 +31,6 @@ Nous soulignerons la **possibilité de stocker des livrables en annexe des dép�
 - [Le système de stockage sur GitLab](https://docs.gitlab.com/ee/ci/pipelines/job_artifacts.html)
 - [Le système de package de Gitea](https://docs.gitea.com/usage/packages/overview/)
 
-Ces releases peuvent être publiées en ligne de commande, par exemple avec [GitHub CLI](../../../outils/gh/index.md) (`gh release create`) ou [Gitea CLI](../../../outils/tea/index.md) (`tea releases create`).
+Ces releases peuvent être publiées en ligne de commande, par exemple avec [GitHub CLI](../../../outils/gh/index.md) (`gh release create`), [GitLab CLI](../../../outils/glab/index.md) (`glab release create`) ou [Gitea CLI](../../../outils/tea/index.md) (`tea releases create`).
 
 En contrepartie d'un rôle toujours plus central pour le gestionnaire de code source, nous soulignerons le **gain en matière de cohérence des droits entre le gestionnaire de code source et le dépôt d'artefact**.

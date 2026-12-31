@@ -32,6 +32,7 @@ sudo apt-get install -y git
 ### Gestion des dépôts
 
 * [GitHub CLI (gh)](../gh/index.md) permet de manipuler les dépôts, issues et pull requests GitHub depuis le terminal (`gh auth setup-git` permet à `git` d'utiliser le token de `gh`).
+* [GitLab CLI (glab)](../glab/index.md) est l'équivalent pour GitLab (gitlab.com et instances auto-hébergées).
 * [Gitea CLI (tea)](../tea/index.md) est l'équivalent pour les instances Gitea (et Forgejo).
 * [mborne/git-manager](https://github.com/mborne/git-manager) permet de sauvegarder et de scanner des dépôts GIT depuis des instances GitHub, GitLab ou Gitea.
 * [mborne/satis-gitlab](https://github.com/mborne/satis-gitlab) génère un fichier de configuration [SATIS](https://github.com/composer/satis?tab=readme-ov-file#satis) en listant les dépôts GIT contenant un fichier `composer.json`
