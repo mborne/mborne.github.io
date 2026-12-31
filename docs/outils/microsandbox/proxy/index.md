@@ -11,13 +11,13 @@ tags:
     - Proxy sortant
 ---
 
-# microsandbox - utilisation d'un proxy sortant
+# microsandbox - Utilisation d'un proxy sortant
 
 !!! warning "En construction"
 
-    Test en cours de microsandbox comme alternative à [Lima](../lima/index.md), [Multipass](../multipass/index.md) & co (vu dans [etalab-ia/codebox](https://github.com/etalab-ia/codebox)).
+    Test en cours de microsandbox comme alternative à [Lima](../../lima/index.md), [Multipass](../../multipass/index.md) & co (vu dans [etalab-ia/codebox](https://github.com/etalab-ia/codebox)).
 
-Cette fiche illustre comment limiter les destinations d'une sandbox [microsandbox](index.md) à une liste de domaines **et** faire sortir son trafic par un proxy d'entreprise (ex : squid). Elle s'appuie sur des tests réalisés avec msb 0.7.16.
+Cette fiche illustre comment limiter les destinations d'une sandbox [microsandbox](../index.md) à une liste de domaines **et** faire sortir son trafic par un proxy d'entreprise (ex : squid). Elle s'appuie sur des tests réalisés avec msb 0.7.16.
 
 ## Exemple
 

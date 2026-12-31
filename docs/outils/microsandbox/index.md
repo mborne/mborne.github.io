@@ -25,6 +25,13 @@ Il cible l'exécution de code non fiable, notamment par des agents IA.
 
     microsandbox est en bêta (« Expect breaking changes, missing features, and rough edges », voir [README](https://github.com/superradcompany/microsandbox)). Cette fiche est rédigée avec la version 0.7.16.
 
+## Cas d'utilisation
+
+- Exécution d'un **agent IA** ou de **code non fiable** dans une sandbox isolée de l'hôte
+- Restriction des accès réseau d'un programme à une **liste de domaines**
+- Utilisation d'un outil avec un **secret** (ex : token GitHub) sans l'exposer dans la sandbox
+- Pilotage de sandboxes jetables depuis une application avec le **SDK**
+
 ## Points clés
 
 - Création d'une sandbox en une commande à partir d'une image OCI (`msb run debian`).
@@ -35,22 +42,6 @@ Il cible l'exécution de code non fiable, notamment par des agents IA.
 - Accès SSH (`msb ssh`), utile avec VSCode en remote SSH.
 - Snapshots et forks de sandbox (`msb snapshot`, `msb fork`).
 - SDK TypeScript, Python, Rust, Go et Ruby pour piloter les sandboxes depuis du code.
-
-## Systèmes supportés
-
-Voir [docs.microsandbox.dev - CLI](https://docs.microsandbox.dev/cli/overview) :
-
-| OS                                  | Pré-requis                                                                                                                                                   |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Linux (x64, ARM64)                  | glibc 2.28+ et [KVM](../kvm/index.md) (`/dev/kvm`), voir [Troubleshooting Linux](https://docs.microsandbox.dev/troubleshooting/linux)                        |
-| macOS                               | Apple Silicon uniquement (pas de Mac Intel), voir [Troubleshooting macOS](https://docs.microsandbox.dev/troubleshooting/macos)                               |
-| Windows 10/11 (x64, ARM64), preview | Fonctionnalité **Windows Hypervisor Platform** (`HypervisorPlatform`), voir [Troubleshooting Windows](https://docs.microsandbox.dev/troubleshooting/windows) |
-
-Sous Windows, `HypervisorPlatform` est distincte de **Plateforme de machine virtuelle** (`VirtualMachinePlatform`) activée pour [WSL2](../wsl/index.md) :
-
-```powershell
-Enable-WindowsOptionalFeature -Online -FeatureName HypervisorPlatform -All -NoRestart
-```
 
 ## Installation
 
@@ -76,23 +67,21 @@ msb doctor
 
 Mise à jour : `msb update`.
 
-## Principales commandes
+### Systèmes supportés
 
-Les liens pointent vers la [référence de la ligne de commande](https://docs.microsandbox.dev/cli/sandbox-commands) :
+Voir [docs.microsandbox.dev - CLI](https://docs.microsandbox.dev/cli/overview) :
 
-| Action                                         | Commande                                                                                                                                                            |
-| ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Afficher l'aide                                | `msb --help`                                                                                                                                                        |
-| Exécuter une commande dans une sandbox         | [`msb run debian -- <commande>`](https://docs.microsandbox.dev/cli/sandbox-commands#msb-run) (sandbox supprimée à la sortie)                                        |
-| Créer et démarrer une sandbox en tâche de fond | [`msb create --name <nom> --cpus 4 --memory 4G [--conf sandbox.yaml] [image]`](https://docs.microsandbox.dev/cli/sandbox-commands#msb-create)                       |
-| Lister les sandboxes                           | [`msb list`](https://docs.microsandbox.dev/cli/sandbox-commands#msb-list)                                                                                           |
-| Afficher le détail d'une sandbox               | [`msb inspect <nom>`](https://docs.microsandbox.dev/cli/sandbox-commands#msb-inspect)                                                                               |
-| Ouvrir un shell dans la sandbox                | [`msb ssh <nom>`](https://docs.microsandbox.dev/cli/ssh-commands#msb-ssh)                                                                                           |
-| Exécuter une commande dans la sandbox          | [`msb exec <nom> -- <commande>`](https://docs.microsandbox.dev/cli/sandbox-commands#msb-exec)                                                                       |
-| Monter un dossier ou un volume                 | `-v ./src:/app` (dossier de l'hôte) ou `--mount-named <volume>:/data` (volume nommé) à la création                                                                  |
-| Copier un fichier vers la sandbox              | [`msb copy fichier.txt <nom>:/chemin/absolu`](https://docs.microsandbox.dev/cli/sandbox-commands#msb-copy)                                                          |
-| Arrêter / démarrer la sandbox                  | [`msb stop <nom>`](https://docs.microsandbox.dev/cli/sandbox-commands#msb-stop) / [`msb start <nom>`](https://docs.microsandbox.dev/cli/sandbox-commands#msb-start) |
-| Supprimer la sandbox                           | [`msb remove <nom>`](https://docs.microsandbox.dev/cli/sandbox-commands#msb-remove) (`msb rm -f <nom>` si elle tourne)                                              |
+| OS                                  | Pré-requis                                                                                                                                                   |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Linux (x64, ARM64)                  | glibc 2.28+ et [KVM](../kvm/index.md) (`/dev/kvm`), voir [Troubleshooting Linux](https://docs.microsandbox.dev/troubleshooting/linux)                        |
+| macOS                               | Apple Silicon uniquement (pas de Mac Intel), voir [Troubleshooting macOS](https://docs.microsandbox.dev/troubleshooting/macos)                               |
+| Windows 10/11 (x64, ARM64), preview | Fonctionnalité **Windows Hypervisor Platform** (`HypervisorPlatform`), voir [Troubleshooting Windows](https://docs.microsandbox.dev/troubleshooting/windows) |
+
+Sous Windows, `HypervisorPlatform` est distincte de **Plateforme de machine virtuelle** (`VirtualMachinePlatform`) activée pour [WSL2](../wsl/index.md) :
+
+```powershell
+Enable-WindowsOptionalFeature -Online -FeatureName HypervisorPlatform -All -NoRestart
+```
 
 ## Configuration
 
@@ -148,9 +137,31 @@ L'option `--proxy` fait sortir le trafic de la sandbox par un proxy.
 Voir :
 
 - [docs.microsandbox.dev - Outbound proxies](https://docs.microsandbox.dev/networking/outbound-proxy)
-- [microsandbox - utilisation d'un proxy sortant](proxy.md)
+- [microsandbox - Utilisation d'un proxy sortant](proxy/index.md)
 
-## Limites
+## Utilisation
+
+Les liens pointent vers la [référence de la ligne de commande](https://docs.microsandbox.dev/cli/sandbox-commands) :
+
+| Action                                         | Commande                                                                                                                                                            |
+| ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Afficher l'aide                                | `msb --help`                                                                                                                                                        |
+| Exécuter une commande dans une sandbox         | [`msb run debian -- <commande>`](https://docs.microsandbox.dev/cli/sandbox-commands#msb-run) (sandbox supprimée à la sortie)                                        |
+| Créer et démarrer une sandbox en tâche de fond | [`msb create --name <nom> --cpus 4 --memory 4G [--conf sandbox.yaml] [image]`](https://docs.microsandbox.dev/cli/sandbox-commands#msb-create)                       |
+| Lister les sandboxes                           | [`msb list`](https://docs.microsandbox.dev/cli/sandbox-commands#msb-list)                                                                                           |
+| Afficher le détail d'une sandbox               | [`msb inspect <nom>`](https://docs.microsandbox.dev/cli/sandbox-commands#msb-inspect)                                                                               |
+| Ouvrir un shell dans la sandbox                | [`msb ssh <nom>`](https://docs.microsandbox.dev/cli/ssh-commands#msb-ssh)                                                                                           |
+| Exécuter une commande dans la sandbox          | [`msb exec <nom> -- <commande>`](https://docs.microsandbox.dev/cli/sandbox-commands#msb-exec)                                                                       |
+| Monter un dossier ou un volume                 | `-v ./src:/app` (dossier de l'hôte) ou `--mount-named <volume>:/data` (volume nommé) à la création                                                                  |
+| Copier un fichier vers la sandbox              | [`msb copy fichier.txt <nom>:/chemin/absolu`](https://docs.microsandbox.dev/cli/sandbox-commands#msb-copy)                                                          |
+| Arrêter / démarrer la sandbox                  | [`msb stop <nom>`](https://docs.microsandbox.dev/cli/sandbox-commands#msb-stop) / [`msb start <nom>`](https://docs.microsandbox.dev/cli/sandbox-commands#msb-start) |
+| Supprimer la sandbox                           | [`msb remove <nom>`](https://docs.microsandbox.dev/cli/sandbox-commands#msb-remove) (`msb rm -f <nom>` si elle tourne)                                              |
+
+### Guides
+
+- [Utilisation d'un proxy sortant](proxy/index.md)
+
+## Points d'attention
 
 ### Pas de GPU
 
