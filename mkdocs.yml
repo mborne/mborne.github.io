@@ -370,7 +370,9 @@ plugins:
       glob:
         - outils/cxx/examples/*
         - outils/java/examples/*
+        - outils/prefect/examples/*
         - outils/python/examples/*
+        - outils/terraform/examples/*
         - outils/rust/basic-examples/*
         - outils/rust/wkt-generator/*
 extra:
