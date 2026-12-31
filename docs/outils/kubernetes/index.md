@@ -1,6 +1,8 @@
 ---
 type: Outil
-description: "Notes complémentaires au cours DevOps avec Kubernetes : distributions, clients, Pods, charges de travail, services, configuration, stockage et RBAC."
+description: "Orchestrateur de conteneurs : cas d'utilisation, distributions pour découvrir en local, clients, concepts, stockage et points d'attention."
+generated:
+    by: claude-code/claude-opus-5-6
 tags:
     - Outil
     - DevOps
@@ -12,9 +14,18 @@ search:
 
 # Kubernetes
 
-Ces notes sont complémentaires aux slides du cours [DevOps avec Kubernetes](https://mborne.github.io/cours-devops/kubernetes.html).
+[Kubernetes](https://kubernetes.io/) (K8S) est un orchestrateur de conteneurs : il déploie et exécute des applications conteneurisées sur un ensemble de machines (cluster) à partir d'une description de l'état attendu.
 
-## Distributions
+Cette fiche est complémentaire au cours [DevOps avec Kubernetes](https://mborne.github.io/cours-devops/kubernetes.html).
+
+## Cas d'utilisation
+
+* **Déploiement d'applications** conteneurisées sur plusieurs machines, avec redémarrage automatique et mise à jour progressive
+* **Mise à l'échelle** d'un service en fonction de la charge
+* Exécution de **traitements** ponctuels ou périodiques
+* Description de l'infrastructure applicative **as code** (YAML, [Helm](../helm/index.md)), portable d'un hébergeur à l'autre
+
+## Installation
 
 Pour découvrir en local :
 
@@ -24,73 +35,24 @@ Pour découvrir en local :
 !!!info "Voir aussi"
     [blog.stephane-robert.info - Kubernetes - Déploiement de clusters Kubernetes](https://blog.stephane-robert.info/docs/conteneurs/orchestrateurs/kubernetes/installation/).
 
-## Clients
+## Utilisation
 
-* [kubectl](../kubectl/index.md)
-* [helm](../helm/index.md)
-* [kubernetes-dasboard](https://github.com/kubernetes/dashboard#readme)
+### Clients
 
-## Pods
+* [kubectl](../kubectl/index.md) : client en ligne de commande officiel
+* [Helm](../helm/index.md) : gestionnaire de paquets
+* [Headlamp](https://github.com/kubernetes-sigs/headlamp#readme) : interface web, recommandée en remplacement de [Kubernetes Dashboard](https://github.com/kubernetes/dashboard#readme) (archivé)
 
-Le concept de [Pods](https://kubernetes.io/docs/concepts/workloads/pods/) est introduit dans les slides du cours [DevOps avec Kubernetes](https://mborne.github.io/cours-devops/kubernetes.html) et à l'aide d'exemples ([mborne/k8s-exemples - Pod](https://github.com/mborne/k8s-exemples#pod)).
+### Concepts
 
-Il est intéressant dans un second temps de s'intéresser aux concepts suivants :
+* [Les principaux concepts](concepts/index.md) : Pods, charges de travail, services, configuration, authentification et droits
+* [Les volumes et le stockage](stockage/index.md)
 
-* Les [init containers](https://kubernetes.io/docs/concepts/workloads/pods/init-containers/) pouvant être exploité pour :
+## Points d'attention
 
-    * Préparer des données en disposant d'outils supplémentaires (ex : télécharger un fichier avec curl)
-    * Retarder le démarrage d'un conteneur (ex : attente du démarrage d'un service, de la fin de l'exécution d'un traitement,...)
-    * Traiter des aspects de sécurité (ex : consommation de secret, isolation du main conteneurs,...)
-
-* Les [liveness, readiness et startup probes](https://kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes/) utilisées pour surveiller le bon fonctionnement des conteneurs.
-
-## Charges de travail
-
-Les concepts suivants relatif à la gestion des [Pods](https://kubernetes.io/docs/concepts/workloads/pods/) sont présentés dans les slides :
-
-* [Deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) pour un **service sans état**.
-* [StatefulSet](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/) pour un **service avec état**.
-* [DaemonSet](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) pour exécuter **un Pod par noeud**.
-* [Job](https://kubernetes.io/docs/concepts/workloads/controllers/job/) pour une **tâche ponctuelle**.
-* [CronJob](https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/) pour une **tâche périodique**.
-
-Remarque :
-
-* Les concepts de [ReplicaSet](https://kubernetes.io/fr/docs/concepts/workloads/controllers/replicaset/) et de [Rolling Update](https://kubernetes.io/docs/tutorials/kubernetes-basics/update/update-intro/) sont passés sous silence.
-
-## Exposition de services
-
-Les concepts suivants sont présentés dans les slides :
-
-* [Service](https://kubernetes.io/fr/docs/concepts/services-networking/service/)
-* [Ingress](https://kubernetes.io/fr/docs/concepts/services-networking/ingress/)
-
-## Gestion de la configuration
-
-Pour la [gestion de la configuration](https://kubernetes.io/docs/concepts/configuration/), nous trouvons principalement les concepts suivants permettant d'injecter des **variables d'environnements** et des **fichiers de configuration** dans les conteneurs :
-
-* Les [***ConfigMap***](https://kubernetes.io/docs/concepts/configuration/configmap/)
-* Les [***Secret***](https://kubernetes.io/docs/concepts/configuration/secret/)
-
-Remarques :
-
-* La présence d'un type distinct entre ConfigMap et Secret permet principalement de limiter les accès à ces derniers (RBAC).
-* Les **secrets ne sont pas chiffrés** (simple encodage en base64)
-
-## Les volumes et le stockage
-
-c.f. [Kubernetes - les volumes et le stockage](./stockage.md) qui présente les concepts correspondants (***PersistentVolume***, ***PersistentVolumeClaim***, ***StorageClass***,...)
-
-## Authenfication
-
-c.f. [kubernetes.io - Authenticating](https://kubernetes.io/docs/reference/access-authn-authz/authentication/) qui présente le modèle utilisateur (`username: string`, `groups: string[]`,...) et le concept de ***ServiceAccount***.
-
-## Gestion des droits
-
-c.f. [kubernetes.io - Using RBAC Authorization](https://kubernetes.io/docs/reference/access-authn-authz/rbac/) qui présente les concepts :
-
-* ***Role*** et ***ClusterRole*** permettant de définir les **actions  autorisées** ("get", "watch", "list",...) sur les différentes resources ("pods", "services",...)
-* ***RoleBinding*** et ***ClusterRoleBinding*** permettant d'associer les *Role* et *ClusterRole* aux utilisateurs.
+* **Secrets** : ils ne sont pas chiffrés par défaut, mais simplement encodés en base64 (voir [Gestion de la configuration](concepts/index.md#gestion-de-la-configuration)).
+* **Données persistantes** : leur hébergement dans Kubernetes complique nettement l'exploitation, et la suppression d'un `PersistentVolumeClaim` supprime généralement les données (voir [Mise en garde](stockage/index.md#mise-en-garde)).
+* **Pare-feu et réseau local** : une distribution installée directement sur un poste y crée de nombreuses interfaces réseau et règles de pare-feu. Préférer une VM dédiée (voir [K3S - Points clés](../k3s/index.md#points-cles)).
 
 ## Ressources
 
