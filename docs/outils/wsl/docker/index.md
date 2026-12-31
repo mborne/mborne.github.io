@@ -11,18 +11,18 @@ tags:
     - Windows
 ---
 
-# WSL - utilisation de Docker sous Windows
+# WSL - Utilisation de Docker sous Windows
 
-Cette fiche illustre l'installation de [Docker](../docker/index.md) Engine dans une instance [WSL](index.md), en alternative à Docker Desktop.
+Cette fiche illustre l'installation de [Docker](../../docker/index.md) Engine dans une instance [WSL](../index.md), en alternative à Docker Desktop.
 
 ## Pré-requis
 
-- [WSL2](index.md#installation)
-- Une instance WSL avec `systemd` activé (voir [WSL - Configuration](index.md#configuration))
+- [WSL2](../index.md#installation)
+- Une instance WSL avec `systemd` activé (voir [WSL - Configuration](../index.md#configuration))
 
 ## Installation
 
-En suivant [Docker - Installation](../docker/index.md#installation) :
+En suivant [Docker - Installation](../../docker/index.md#installation) :
 
 ```bash
 wsl -d devbox

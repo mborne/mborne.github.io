@@ -134,7 +134,7 @@ sudo k3s-uninstall.sh
 
 Guide complémentaire :
 
-* [WSL - Création d'un cluster Kubernetes local avec K3S](../wsl/k3s.md)
+* [WSL - Création d'un cluster Kubernetes local avec K3S](../wsl/k3s/index.md)
 
 ## Points d'attention
 

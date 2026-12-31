@@ -13,14 +13,14 @@ tags:
 
 # WSL - Création d'un cluster Kubernetes local avec K3S
 
-Cette fiche illustre l'installation de [K3S](../k3s/index.md) dans une instance [WSL](index.md) dédiée.
+Cette fiche illustre l'installation de [K3S](../../k3s/index.md) dans une instance [WSL](../index.md) dédiée.
 
-> ⚠️ K3S crée de nombreuses interfaces réseau (`flannel.1`, `cni0`, `veth*`...) qui seront visibles depuis toutes les instances WSL (voir [WSL - Isolation partielle entre instances WSL](index.md#isolation-partielle-entre-instances-wsl)) : privilégier une instance dédiée et éviter de l'utiliser en parallèle de Docker.
+> ⚠️ K3S crée de nombreuses interfaces réseau (`flannel.1`, `cni0`, `veth*`...) qui seront visibles depuis toutes les instances WSL (voir [WSL - Isolation partielle entre instances WSL](../index.md#isolation-partielle-entre-instances-wsl)) : privilégier une instance dédiée et éviter de l'utiliser en parallèle de Docker.
 
 ## Pré-requis
 
-- [WSL2](index.md#installation)
-- `systemd` activé dans l'instance (voir [WSL - Configuration](index.md#configuration)), ce qui est le cas par défaut avec l'image `Ubuntu-24.04`
+- [WSL2](../index.md#installation)
+- `systemd` activé dans l'instance (voir [WSL - Configuration](../index.md#configuration)), ce qui est le cas par défaut avec l'image `Ubuntu-24.04`
 
 ## Création de l'instance
 
@@ -32,7 +32,7 @@ wsl --install Ubuntu-24.04 --name k3s --location C:\WSL\k3s --no-launch
 
 ## Installation de K3S
 
-Avec la méthode officielle (voir [K3S - Installation](../k3s/index.md#installation)) :
+Avec la méthode officielle (voir [K3S - Installation](../../k3s/index.md#installation)) :
 
 ```bash
 wsl -d k3s -u root -- sh -c 'curl -sfL https://get.k3s.io | sh -'

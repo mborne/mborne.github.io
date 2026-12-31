@@ -11,15 +11,15 @@ tags:
     - Windows
 ---
 
-# WSL - création d'une instance de DEV pour VSCode
+# WSL - Création d'une instance de DEV pour VSCode
 
-Cette fiche illustre la création avec [WSL](index.md) d'une instance de développement `devbox` isolée de la distribution principale, puis son utilisation avec VSCode en remote WSL.
+Cette fiche illustre la création avec [WSL](../index.md) d'une instance de développement `devbox` isolée de la distribution principale, puis son utilisation avec VSCode en remote WSL.
 
-> ⚠️ Par défaut, l'instance accède aux disques Windows (`/mnt/c`) et peut lancer des exécutables Windows : voir [WSL - Limites](index.md#limites).
+> ⚠️ Par défaut, l'instance accède aux disques Windows (`/mnt/c`) et peut lancer des exécutables Windows : voir [WSL - Points d'attention](../index.md#points-dattention).
 
 ## Pré-requis
 
-- [WSL2](index.md#installation)
+- [WSL2](../index.md#installation)
 - [VSCode](https://code.visualstudio.com/) avec l'extension [WSL](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl)
 
 ## Création de l'instance
@@ -69,4 +69,4 @@ Puis redémarrage de l'instance :
 wsl --terminate devbox
 ```
 
-> ⚠️ L'isolation reste limitée (disques Windows montés, VM WSL2 partagée) : voir [WSL - Limites](index.md#limites).
+> ⚠️ L'isolation reste limitée (disques Windows montés, VM WSL2 partagée) : voir [WSL - Points d'attention](../index.md#points-dattention).
