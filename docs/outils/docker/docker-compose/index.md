@@ -8,7 +8,7 @@ tags:
     - Conteneurs
 ---
 
-# docker compose - Orchestration des conteneurs sur une machine
+# Docker - Orchestration avec docker compose
 
 ## Principes
 
@@ -28,19 +28,19 @@ tags:
 
 ## Partage de réseau entre plusieurs stacks
 
-En l'absence de spécification, `docker compose` définit un réseau spécifique chaque stack démarrée à l'aide de `docker compose up`. Il est toutefois possible de partager un même réseau en procédant comme suit :
+En l'absence de spécification, `docker compose` définit un réseau spécifique à chaque stack démarrée à l'aide de `docker compose up`. Il est toutefois possible de partager un même réseau en procédant comme suit :
 
 * Créer un réseau partagé en amont du démarrage des stacks (ex : `docker network create devbox`)
-* Définir ce réseau comme étant le réseau par défaut des stacks dans `docker compose.yaml` :
+* Définir ce réseau comme étant le réseau par défaut des stacks dans `docker-compose.yaml` :
 
 ```yaml
 networks:
   default:
-    external:
-      name: devbox
+    name: devbox
+    external: true
 ```
 
-## Resources
+## Ressources
 
 * [docs.docker.com - Get started with Docker Compose](https://docs.docker.com/compose/gettingstarted/)
 * [docs.docker.com - Compose file version 3 reference](https://docs.docker.com/compose/compose-file/#compose-file-structure-and-examples)

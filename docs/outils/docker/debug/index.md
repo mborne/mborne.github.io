@@ -9,7 +9,7 @@ tags:
     - DNS
 ---
 
-# Docker - résoudre les problèmes fréquents
+# Docker - Résoudre les problèmes fréquents
 
 Quelques notes pour aider à résoudre les problèmes classiques.
 

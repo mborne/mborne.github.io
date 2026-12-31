@@ -9,7 +9,7 @@ search:
     boost: 1.5
 ---
 
-# Docker - la configuration du démon
+# Docker - La configuration du démon
 
 Cette fiche décrit le principe de configuration du démon docker en fournissant un exemple de configuration couvrant plusieurs points explicités par la suite.
 
@@ -40,8 +40,8 @@ Quelques options dans  `/etc/docker/daemon.json` :
     "bip": "192.168.100.1/24",
     "fixed-cidr": "192.168.100.1/29",
     "default-address-pools": [
-        {"base":"172.80.0.0/16","size":24},
-        {"base":"172.90.0.0/16","size":24}
+        {"base":"172.28.0.0/16","size":24},
+        {"base":"172.29.0.0/16","size":24}
     ],
 
     "icc": false,
@@ -74,9 +74,9 @@ Les options suivantes permettent de configurer le réseau, par exemple pour **ut
     "bip": "192.168.100.1/24",
     "fixed-cidr": "192.168.100.1/29",
     "default-address-pools": [
-        {"base":"172.80.0.0/16","size":24},
-        {"base":"172.90.0.0/16","size":24}
-    ],
+        {"base":"172.28.0.0/16","size":24},
+        {"base":"172.29.0.0/16","size":24}
+    ]
 }
 ```
 
