@@ -367,6 +367,8 @@ plugins:
         outils/docker/concepts/conteneur.md: outils/docker/concepts/index.md
         outils/docker/concepts/volume.md: outils/docker/concepts/index.md
         outils/docker/concepts/network.md: outils/docker/concepts/index.md
+        outils/js/docs/import-ts-js.md: outils/js/import-ts-js/index.md
+        outils/python/virtualenv.md: outils/virtualenv/index.md
         outils/qemu/examples/debian-desktop.md: outils/qemu/debian-desktop/index.md
         outils/qemu/examples/ubuntu-desktop.md: outils/qemu/ubuntu-desktop/index.md
         outils/qemu/examples/ubuntu-server.md: outils/qemu/ubuntu-server/index.md
@@ -377,8 +379,7 @@ plugins:
         - outils/prefect/examples/*
         - outils/python/examples/*
         - outils/terraform/examples/*
-        - outils/rust/basic-examples/*
-        - outils/rust/wkt-generator/*
+        - outils/rust/examples/*
 extra:
   # matomo integration
   analytics:

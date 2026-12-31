@@ -16,13 +16,13 @@ tags:
 cargo run 10
 
 # construire le programme
-cargo build
+cargo build --release
 ./target/release/wkt-generator
 ```
 
 ## Bonus
 
-Produire un fichier [demo-points.csv](demo-points.csv) pouvant être lu par [QGIS](../../qgis/index.md) et [GDAL - CSV](https://gdal.org/en/latest/drivers/vector/csv.html) :
+Produire un fichier [demo-points.csv](demo-points.csv) pouvant être lu par [QGIS](../../../qgis/index.md) et [GDAL - CSV](https://gdal.org/en/latest/drivers/vector/csv.html) :
 
 ```bash
 # produire un fichier pour QGIS
