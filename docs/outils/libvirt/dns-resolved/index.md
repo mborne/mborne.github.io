@@ -23,11 +23,11 @@ search:
 version: 2
 renderer: networkd
 ethernets:
-# NAT network interface (virbr0)
-enp1s0:
+  # NAT network interface (virbr0)
+  enp1s0:
     dhcp4: yes
     dhcp4-overrides:
-        use-domains: true
+      use-domains: true
 ```
 
 ## Principe
