@@ -5,6 +5,12 @@ description: Historique des principales évolutions du site, de l'inventaire ini
 
 # Historique
 
+## Clients en ligne de commande des forges
+
+> Décembre 2026
+
+* Ajout de la fiche [GitLab CLI](../outils/glab/index.md) en complément de [GitHub CLI](../outils/gh/index.md) et [Gitea CLI](../outils/tea/index.md) ([issue #102](https://github.com/mborne/mborne.github.io/issues/102))
+
 ## Métadonnées des pages inspirées d'OKF
 
 > Novembre 2026

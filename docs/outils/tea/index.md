@@ -17,7 +17,7 @@ search:
 
 Il est aussi compatible avec [Forgejo](https://forgejo.org/).
 
-C'est l'équivalent pour Gitea de [GitHub CLI (gh)](../gh/index.md).
+C'est l'équivalent pour Gitea de [GitHub CLI (gh)](../gh/index.md) et de [GitLab CLI (glab)](../glab/index.md).
 
 ## Cas d'utilisation
 
