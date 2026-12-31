@@ -27,7 +27,7 @@ Cette fiche est une tentative de synthèse de bonnes pratiques pour l'utilisatio
 * Utiliser [PHPUnit](https://phpunit.de/index.html) pour développer des tests unitaires et fonctionnels
 
 * Choisir une **convention de codage** (ex : [Symfony - Coding Standards](https://symfony.com/doc/current/contributing/code/standards.html)).
-* **Utiliser [PHP-CS-Fixer](php-cs-fixer.md)** pour respecter automatiquement cette convention de codage.
+* **Utiliser [PHP-CS-Fixer](../php-cs-fixer/index.md)** pour respecter automatiquement cette convention de codage.
 * Utiliser un outil d'**analyse statique du code** (ex : [PHPStan](https://phpstan.org/), [PHPMD](https://phpmd.org/rules/),...)
 
 * Générer des journaux applicatifs :
