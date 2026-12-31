@@ -8,12 +8,16 @@ tags:
     - Proxy sortant
 ---
 
-# TP de prise en main de Vagrant
+# Vagrant - TP de prise en main
+
+!!!warning "Box indisponible"
+
+    La box `ubuntu/focal64` utilisée dans ce TP n'est plus téléchargeable par son nom après la fermeture du registre public de HashiCorp, le 31 décembre 2026. Voir [Vagrant - Points d'attention](../index.md#points-dattention) pour désigner une box par son URL.
 
 ## Pré-requis
 
 * [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
-* [Vagrant](index.md#installation)
+* [Vagrant](../index.md#installation)
 
 Si besoin d'utiliser un proxy sortant (pas nécessaire à Géodata Paris):
 
@@ -23,14 +27,14 @@ Si besoin d'utiliser un proxy sortant (pas nécessaire à Géodata Paris):
 vagrant plugin install vagrant-proxyconf
 ```
 
-* [Configurer au besoin les variables d'environnement pour le proxy](../../devops/reseau/flux/proxy-sortant/proxy-env-vars.md)
+* [Configurer au besoin les variables d'environnement pour le proxy](../../../devops/reseau/flux/proxy-sortant/proxy-env-vars.md)
 
 ## Créer un fichier Vagrantfile
 
-Les commandes ci-après illustre la création d'un fichier [vagrant/helloworld/Vagrantfile](helloworld/Vagrantfile) :
+Les commandes ci-après illustrent la création d'un fichier [Vagrantfile](Vagrantfile) :
 
 ```bash
-# on créé un dossier pour le projet
+# on crée un dossier pour le projet
 mkdir ~/vagrant-helloworld
 # on se place dans le projet
 cd ~/vagrant-helloworld
@@ -40,7 +44,7 @@ vagrant init ubuntu/focal64
 
 ### Adapter la configuration
 
-Le fichier [Vagrantfile](helloworld/Vagrantfile) généré est commenté. Il pourra être adapté comme suit :
+Le fichier [Vagrantfile](Vagrantfile) généré est commenté. Il pourra être adapté comme suit :
 
 ```ruby
 # -*- mode: ruby -*-
@@ -106,7 +110,7 @@ vagrant up
 
 * Sous ubuntu, la plage IP correspondante devra être autorisée via le fichier `/etc/vbox/networks.conf`. S'il est absent, ajouter le contenu suivant :
 
-```
+```text
 * 192.168.50.0/24
 ```
 
