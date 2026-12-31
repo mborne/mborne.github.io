@@ -362,6 +362,7 @@ plugins:
         devops/proxy-sortant/proxy-docker.md: devops/reseau/flux/proxy-sortant/proxy-docker.md
         outils/lima-vm/index.md: outils/lima/index.md
         outils/kvm/dns-resolved.md: outils/libvirt/dns-resolved.md
+        outils/multipass/vm-dev-vscode.md: outils/multipass/devbox-vscode/index.md
   - exclude:
       glob:
         - outils/cxx/examples/*

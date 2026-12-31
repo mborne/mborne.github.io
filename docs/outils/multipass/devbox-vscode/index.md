@@ -10,15 +10,15 @@ tags:
     - Virtualisation
 ---
 
-# Multipass - création d'une VM de DEV pour VSCode en remote SSH
+# Multipass - Création d'une VM de DEV pour VSCode en remote SSH
 
-Cette fiche illustre la création avec [Multipass](index.md) d'une VM de développement `devbox`, puis son utilisation avec VSCode en remote SSH.
+Cette fiche illustre la création avec [Multipass](../index.md) d'une VM de développement `devbox`, puis son utilisation avec VSCode en remote SSH.
 
-> ⚠️ La VM n'a pas accès au GPU et, selon l'hôte, pas à KVM : voir [Multipass - Limites](index.md#limites).
+> ⚠️ La VM n'a pas accès au GPU et, selon l'hôte, pas à KVM : voir [Multipass - Points d'attention](../index.md#points-dattention).
 
 ## Pré-requis
 
-- [Multipass](index.md#systemes-supportes)
+- [Multipass](../index.md#installation)
 - [VSCode](https://code.visualstudio.com/) avec l'extension [Remote - SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh)
 - Une clé SSH (`cat ~/.ssh/id_rsa.pub`, à défaut `ssh-keygen`)
 
