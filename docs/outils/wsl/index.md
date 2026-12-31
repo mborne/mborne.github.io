@@ -141,7 +141,7 @@ wsl --unregister devbox
 * [Création d'une instance de DEV pour VSCode](devbox-vscode/index.md)
 * [Utilisation de Docker sous Windows](docker/index.md)
 * [Création d'un cluster Kubernetes local avec K3S](k3s/index.md)
-* [Utilisation de Lima (QEMU/KVM) dans WSL2](../lima/wsl2-qemu-kvm.md)
+* [Utilisation de Lima (QEMU/KVM) dans WSL2](../lima/wsl2-qemu-kvm/index.md)
 
 ## Points d'attention
 

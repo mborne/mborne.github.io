@@ -11,13 +11,13 @@ tags:
     - Windows
 ---
 
-# Lima - utilisation sous Windows avec WSL2
+# Lima - Utilisation sous Windows avec WSL2
 
-Cette fiche illustre l'installation de [Lima](index.md) dans une distribution [WSL2](../wsl/index.md) en s'appuyant sur [QEMU](../qemu/index.md) et [KVM](../kvm/index.md) (virtualisation imbriquée).
+Cette fiche illustre l'installation de [Lima](../index.md) dans une distribution [WSL2](../../wsl/index.md) en s'appuyant sur [QEMU](../../qemu/index.md) et [KVM](../../kvm/index.md) (virtualisation imbriquée).
 
 ## Pré-requis
 
-- [WSL2](../wsl/index.md#installation) avec la [virtualisation imbriquée](../wsl/index.md#virtualisation-imbriquee-kvm) (active par défaut sur Windows 11)
+- [WSL2](../../wsl/index.md#installation) avec la [virtualisation imbriquée](../../wsl/index.md#virtualisation-imbriquee-kvm) (active par défaut sur Windows 11)
 
 ## Création de l'instance WSL
 
@@ -37,7 +37,7 @@ sudo apt-get install -y jq
 
 ## Installation de QEMU/KVM
 
-Voir aussi [KVM - Pré-requis](../kvm/index.md#pre-requis) :
+Voir aussi [KVM - Pré-requis](../../kvm/index.md#pre-requis) :
 
 ```bash
 # vérification du support de KVM
@@ -65,13 +65,13 @@ wsl -d devbox
 
 ## Installation de Lima
 
-Voir [Lima - Installation](index.md#installation) :
+Voir [Lima - Installation](../index.md#installation) :
 
 ```bash
 curl -sSL https://mborne.github.io/outils/lima/install.sh | bash
 ```
 
-> NB : pour installer la dernière version disponible, utiliser `VERSION=latest` (voir [Lima - Installation](index.md#installation)).
+> NB : pour installer la dernière version disponible, utiliser `VERSION=latest` (voir [Lima - Installation](../index.md#installation)).
 
 ## Création d'une VM
 

@@ -10,17 +10,17 @@ tags:
     - Virtualisation
 ---
 
-# Lima - création d'une VM de DEV pour VSCode en remote SSH
+# Lima - Création d'une VM de DEV pour VSCode en remote SSH
 
-Cette fiche illustre la création avec [Lima](index.md) d'une VM de développement `devbox`, puis son utilisation avec VSCode en remote SSH.
+Cette fiche illustre la création avec [Lima](../index.md) d'une VM de développement `devbox`, puis son utilisation avec VSCode en remote SSH.
 
-> ⚠️ La VM n'a pas accès au GPU et, selon l'hôte, pas à KVM : voir [Lima - Limites](index.md#limites).
+> ⚠️ La VM n'a pas accès au GPU et, selon l'hôte, pas à KVM : voir [Lima - Points d'attention](../index.md#points-dattention).
 
 ## Pré-requis
 
-- [Lima](index.md#installation)
+- [Lima](../index.md#installation)
 - [VSCode](https://code.visualstudio.com/) avec l'extension [Remote - SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh)
-- La ligne suivante dans `~/.ssh/config` pour un accès SSH avec `ssh lima-<nom>` (voir [Lima - Accès SSH](index.md#acces-ssh)) :
+- La ligne suivante dans `~/.ssh/config` pour un accès SSH avec `ssh lima-<nom>` (voir [Lima - Accès SSH](../index.md#acces-ssh)) :
 
 ```text
 Include ~/.lima/*/ssh.config
