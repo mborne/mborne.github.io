@@ -14,7 +14,15 @@ tags:
 ```bash
 mkdir -p ~/debian-desktop
 cd ~/debian-desktop
-wget --no-clobber https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-13.3.0-amd64-netinst.iso
+
+# nom de l'ISO netinst de la version stable courante
+URL=https://cdimage.debian.org/debian-cd/current/amd64/iso-cd
+wget -O SHA256SUMS ${URL}/SHA256SUMS
+ISO=$(grep -oE 'debian-[0-9.]+-amd64-netinst.iso' SHA256SUMS)
+wget --no-clobber ${URL}/${ISO}
+
+# vérification de l'intégrité de l'ISO
+sha256sum --check --ignore-missing SHA256SUMS
 ```
 
 ## Création d'un disque virtuel
@@ -31,12 +39,12 @@ sudo qemu-system-x86_64 \
   -enable-kvm \
   -cpu host \
   -m 4096 \
-  -cdrom debian-13.3.0-amd64-netinst.iso \
+  -cdrom ${ISO} \
   -hda disk.qcow2 \
   -boot d
 ```
 
-## Démarrage suivants
+## Démarrages suivants
 
 ```bash
 sudo qemu-system-x86_64 \

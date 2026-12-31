@@ -363,6 +363,9 @@ plugins:
         outils/lima-vm/index.md: outils/lima/index.md
         outils/kvm/dns-resolved.md: outils/libvirt/dns-resolved/index.md
         outils/multipass/vm-dev-vscode.md: outils/multipass/devbox-vscode/index.md
+        outils/qemu/examples/debian-desktop.md: outils/qemu/debian-desktop/index.md
+        outils/qemu/examples/ubuntu-desktop.md: outils/qemu/ubuntu-desktop/index.md
+        outils/qemu/examples/ubuntu-server.md: outils/qemu/ubuntu-server/index.md
   - exclude:
       glob:
         - outils/cxx/examples/*

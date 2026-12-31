@@ -15,6 +15,13 @@ search:
 
 [QEMU](https://www.qemu.org/) est un émulateur et un hyperviseur de type 2 qui exécute des machines virtuelles complètes (CPU, mémoire, disques, réseau, affichage).
 
+## Cas d'utilisation
+
+- Exécution d'un système d'exploitation dans une **VM**, avec une maîtrise fine du matériel virtuel (CPU, disques, réseau)
+- Exécution ou test de programmes pour une **autre architecture** (ARM, RISC-V...)
+- Création, conversion et redimensionnement de **disques virtuels** avec `qemu-img`
+- Test d'une **image d'OS**, d'une ISO d'installation ou d'un [noyau Linux](../linux/noyau/compilation.md)
+
 ## Points clés
 
 - **Émulation ou virtualisation accélérée** : sans accélérateur, QEMU émule le CPU en logiciel (TCG, *Tiny Code Generator*), ce qui permet d'exécuter une autre architecture (ARM, RISC-V...) mais reste lent. Avec [KVM](../kvm/index.md) (`-accel kvm` ou `-enable-kvm`), le code de l'invité s'exécute directement sur le CPU de l'hôte (même architecture).
@@ -119,7 +126,7 @@ qemu-system-x86_64 \
     | `-nographic`                               | Pas de fenêtre, console série dans le terminal (`Ctrl-a x` pour quitter QEMU)            |
     | `-snapshot`                                | Les écritures sur les disques sont perdues à l'arrêt                                     |
 
-> NB : le réseau `user` ne répond pas au `ping` (ICMP) et l'invité n'est pas joignable depuis l'hôte sans `hostfwd`. Pour une VM joignable sur le réseau, utiliser un bridge (voir [exemple ubuntu-server](examples/ubuntu-server.md#demarrer-avec-un-bridge)).
+> NB : le réseau `user` ne répond pas au `ping` (ICMP) et l'invité n'est pas joignable depuis l'hôte sans `hostfwd`. Pour une VM joignable sur le réseau, utiliser un bridge (voir [Démarrer avec un bridge](ubuntu-server/index.md#demarrer-avec-un-bridge)).
 
 ### Arrêt d'une VM
 
@@ -145,17 +152,27 @@ Avec `-nographic`, QEMU n'ouvre pas de fenêtre : la console série de l'invité
 | `Ctrl-a h` | Afficher l'aide                                                 |
 | `Ctrl-a a` | Envoyer `Ctrl-a` à l'invité (ex : début de ligne dans le shell) |
 
-## Cas d'utilisation
+### Création d'une VM Ubuntu Server avec un script
 
-- [Création d'une VM Ubuntu Desktop](examples/ubuntu-desktop.md)
-- [Création d'une VM Debian Desktop](examples/debian-desktop.md)
-- [Création d'une VM Ubuntu Server avec cloud-init](examples/ubuntu-server.md) (démarche pas à pas)
-- [qemu/create-ubuntu-server.sh](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/qemu/create-ubuntu-server.sh) prépare une VM Ubuntu Server à partir d'une image cloud (disque basé sur l'image, configuration [cloud-init](../cloud-init/index.md)) et génère son script de démarrage :
+Le script [qemu/create-ubuntu-server.sh](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/qemu/create-ubuntu-server.sh) prépare une VM Ubuntu Server à partir d'une image cloud (disque basé sur l'image, configuration [cloud-init](../cloud-init/index.md)) et génère son script de démarrage :
 
 ```bash
 curl -sS https://mborne.github.io/outils/qemu/create-ubuntu-server.sh | UBUNTU_PASSWORD=ChangeIt VM_NAME=ubuntu-server bash
 bash ~/qemu/ubuntu-server/start.sh
 ```
+
+### Guides
+
+- [Création d'une VM Ubuntu Desktop](ubuntu-desktop/index.md)
+- [Création d'une VM Debian Desktop](debian-desktop/index.md)
+- [Création d'une VM Ubuntu Server avec cloud-init](ubuntu-server/index.md) (démarche pas à pas)
+
+## Points d'attention
+
+- **Performances** : sans accès à `/dev/kvm`, la VM est émulée et très lente. Vérifier les droits de l'utilisateur (voir [KVM - Installation](../kvm/index.md#installation)).
+- **Arrêt brutal** : fermer QEMU (`Ctrl-a x`, `quit`) équivaut à une coupure de courant et peut corrompre le disque (voir [Arrêt d'une VM](#arret-dune-vm)).
+- **Images de base** : modifier ou supprimer une image de base rend inutilisables les disques qui s'appuient dessus (voir [Images de base](#images-de-base-backing-file)).
+- **Réseau** : avec le réseau `user`, l'invité n'est pas joignable depuis l'hôte sans redirection de port.
 
 ## Ressources
 

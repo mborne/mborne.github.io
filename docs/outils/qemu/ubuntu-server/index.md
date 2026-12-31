@@ -7,7 +7,7 @@ tags:
     - Virtualisation
 ---
 
-# QEMU - création d'une VM ubuntu server avec cloudinit
+# QEMU - Création d'une VM Ubuntu Server avec cloud-init
 
 > Adapté à partir de [documentation.ubuntu.com - Launch QCOW images using QEMU](https://documentation.ubuntu.com/public-images/public-images-how-to/launch-qcow-with-qemu/)
 
@@ -130,7 +130,7 @@ allow br0
 * Démarrer la VM
 
 ```bash
-# Générer une addresse MAC
+# Générer une adresse MAC
 MAC="52:54:00:$(openssl rand -hex 3 | sed 's/\(..\)/\1:/g; s/:$//')"
 echo "Generated MAC: $MAC"
 
@@ -141,5 +141,5 @@ sudo qemu-system-x86_64  \
   -nographic \
   -drive if=virtio,format=qcow2,file=os.img \
   -drive if=virtio,format=raw,file=seed.img \
-  -nic bridge,br=docker0,model=virtio,mac=$MAC
+  -nic bridge,br=br0,model=virtio,mac=$MAC
 ```
