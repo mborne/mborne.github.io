@@ -1,6 +1,8 @@
 ---
 type: Outil
 description: Création d'environnements Python isolés, illustrée par l'installation de Jupyter dans un environnement virtuel.
+generated:
+    by: claude-code/claude-opus-5-6
 tags:
     - Outil
     - Programmation
@@ -11,6 +13,11 @@ tags:
 # virtualenv
 
 [virtualenv](https://virtualenv.pypa.io/en/latest/index.html) est un outil permettant de créer des environnements Python isolés.
+
+## Cas d'utilisation
+
+* Isolation des dépendances de chaque **projet Python**, sans modifier le Python du système
+* Installation d'un **outil Python** dans un dossier dédié, facile à supprimer
 
 ## Installation
 
@@ -24,7 +31,7 @@ Par exemple, pour installer [jupyter](https://jupyter.org/) :
 
 ```bash
 # création d'un environnement virtuel
-python -m venv ~/jupyter-venv
+virtualenv ~/jupyter-venv
 # activation de l'environnement virtuel
 source ~/jupyter-venv/bin/activate
 
@@ -32,7 +39,7 @@ source ~/jupyter-venv/bin/activate
 pip install jupyter
 
 # démarrage notebook (ouvrir l'URL qui s'affiche)
-jupyter-notebook python/examples/jupyter-helloworld/
+jupyter-notebook python/examples/jupyter-examples/
 
 # désactivation de l'environnement virtuel
 deactivate

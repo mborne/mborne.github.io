@@ -14,7 +14,7 @@ search:
 
 # uv
 
-[uv](https://docs.astral.sh/uv/) (Astral) est un gestionnaire de projets et de dépendances [Python](../python/index.md) écrit en Rust. Il remplace en un seul binaire **pip**, **[virtualenv](../python/virtualenv.md)**, **pip-tools**, **pipx** et **pyenv** (pour les versions de Python des projets).
+[uv](https://docs.astral.sh/uv/) (Astral) est un gestionnaire de projets et de dépendances [Python](../python/index.md) écrit en Rust. Il remplace en un seul binaire **pip**, **[virtualenv](../virtualenv/index.md)**, **pip-tools**, **pipx** et **pyenv** (pour les versions de Python des projets).
 
 Il est utilisé pour construire ce site (`uv sync --locked` puis `uv run zensical build`).
 
