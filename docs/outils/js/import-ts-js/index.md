@@ -7,7 +7,7 @@ tags:
     - JavaScript
 ---
 
-# TypeScript et NodeJS - La blague de la gestion des extensions
+# TypeScript - La blague de la gestion des extensions
 
 ## Problème
 
@@ -22,13 +22,13 @@ Pour utiliser dans `src/main.ts` une fonction `hello()` exportée dans `src/util
  * - tsc n'ajoute pas l'extension .js
  * - nodejs ne résout pas si l'extension n'est pas spécifiée.
  */
-// import {hello} from 'utils'
+// import {hello} from './utils'
 
 /*
  * C'est moche mais "node dist/main.js" fonctionne
  * après transpilation avec tsc :
  */
-import {hello} from 'utils.js'
+import {hello} from './utils.js'
 hello();
 ```
 
