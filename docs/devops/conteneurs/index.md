@@ -22,7 +22,7 @@ Les conteneurs sont devenus le livrable de référence des applications et la br
 ## Les outils
 
 * [Docker](../../outils/docker/index.md)
-* [Docker Compose](../../outils/docker/docker-compose.md) : description d'une pile de conteneurs
+* [Docker Compose](../../outils/docker/docker-compose/index.md) : description d'une pile de conteneurs
 * [Kubernetes](../../outils/kubernetes/index.md)
 * [kubectl](../../outils/kubectl/index.md) : gestion d'un cluster Kubernetes
 * [Helm](../../outils/helm/index.md) : déploiement d'applications sur Kubernetes

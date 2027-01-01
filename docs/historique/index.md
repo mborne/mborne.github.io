@@ -5,6 +5,14 @@ description: Historique des principales évolutions du site, de l'inventaire ini
 
 # Historique
 
+## Structure commune des fiches outils
+
+> Janvier 2027
+
+* Même structure pour les fiches d'[outils](../outils/index.md) et de langages, décrite dans les [conventions](../conventions/index.md) ([issue #107](https://github.com/mborne/mborne.github.io/issues/107))
+* Pages complémentaires et exemples rangés dans des sous-dossiers, avec des redirections depuis les anciennes URL
+* Ajout des fiches [Google Cloud CLI](../outils/gcloud/index.md), [Visual Studio Code](../outils/vscode/index.md) et [virtualenv](../outils/virtualenv/index.md)
+
 ## Clients en ligne de commande des forges
 
 > Décembre 2026
@@ -36,8 +44,8 @@ description: Historique des principales évolutions du site, de l'inventaire ini
 * [Virtualisation](../devops/virtualisation/index.md) : focus poste de travail, distinction hyperviseurs / gestionnaires de VM ([issue #74](https://github.com/mborne/mborne.github.io/issues/74))
 * Ajout de la fiche [Multipass](../outils/multipass/index.md) avec ses limites (pas de GPU, KVM imbriqué)
 * [WSL](../outils/wsl/index.md) : principales commandes, limites d'isolation et cas d'utilisation (Docker, K3S)
-* Sandboxing d'agent IA : création d'une VM / instance de DEV pour VSCode avec [Multipass](../outils/multipass/vm-dev-vscode.md), [Lima](../outils/lima/devbox-vscode.md) ([issue #87](https://github.com/mborne/mborne.github.io/issues/87)) et [WSL](../outils/wsl/devbox-vscode.md)
-* [Lima - utilisation sous Windows avec WSL2](../outils/lima/wsl2-qemu-kvm.md) (QEMU/KVM avec virtualisation imbriquée) ([issue #85](https://github.com/mborne/mborne.github.io/issues/85))
+* Sandboxing d'agent IA : création d'une VM / instance de DEV pour VSCode avec [Multipass](../outils/multipass/devbox-vscode/index.md), [Lima](../outils/lima/devbox-vscode/index.md) ([issue #87](https://github.com/mborne/mborne.github.io/issues/87)) et [WSL](../outils/wsl/devbox-vscode/index.md)
+* [Lima - Utilisation sous Windows avec WSL2](../outils/lima/wsl2-qemu-kvm/index.md) (QEMU/KVM avec virtualisation imbriquée) ([issue #85](https://github.com/mborne/mborne.github.io/issues/85))
 * Fiche [QEMU](../outils/qemu/index.md) complète et distincte de [KVM](../outils/kvm/index.md) (émulation / accélération, `qemu-system-x86_64`, gestion des disques), création de VM déplacée dans [libvirt](../outils/libvirt/index.md) ([issue #90](https://github.com/mborne/mborne.github.io/issues/90))
 * Initialisation d'une fiche sur [microsandbox](../outils/microsandbox/index.md) (utilisé par [etalab-ia/codebox](https://github.com/etalab-ia/codebox)) ([PR #94](https://github.com/mborne/mborne.github.io/pull/94))
 

@@ -1,6 +1,8 @@
 ---
 type: Langage de programmation
 description: "Langage Go, de plus en plus présent dans l'outillage DevOps : motivation, installation et ressources pour l'apprendre."
+generated:
+    by: claude-code/claude-opus-5-6
 tags:
     - Langage de programmation
     - Programmation
@@ -11,9 +13,12 @@ search:
 
 # Go
 
-!!!info "Motivation"
-    Le langage Go est de plus en plus utilisé dans le monde "DevOps" (docker, terraform,...) et il commence à être utilisé en géomatique (ex : [pg_featureserv](https://github.com/CrunchyData/pg_featureserv)).
-    Il est donc tentant de prendre un peu de temps pour l'apprendre sérieusement...
+[Go](https://go.dev/) est un langage compilé à typage statique, qui produit un binaire natif.
+
+## Points clés
+
+* Go est de plus en plus utilisé dans le monde « DevOps » ([Docker](../docker/index.md), [Terraform](../terraform/index.md)...).
+* Il commence à être utilisé en géomatique (ex : [pg_featureserv](https://github.com/CrunchyData/pg_featureserv)).
 
 ## Installation
 

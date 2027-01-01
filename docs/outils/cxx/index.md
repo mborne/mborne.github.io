@@ -1,6 +1,8 @@
 ---
 type: Langage de programmation
 description: "Notes sur le langage C++ : construction avec CMake et Conan, bibliothèques Boost, algèbre linéaire, données spatiales (GDAL, GEOS, CGAL) et ressources."
+generated:
+    by: claude-code/claude-opus-5-6
 tags:
     - Langage de programmation
     - Programmation
@@ -13,12 +15,14 @@ search:
 
 C++ est un langage de bas niveau qui produit un binaire natif qui s’exécute directement sur l’OS, sans interpréteur ni machine virtuelle.
 
-## Construction
+## Gestion des dépendances
 
 * [cmake](https://cmake.org/) simplifie la gestion des dépendances et la construction cross-platforme.
-* [conan](https://conan.io/) apporte à C++ un gestionnaire de dépendance de même niveau que pip pour Python ou npm pour JavaScript.
+* [conan](https://conan.io/) apporte à C++ un gestionnaire de dépendances de même niveau que pip pour Python ou npm pour JavaScript.
 
-## Utilitaires
+## Bibliothèques
+
+### Utilitaires
 
 Voir [www.boost.org - Library Documentation](https://www.boost.org/doc/libs/1_87_0/?view=condensed) :
 
@@ -35,30 +39,31 @@ Voir [www.boost.org - Library Documentation](https://www.boost.org/doc/libs/1_87
 * [boost-python](https://www.boost.org/doc/libs/1_87_0/libs/python/doc/html/tutorial/index.html)
     * [examples/boost-python-helloworld/README.md](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/cxx/examples/boost-python-helloworld/README.md)
 
-## Traitement de graphe
+### Traitement de graphe
 
 * [boost-graph](http://www.boost.org/doc/libs/1_87_0/libs/graph/doc/index.html)
     * [examples/boost-examples/boost-graph-helloworld.cpp](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/cxx/examples/boost-examples/boost-graph-helloworld.cpp)
     * [github.com - mborne/graph-experiments](https://github.com/mborne/graph-experiments#readme) : expérimentation `boost::graph` avec [OGRFeature (GDAL)](https://gdal.org/en/stable/doxygen/classOGRFeature.html) en vertex et edge.
 
-## Algèbre linéaire
+### Algèbre linéaire
 
 * [boost-ublas](http://www.boost.org/doc/libs/1_87_0/libs/numeric/ublas/doc/index.html)
     * [examples/boost-examples/boost-ublas-gmp.cpp](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/cxx/examples/boost-examples/boost-ublas-gmp.cpp)
-    * [examples/boost-examples/boost-ublas-gmp.cpp](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/cxx/examples/boost-examples/boost-ublas-gmp.cpp)
+    * [examples/boost-examples/boost-ublas-projection.cpp](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/cxx/examples/boost-examples/boost-ublas-projection.cpp)
 * [Eigen](https://libeigen.gitlab.io/)
     * [examples/eigen-sparse-solve/main.cpp](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/cxx/examples/eigen-sparse-solve/main.cpp)
 
-## Bibliothèques pour les données spatiales
+### Données spatiales
 
-* [GDAL](http://www.gdal.org/) est un bibliothèque d'abstraction sur les données géographiques (image et vecteur) supportant de nombreux formats et de nombreux systèmes.
+* [GDAL](http://www.gdal.org/) est une bibliothèque d'abstraction sur les données géographiques (image et vecteur) supportant de nombreux formats et de nombreux systèmes.
+* [CGAL](https://www.cgal.org/) est une bibliothèque de géométrie algorithmique.
     * [examples/cgal-helloworld/main.cpp](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/cxx/examples/cgal-helloworld/main.cpp)
 * [GEOS](https://trac.osgeo.org/geos/) est une bibliothèque de calcul géométrique utilisée par PostGIS (c'est un portage de [JTS (Java Topology Suite)](https://github.com/locationtech/jts#jts-topology-suite) en C++)
 * [GMP - The GNU Multiple Precision Arithmetic Library](https://gmplib.org/)
     * [examples/gmpxx-bench-sum/main.cpp](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/cxx/examples/gmpxx-bench-sum/main.cpp)
     * [examples/gmpxx-helloworld/main.cpp](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/cxx/examples/gmpxx-helloworld/main.cpp)
 
-## Autres
+### Autres
 
 * [OpenCV](https://opencv.org/) est une bibliothèque de traitement d'image.
 * [OpenSceneGraph](http://www.openscenegraph.org/) est une bibliothèque de rendu 3D.
@@ -66,7 +71,7 @@ Voir [www.boost.org - Library Documentation](https://www.boost.org/doc/libs/1_87
 * [Qt](https://www.qt.io/) est un framework de développement d'application graphique portable.
 * [STXXL](http://stxxl.org/) est une **implémentation de la STL pour les gros jeux de données** (stockage dans des fichiers).
 
-## Anciens travaux
+## Exemples
 
 * [mborne/graph-experiments](https://github.com/mborne/graph-experiments) - Expérimentation du traitement des graphes routiers avec boost::graph et GDAL / OGR (2019, **archivé**)
 * [mborne/dll2def](https://github.com/mborne/dll2def) - Convertir .dll en .def pour construire GMP et MPFR sur Windows (2014, **archivé**)

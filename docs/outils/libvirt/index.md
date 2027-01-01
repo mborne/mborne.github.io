@@ -19,6 +19,13 @@ libvirt est une bibliothèque C et un démon (libvirtd / virtd) qui fournit :
 - Des outils en ligne de commande (`virsh`, `virt-install`, `virt-manager`),
 - Une gestion centralisée des VM (stockage, réseau, snapshots, etc.).
 
+## Cas d'utilisation
+
+- Création et administration de **VM Linux** sur un poste ou un serveur, en ligne de commande ou avec une interface graphique
+- Création **scriptée** de VM à partir d'images cloud et de [cloud-init](../cloud-init/index.md)
+- Mise en place de **réseaux virtuels** entre VM (NAT, bridge, DHCP et DNS intégrés)
+- Fournisseur de VM pour d'autres outils (ex : [Vagrant](../vagrant/index.md))
+
 ## Installation
 
 Le script [libvirt/install.sh](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/libvirt/install.sh) installe la base libvirt ainsi que les outils utiles pour gérer des VM localement ([QEMU](../qemu/index.md) via `qemu-kvm`, `virt-install`...) et ajoute l'utilisateur aux groupes `libvirt` et `kvm` :
@@ -28,6 +35,8 @@ curl -sS https://mborne.github.io/outils/libvirt/install.sh | bash
 ```
 
 ## Utilisation
+
+### Commandes courantes
 
 ```bash
 # lister les machines virtuelles
@@ -40,7 +49,7 @@ virsh net-list
 virt-manager &
 ```
 
-## Création d'une VM
+### Création d'une VM
 
 !!! warning "ATTENTION"
     - genisoimage et mkpasswd sont installés s'ils sont absents
@@ -74,9 +83,15 @@ virsh undefine node-1
 rm -rf /var/lib/libvirt/disks/node-1.*
 ```
 
-## Aller plus loin
+### Guides
 
-- [libvirt - Configuration de la résolution de nom](dns-resolved.md)
+- [libvirt - Configuration de la résolution de nom](dns-resolved/index.md)
+
+## Points d'attention
+
+- **Création d'un réseau local** : le réseau `default` crée sur l'hôte un bridge `virbr0` (`192.168.122.0/24`, NAT, DHCP et DNS avec `dnsmasq`), qui peut entrer en conflit avec un réseau existant. La plage se modifie avec `sudo virsh net-edit default`.
+- **Groupe `libvirt`** : ses membres pilotent le démon système (`qemu:///system`) sans mot de passe, ce qui équivaut à un accès `root` sur l'hôte.
+- **Prise en compte des groupes** : après l'installation, se reconnecter pour que l'ajout aux groupes `libvirt` et `kvm` soit effectif.
 
 ## Ressources
 

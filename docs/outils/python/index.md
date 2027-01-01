@@ -1,6 +1,8 @@
 ---
 type: Langage de programmation
 description: "Langage de programmation : gestion des dépendances et des environnements, bibliothèques de calcul, données spatiales, cartographie, machine learning et prototypage."
+generated:
+    by: claude-code/claude-opus-5-6
 tags:
     - Langage de programmation
     - Programmation
@@ -12,22 +14,22 @@ search:
 
 # Python
 
+[Python](https://www.python.org/) est un langage interprété à typage dynamique, très utilisé pour le calcul scientifique, le traitement de données, l'IA et l'automatisation.
+
 ## Gestion des dépendances
 
 * [pip](https://packaging.python.org/tutorials/installing-packages/)
 * [PyPI](https://pypi.org/)
 
-## Gestionnaires d'environnements
+Pour isoler les dépendances de chaque projet :
 
 * [uv](../uv/index.md)
-* [virtualenv](virtualenv.md)
+* [virtualenv](../virtualenv/index.md)
 * [conda](../conda/index.md)
 
-## Maintenance
+## Bibliothèques
 
-* [devguide.python.org - Status of Python versions](https://devguide.python.org/versions/)
-
-## Calcul et le traitement d'image
+### Calcul et traitement d'image
 
 * [NumPy](https://numpy.org/)
     * [www.dataquest.io - NumPy Cheat Sheet](https://www.dataquest.io/cheat-sheet/numpy-cheat-sheet/)
@@ -44,7 +46,7 @@ search:
     * [examples/opencv-calibration](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/python/examples/opencv-calibration)
 * [Pandas](https://pandas.pydata.org/docs/index.html) lecture et traitement de données
 
-## Données spatiales
+### Données spatiales
 
 * [OWSLib](https://owslib.readthedocs.io/en/latest/) pour accès aux **services OGC (WFS, WMS,...)**
     * [examples/owslib/wfs-gpf-filtering.py](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/python/examples/owslib/wfs-gpf-filtering.py)
@@ -54,7 +56,7 @@ search:
 * [GDAL](https://pypi.org/project/GDAL/) est un binding de la bibliothèque GDAL/OGR (version "roots" des autres bibliothèques)
 * [pyproj](http://pyproj4.github.io/pyproj/stable/) offre des fonctionnalités de transformations de coordonnées (binding PROJ4 pour Python).
 
-## Rendu cartographique
+### Rendu cartographique
 
 * [Folium](https://python-visualization.github.io/folium/quickstart.html#Getting-Started) assure le **rendu des données cartographiques** en générant une carte Leaflet.
 * [Descartes](https://pypi.org/project/descartes/) assure le **rendu des géométries** à l'aide de [matplotlib](https://matplotlib.org/).
@@ -63,13 +65,13 @@ search:
 
 * [langchain-python](https://python.langchain.com/docs/tutorials/): Framework pour le développement d'application s'appuyant sur des grands modèles de langage (LLMs) avec **appel d'outil**, **RAG**, **mémoire des conversations**,...
 
-## Optimisation et machine learning
+### Optimisation et machine learning
 
 * [pytorch](https://pytorch.org/)
 * [scikit-learn](https://scikit-learn.org/stable/)
 * [tensorflow](https://www.tensorflow.org/)
 
-## Prototypage
+### Prototypage
 
 * [jupyter](https://jupyter.org/)
     * [Project Jupyter Documentation](https://docs.jupyter.org/en/latest/)
@@ -78,9 +80,14 @@ search:
     * [gradio - Documentation](https://www.gradio.app/docs)
     * [gradio - Playground](https://www.gradio.app/playground)
 
-## Expérimentations
+## Exemples
 
 * [mborne/py-experiments](https://github.com/mborne/py-experiments#readme) - quelques notebooks jupyter avec des tests numpy, pytorch, matplotlib (optimisation, réseaux de neurones, géométrie algorithmique, services de la Géoplateforme,...)
+
+## Points d'attention
+
+* **Versions maintenues** : voir [devguide.python.org - Status of Python versions](https://devguide.python.org/versions/).
+* **Python du système** : ne pas y installer de dépendances avec `pip`, utiliser un environnement dédié à chaque projet.
 
 ## Ressources
 

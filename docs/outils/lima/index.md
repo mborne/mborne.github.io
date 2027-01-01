@@ -11,9 +11,15 @@ search:
     boost: 2
 ---
 
-# Lima VM
+# Lima
 
 [Lima](https://lima-vm.io/) permet d'exécuter des machines virtuelles Linux locales de manière légère, avec une expérience orientée ligne de commande.
+
+## Cas d'utilisation
+
+- Création d'une VM de **développement** isolée du poste de travail, utilisable avec VSCode en remote SSH
+- Exécution d'un **agent IA** dans un environnement cloisonné, sans accès aux fichiers de l'hôte
+- Test d'une installation sur **différentes distributions** Linux avec des VM jetables
 
 ## Points clés
 
@@ -22,15 +28,17 @@ search:
 - Accès SSH transparent (`ssh lima-<nom>`) grâce à une configuration SSH générée pour chaque VM (voir [Accès SSH](#acces-ssh)).
 - Partage de fichiers entre l'hôte et la VM (montage du home de l'hôte en lecture seule par défaut, `limactl copy`).
 
+## Installation
+
 ### Systèmes supportés
 
 > Voir aussi [lima-vm.io - VM types](https://lima-vm.io/docs/config/vmtype/)
 
 - Linux : [QEMU](../qemu/index.md) avec [KVM](../kvm/index.md)
-- Windows : [WSL2 avec virtualisation imbriquée](../wsl/index.md#virtualisation-imbriquee-kvm) (voir [Lima - utilisation sous Windows avec WSL2](wsl2-qemu-kvm.md))
+- Windows : [WSL2 avec virtualisation imbriquée](../wsl/index.md#virtualisation-imbriquee-kvm) (voir [Lima - Utilisation sous Windows avec WSL2](wsl2-qemu-kvm/index.md))
 - MacOS
 
-## Installation
+### Installation du binaire
 
 - [lima-vm.io - installation](https://lima-vm.io/docs/installation/)
 - [lima/install.sh](https://github.com/mborne/mborne.github.io/blob/main/docs/outils/lima/install.sh) reprend l'approche d'installation à partir du binaire (Linux x86_64 ou aarch64) avec vérification de l'archive (`SHA256SUMS`). Il affiche la dernière version disponible et installe par défaut une version figée :
@@ -50,7 +58,70 @@ limactl create --list-templates
 limactl info
 ```
 
-## Principales commandes
+## Configuration
+
+### Personnalisation
+
+Le fichier `~/.lima/_config/default.yaml` permet de personnaliser toutes les VM (voir modèle [github.com - lima-vm/lima - templates/default.yaml](https://github.com/lima-vm/lima/blob/master/templates/default.yaml))
+
+#### Support d'un proxy d'entreprise
+
+Il est possible de configurer les variables d'environnement et apt comme suit :
+
+```yaml
+env:
+  HTTP_PROXY: "http://proxy:3128"
+  HTTPS_PROXY: "http://proxy:3128"
+  NO_PROXY: "localhost,127.0.0.1"
+  NODE_USE_ENV_PROXY: '1'
+
+provision:
+  - mode: system
+    script: |
+      #!/bin/sh
+      cat > /etc/apt/apt.conf.d/90proxy <<'EOF'
+      Acquire::http::Proxy "http://proxy:3128";
+      Acquire::https::Proxy "http://proxy:3128";
+      EOF
+```
+
+### Montages
+
+Par défaut, le home de l'hôte est monté **en lecture seule** au même chemin dans la VM (`/tmp/lima` n'est plus monté depuis la v2.0). Les options de `limactl create` / `limactl start` permettent d'ajuster ce comportement :
+
+| Option                       | Effet                                                                 |
+| ---------------------------- | --------------------------------------------------------------------- |
+| `--mount <dossier>[:w]`      | Ajoute un montage (`:w` pour l'accès en écriture)                     |
+| `--mount-only <dossier>[:w]` | Remplace les montages par défaut (ex : `--mount-only $HOME/devbox:w`) |
+| `--mount-none`               | Supprime tous les montages (isolation de la VM vis-à-vis de l'hôte)   |
+| `--mount-writable`           | Rend tous les montages accessibles en écriture                        |
+
+Le type de montage par défaut est `9p` avec `qemu` et `virtiofs` avec `vz` (voir [lima-vm.io - Filesystem mounts](https://lima-vm.io/docs/config/mount/)).
+
+!!! warning "Montages `9p` en écriture : fichiers vidés"
+    Avec un montage `9p` accessible en écriture (défaut avec `qemu`, en mode `cache: mmap`), des fichiers écrits depuis la VM se sont retrouvés vides (0 octet), en particulier lors des écritures « fichier temporaire puis renommage » :
+
+    - `sed -i` a vidé des fichiers suivis par git, parfois jusque dans un commit ;
+    - des objets git (`.git/objects/...`) vides ont fait échouer un `git push` (`object file ... is empty`).
+
+    En attendant une configuration fiable (voir [mborne.github.io#111](https://github.com/mborne/mborne.github.io/issues/111)) :
+
+    - préférer travailler dans le disque de la VM (`--mount-none`, voir [Création d'une VM de DEV pour VSCode en remote SSH](devbox-vscode/index.md)) ;
+    - à défaut, éviter `sed -i` sur les dossiers montés et rechercher les fichiers vides avant de pousser (`git ls-tree -r -l HEAD | awk '$4==0'`).
+
+### Accès SSH
+
+Lima génère pour chaque VM un fichier `~/.lima/<nom>/ssh.config` (clé SSH dédiée, `StrictHostKeyChecking=yes`). En ajoutant la ligne suivante dans `~/.ssh/config` :
+
+```text
+Include ~/.lima/*/ssh.config
+```
+
+... les VM sont accessibles en SSH avec `ssh lima-<nom>`, ce qui est notamment utile avec VSCode en remote SSH.
+
+Dans la VM, l'utilisateur porte par défaut le même nom que sur l'hôte et son home est `/home/<user>.guest` (`/home/<user>.linux` avant la v2.1).
+
+## Utilisation
 
 Les liens pointent vers la [référence de la ligne de commande](https://lima-vm.io/docs/reference/) :
 
@@ -72,73 +143,16 @@ Sans option, une VM dispose de `min(4, nombre de CPU de l'hôte)` CPU, de `min(4
 
 Lors du premier `limactl start` sans nom, Lima propose de créer la VM `default` à partir du template `default` (Ubuntu).
 
-## Montages
+### Guides
 
-Par défaut, le home de l'hôte est monté **en lecture seule** au même chemin dans la VM (`/tmp/lima` n'est plus monté depuis la v2.0). Les options de `limactl create` / `limactl start` permettent d'ajuster ce comportement :
+- [Utilisation sous Windows avec WSL2](wsl2-qemu-kvm/index.md)
+- [Création d'une VM de DEV pour VSCode en remote SSH](devbox-vscode/index.md)
 
-| Option                       | Effet                                                                 |
-| ---------------------------- | --------------------------------------------------------------------- |
-| `--mount <dossier>[:w]`      | Ajoute un montage (`:w` pour l'accès en écriture)                     |
-| `--mount-only <dossier>[:w]` | Remplace les montages par défaut (ex : `--mount-only $HOME/devbox:w`) |
-| `--mount-none`               | Supprime tous les montages (isolation de la VM vis-à-vis de l'hôte)   |
-| `--mount-writable`           | Rend tous les montages accessibles en écriture                        |
+## Points d'attention
 
-Le type de montage par défaut est `9p` avec `qemu` et `virtiofs` avec `vz` (voir [lima-vm.io - Filesystem mounts](https://lima-vm.io/docs/config/mount/)).
+### Montages `9p` en écriture
 
-!!! warning "Montages `9p` en écriture : fichiers vidés"
-    Avec un montage `9p` accessible en écriture (défaut avec `qemu`, en mode `cache: mmap`), des fichiers écrits depuis la VM se sont retrouvés vides (0 octet), en particulier lors des écritures « fichier temporaire puis renommage » :
-
-    - `sed -i` a vidé des fichiers suivis par git, parfois jusque dans un commit ;
-    - des objets git (`.git/objects/...`) vides ont fait échouer un `git push` (`object file ... is empty`).
-
-    En attendant une configuration fiable (voir [mborne.github.io#111](https://github.com/mborne/mborne.github.io/issues/111)) :
-
-    - préférer travailler dans le disque de la VM (`--mount-none`, voir [Création d'une VM de DEV pour VSCode en remote SSH](devbox-vscode.md)) ;
-    - à défaut, éviter `sed -i` sur les dossiers montés et rechercher les fichiers vides avant de pousser (`git ls-tree -r -l HEAD | awk '$4==0'`).
-
-## Accès SSH
-
-Lima génère pour chaque VM un fichier `~/.lima/<nom>/ssh.config` (clé SSH dédiée, `StrictHostKeyChecking=yes`). En ajoutant la ligne suivante dans `~/.ssh/config` :
-
-```text
-Include ~/.lima/*/ssh.config
-```
-
-... les VM sont accessibles en SSH avec `ssh lima-<nom>`, ce qui est notamment utile avec VSCode en remote SSH.
-
-Dans la VM, l'utilisateur porte par défaut le même nom que sur l'hôte et son home est `/home/<user>.guest` (`/home/<user>.linux` avant la v2.1).
-
-## Personnalisation
-
-Le fichier `~/.lima/_config/default.yaml` permet de personnaliser toutes les VM (voir modèle [github.com - lima-vm/lima - templates/default.yaml](https://github.com/lima-vm/lima/blob/master/templates/default.yaml))
-
-### Support d'un proxy d'entreprise
-
-Il est possible de configurer les variables d'environnement et apt comme suit :
-
-```yaml
-env:
-  HTTP_PROXY: "http://proxy:3128"
-  HTTPS_PROXY: "http://proxy:3128"
-  NO_PROXY: "localhost,127.0.0.1"
-  NODE_USE_ENV_PROXY: '1'
-
-provision:
-  - mode: system
-    script: |
-      #!/bin/sh
-      cat > /etc/apt/apt.conf.d/90proxy <<'EOF'
-      Acquire::http::Proxy "http://proxy:3128";
-      Acquire::https::Proxy "http://proxy:3128";
-      EOF
-```
-
-## Cas d'utilisation
-
-- [Utilisation sous Windows avec WSL2](wsl2-qemu-kvm.md)
-- [Création d'une VM de DEV pour VSCode en remote SSH](devbox-vscode.md)
-
-## Limites
+Avec le driver `qemu`, des fichiers écrits depuis la VM dans un dossier monté peuvent se retrouver vides : voir [Montages](#montages).
 
 ### GPU limité au driver krunkit
 

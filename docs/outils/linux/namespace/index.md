@@ -8,7 +8,7 @@ tags:
     - Conteneurs
 ---
 
-# Les namespaces Linux
+# Linux - Les namespaces
 
 Les namespaces permettent d'isoler des aspects du système (réseau, système de fichier,...) pour créer des environnements indépendants. Ils sont à la base des conteneurs (Docker, LXC, etc.).
 
@@ -32,7 +32,7 @@ Les namespaces permettent d'isoler des aspects du système (réseau, système de
 * [ip netns](https://manpages.ubuntu.com/manpages/trusty//man8/ip-netns.8.html) : gérer les namespaces réseaux
 * [nsenter](https://manpages.ubuntu.com/manpages/noble/en/man1/nsenter.1.html) : démarrer un programme dans un namespace existant
 
-## Docker et les namespace Linux
+## Docker et les namespaces Linux
 
 L'exemple suivant adapté à partir de celui de [blog.stephane-robert.info - Introduction aux namespaces Linux](https://blog.stephane-robert.info/docs/admin-serveurs/linux/namespaces/) illustre l'utilisation des namespaces Linux par Docker :
 
