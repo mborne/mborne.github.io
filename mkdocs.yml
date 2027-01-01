@@ -362,6 +362,7 @@ plugins:
         devops/proxy-sortant/proxy-docker.md: devops/reseau/flux/proxy-sortant/proxy-docker.md
         outils/lima-vm/index.md: outils/lima/index.md
         outils/kvm/dns-resolved.md: outils/libvirt/dns-resolved/index.md
+        outils/linux/noyau/compilation.md: outils/linux/compilation-noyau/index.md
         outils/multipass/vm-dev-vscode.md: outils/multipass/devbox-vscode/index.md
         outils/docker/concepts/image.md: outils/docker/concepts/index.md
         outils/docker/concepts/conteneur.md: outils/docker/concepts/index.md

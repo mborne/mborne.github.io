@@ -20,7 +20,7 @@ search:
 - Exécution d'un système d'exploitation dans une **VM**, avec une maîtrise fine du matériel virtuel (CPU, disques, réseau)
 - Exécution ou test de programmes pour une **autre architecture** (ARM, RISC-V...)
 - Création, conversion et redimensionnement de **disques virtuels** avec `qemu-img`
-- Test d'une **image d'OS**, d'une ISO d'installation ou d'un [noyau Linux](../linux/noyau/compilation.md)
+- Test d'une **image d'OS**, d'une ISO d'installation ou d'un [noyau Linux](../linux/compilation-noyau/index.md)
 
 ## Points clés
 

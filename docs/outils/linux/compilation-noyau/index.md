@@ -100,7 +100,7 @@ make -j$(nproc)
 
 À la fin, le noyau compilé se trouve dans :
 
-```
+```text
 arch/x86/boot/bzImage
 ```
 

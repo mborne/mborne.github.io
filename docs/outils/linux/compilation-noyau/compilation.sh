@@ -1,5 +1,5 @@
 #!/bin/bash
-# Automatise les étapes du TP décrites dans compilation.md
+# Automatise les étapes du TP décrites dans index.md
 # Méthode : debootstrap → image disque → QEMU
 # Entièrement non interactif (aucune question posée par les outils).
 
