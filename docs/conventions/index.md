@@ -13,11 +13,14 @@ Cette page décrit les conventions suivies par les pages du site. Elles s'appliq
 | ------- | ----------- |
 | Page d'un thème ou d'une rubrique | `docs/<thème>/<rubrique>/index.md` |
 | Fiche d'un outil ou d'un langage | `docs/outils/<nom>/index.md` |
-| Dossier d'exemples de code | `README.md` du dossier (ex : `docs/outils/python/examples/`) |
-| Scripts d'installation | À côté de la fiche (ex : `docs/outils/syft/install.sh`) |
+| Page complémentaire d'une fiche (guide, concept...) | `docs/outils/<nom>/<sujet>/index.md` (ex : `docs/outils/docker/debug/index.md`) |
+| Exemple de code | `docs/outils/<nom>/examples/<exemple>/README.md` |
+| Scripts d'installation et utilitaires | À côté de la fiche (ex : `docs/outils/syft/install.sh`) |
 
 - Les pages sont référencées dans le menu (`nav` de `mkdocs.yml`), sauf les fiches outils, accessibles depuis la page [Outils](../outils/index.md) grâce à leurs tags, et les pages du pied de page (mentions légales, cookies).
-- Le nom `README.md` est réservé aux dossiers d'exemples de code.
+- Le nom `README.md` est réservé aux dossiers d'exemples de code. Ces dossiers sont exclus du site (plugin `exclude` de `mkdocs.yml`) et liés vers GitHub.
+- Une page complémentaire a toujours son sous-dossier : pas de fichier `.md` à côté de `index.md`, ni de dossier intermédiaire sans page d'accueil.
+- Une page déplacée conserve son ancienne URL grâce à une redirection (`redirect_maps` de `mkdocs.yml`).
 
 ## Structure d'une page
 
@@ -33,6 +36,39 @@ Cette page décrit les conventions suivies par les pages du site. Elles s'appliq
     ```
 
 - Les exemples implémentés dans plusieurs langages sont présentés en **onglets**, toujours dans l'ordre **TypeScript, Java, Python, C++, PHP** (un langage non pertinent peut être omis sans changer l'ordre des autres). Le code des exemples est testé.
+
+### Titres
+
+- Fiche d'un outil ou d'un langage : son nom (ex : `# uv`).
+- Page complémentaire : `{Outil} - {Sujet}`, avec une majuscule après le tiret (ex : `# uv - Installation de PyTorch avec CUDA`).
+
+### Fiche d'un outil
+
+Une introduction d'une à deux phrases présente l'outil, suivie des sections ci-dessous. Une section sans contenu est omise.
+
+| Section | Contenu |
+| ------- | ------- |
+| `Cas d'utilisation` | Ce que l'outil permet de faire |
+| `Points clés` | Optionnelle : caractéristiques à connaître |
+| `Installation` | Paquets, releases, script `install.sh`, systèmes supportés |
+| `Configuration` | Optionnelle : authentification, fichiers de configuration |
+| `Utilisation` | Commandes courantes, puis liens vers les guides et les exemples |
+| `Points d'attention` | Limites, pièges, sécurité |
+| `Ressources` | Liens externes |
+
+Un bloc de commandes reste dans la fiche. Une procédure pas à pas devient un guide dans un sous-dossier, lié depuis « Utilisation ».
+
+### Fiche d'un langage de programmation
+
+| Section | Contenu |
+| ------- | ------- |
+| `Points clés` | Caractéristiques du langage |
+| `Installation` | Compilateur, interpréteur, outils de base |
+| `Gestion des dépendances` | Gestionnaires de paquets, dépôts publics, construction |
+| `Bibliothèques` | Une sous-section par domaine |
+| `Exemples` | Exemples de code et expérimentations |
+| `Points d'attention` | Versions maintenues, compatibilité |
+| `Ressources` | Liens externes |
 
 ## Métadonnées
 

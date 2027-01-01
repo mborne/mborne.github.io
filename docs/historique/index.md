@@ -5,6 +5,14 @@ description: Historique des principales évolutions du site, de l'inventaire ini
 
 # Historique
 
+## Structure commune des fiches outils
+
+> Janvier 2027
+
+* Même structure pour les fiches d'[outils](../outils/index.md) et de langages, décrite dans les [conventions](../conventions/index.md) ([issue #107](https://github.com/mborne/mborne.github.io/issues/107))
+* Pages complémentaires et exemples rangés dans des sous-dossiers, avec des redirections depuis les anciennes URL
+* Ajout des fiches [Google Cloud CLI](../outils/gcloud/index.md), [Visual Studio Code](../outils/vscode/index.md) et [virtualenv](../outils/virtualenv/index.md)
+
 ## Clients en ligne de commande des forges
 
 > Décembre 2026
