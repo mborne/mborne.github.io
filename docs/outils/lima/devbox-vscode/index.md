@@ -19,7 +19,7 @@ Cette fiche illustre la création avec [Lima](../index.md) d'une VM de développ
 ## Pré-requis
 
 - [Lima](../index.md#installation)
-- [VSCode](https://code.visualstudio.com/) avec l'extension [Remote - SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh)
+- [VSCode](../../vscode/index.md) avec l'extension [Remote - SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh)
 - La ligne suivante dans `~/.ssh/config` pour un accès SSH avec `ssh lima-<nom>` (voir [Lima - Accès SSH](../index.md#acces-ssh)) :
 
 ```text

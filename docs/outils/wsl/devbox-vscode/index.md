@@ -20,7 +20,7 @@ Cette fiche illustre la création avec [WSL](../index.md) d'une instance de dév
 ## Pré-requis
 
 - [WSL2](../index.md#installation)
-- [VSCode](https://code.visualstudio.com/) avec l'extension [WSL](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl)
+- [VSCode](../../vscode/index.md) avec l'extension [WSL](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl)
 
 ## Création de l'instance
 

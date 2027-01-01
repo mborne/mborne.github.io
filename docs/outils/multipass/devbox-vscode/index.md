@@ -19,7 +19,7 @@ Cette fiche illustre la création avec [Multipass](../index.md) d'une VM de dév
 ## Pré-requis
 
 - [Multipass](../index.md#installation)
-- [VSCode](https://code.visualstudio.com/) avec l'extension [Remote - SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh)
+- [VSCode](../../vscode/index.md) avec l'extension [Remote - SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh)
 - Une clé SSH (`cat ~/.ssh/id_rsa.pub`, à défaut `ssh-keygen`)
 
 ## Création de la VM
